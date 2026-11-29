@@ -128,3 +128,7 @@ python3 tools/build_404.py        # 404.html in the site shell
 
 Re-run all three builders (schools, samples, 404) after changing the header or
 footer in subjects/index.html, which every generated page copies.
+
+## The 11+ guide (`guide_facts.json`)
+
+`/what-is-the-11-plus/` is built by `tools/build_guide.py`. Facts about a named test (who sets it, subjects, pass standard, dates) come from `exam_routes.json`; general facts (application deadline, offer day, appeals, standardised scores, FSCE and GL notes) live in `guide_facts.json`, each with `value`, `source`, `checked` and `quote`. Run `python3 tools/build_guide.py --verify` to re-fetch every source and confirm each quote is still there, then rebuild. The school and test counts on the page are computed from `schools.json`.

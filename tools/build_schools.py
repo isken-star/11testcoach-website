@@ -1063,7 +1063,7 @@ def build_tests_index(test_routes, shell):
            """    <section class="page-head sch-head">
       <div class="kicker">11+ test guides</div>
       <h1 class="section-title">11+ tests explained</h1>
-      <p class="section-sub">Many grammar schools share one 11+ test. Each guide covers the format, the dates, the pass standard and how to prepare, checked against official sources.</p>
+      <p class="section-sub">Many grammar schools share one 11+ test. Each guide covers the format, the dates, the pass standard and how to prepare, checked against official sources. New to the 11+? Start with <a href="/what-is-the-11-plus/">what the 11+ is and how it works</a>.</p>
     </section>""",
            f'    <section class="sch-sec">\n      <div class="sch-cards">{cards}</div>\n'
            '      <p class="sch-small"><a href="/schools/">Find your school</a></p>\n    </section>',

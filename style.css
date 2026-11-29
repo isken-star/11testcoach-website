@@ -1672,3 +1672,39 @@ footer {
 
 /* Visible keyboard focus on the search boxes (they drop the default outline). */
 .sch-find input:focus-visible, .hm-schools-row input:focus-visible { outline: 3px solid var(--royal); outline-offset: 2px; }
+
+/* ---------- What is the 11+? guide ---------- */
+.g-toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.g-toc a { font-weight: 700; font-size: 0.92rem; color: var(--navy); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; text-decoration: none; }
+.g-toc a:hover { border-color: var(--royal); color: var(--royal); }
+.g-find { max-width: 560px; margin: 6px 0 22px; }
+.g-table td { white-space: normal; font-weight: 600; }
+.g-stack thead th { white-space: normal; }
+.g-dates td { white-space: normal; }
+.g-years { margin-bottom: 14px; }
+.g-table td:last-child { font-weight: 700; min-width: 7rem; }
+.g-dates thead th:first-child { color: var(--text-2); font-weight: 700; }
+.g-dates td { font-weight: 700; }
+.g-na { color: var(--text-2); }
+.g-subjects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 4px 0 16px; }
+.g-subject { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; }
+.g-subject h3 { margin: 0 0 6px; }
+.g-subject p { margin: 0; }
+.g-years > div { grid-template-columns: 12rem 1fr; }
+.sch-sec[id] { scroll-margin-top: 90px; }
+@media (max-width: 640px) {
+  .g-subjects { grid-template-columns: 1fr; }
+  .g-years > div { grid-template-columns: 1fr; }
+  .g-table td:last-child { white-space: normal; }
+}
+/* Guide tables become one card per row on phones. */
+@media (max-width: 640px) {
+  .g-stack thead { display: none; }
+  .g-stack, .g-stack tbody, .g-stack tr, .g-stack th, .g-stack td { display: block; width: auto; }
+  .sch-table.g-stack tbody tr + tr th, .sch-table.g-stack tbody tr + tr td { border-top: 0; }
+  .g-stack tbody tr { padding: 12px 14px; }
+  .g-stack tbody tr + tr { border-top: 1px solid var(--border); }
+  .sch-table.g-stack tbody th { width: auto; padding: 0 0 6px; font-size: 1rem; }
+  .sch-table.g-stack td { display: grid; grid-template-columns: 7.5rem 1fr; gap: 10px; padding: 4px 0; white-space: normal; }
+  .g-stack td::before { content: attr(data-label); font-weight: 700; color: var(--text-2); font-size: 0.88rem; }
+}

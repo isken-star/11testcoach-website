@@ -1,0 +1,97 @@
+{
+  "updated": "2026-11-29",
+  "note": "Facts used by /what-is-the-11-plus/ that are not already in exam_routes.json. Each quote must appear on its source page; check with: python3 tools/build_guide.py --verify",
+  "facts": {
+    "grammar_definition": {
+      "value": "Grammar schools select their pupils based on academic ability, and there is a test to get in.",
+      "source": "https://www.gov.uk/types-of-school",
+      "label": "What a grammar school is",
+      "checked": "2026-11-29",
+      "quote": "they select their pupils based on academic ability and there is a test to get in"
+    },
+    "apply_deadline": {
+      "value": "You must apply for a secondary school place by 31 October.",
+      "source": "https://www.gov.uk/schools-admissions/how-to-apply",
+      "label": "Secondary application deadline and offer day",
+      "checked": "2026-11-29",
+      "quote": "You must apply for a secondary school place by 31 October."
+    },
+    "offer_day": {
+      "value": "Councils send offers of secondary school places on 1 March (the next working day if it falls on a weekend or bank holiday).",
+      "source": "https://www.gov.uk/schools-admissions/how-to-apply",
+      "label": "Secondary application deadline and offer day",
+      "checked": "2026-11-29",
+      "quote": "secondary schools on 1 March"
+    },
+    "appeal_right": {
+      "value": "If your child is refused a place, you can appeal against the decision.",
+      "source": "https://www.gov.uk/schools-admissions/appealing-a-schools-decision",
+      "label": "Appealing a school's decision",
+      "checked": "2026-11-29",
+      "quote": "If your child is refused a place, you can appeal against the decision."
+    },
+    "appeal_time": {
+      "value": "The school's admission authority must allow at least 20 school days to appeal.",
+      "source": "https://www.gov.uk/schools-admissions/appealing-a-schools-decision",
+      "label": "Appealing a school's decision",
+      "checked": "2026-11-29",
+      "quote": "must allow you at least 20 school days to appeal"
+    },
+    "standardised": {
+      "value": "Each child's score is standardised to account for their age when the test was taken.",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/secondary-transfer-test-results/",
+      "label": "Standardised scores and qualifying in Buckinghamshire",
+      "checked": "2026-11-29",
+      "quote": "Each child’s score is standardised to account for their age when the test was taken"
+    },
+    "qualified_not_offered": {
+      "value": "In Buckinghamshire, children who score at least 121 are eligible to be considered for a grammar school place.",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/secondary-transfer-test-results/",
+      "label": "Standardised scores and qualifying in Buckinghamshire",
+      "checked": "2026-11-29",
+      "quote": "Children who achieve a standardised score of at least 121 are eligible to be considered for a Buckinghamshire grammar school place."
+    },
+    "gl_timings_differ": {
+      "value": "GL Assessment says the timings and number of questions in your local test may differ from its practice materials.",
+      "source": "https://11plus.gl-assessment.co.uk/free-materials/",
+      "label": "GL Assessment free familiarisation materials",
+      "checked": "2026-11-29",
+      "quote": "The exact timings for, and number of questions in, your local 11+ test may differ from those in our familiarisation and practice materials."
+    },
+    "gl_vr_groups": {
+      "value": "GL Assessment's verbal reasoning booklet puts the question types into five groups: cracking codes, using numbers, thinking logically, creating words and finding words.",
+      "source": "https://www.northyorks.gov.uk/sites/default/files/2023-02/VR_familiarisation_booklet%20-%20accessible.pdf",
+      "label": "GL Assessment verbal reasoning familiarisation booklet (published by North Yorkshire Council)",
+      "checked": "2026-11-29",
+      "quote": "we have put them into five main groups"
+    },
+    "fsce_no_papers": {
+      "value": "FSCE says no past papers or practice papers have been authorised by it.",
+      "source": "https://www.cchs.co.uk/wp-content/uploads/2026/02/FSCE-Familiarisation-Guide-Information-for-Parents.pdf",
+      "label": "FSCE familiarisation guide for parents",
+      "checked": "2026-11-29",
+      "quote": "There are NO past papers and NO practice papers that have been authorised by FSCE."
+    },
+    "fsce_changes": {
+      "value": "FSCE changes the type of questions, subjects, content and format from year to year.",
+      "source": "https://www.cchs.co.uk/wp-content/uploads/2026/02/FSCE-Familiarisation-Guide-Information-for-Parents.pdf",
+      "label": "FSCE familiarisation guide for parents",
+      "checked": "2026-11-29",
+      "quote": "The type of questions, subjects, content and format will change from year to year."
+    },
+    "gl_new_question_types": {
+      "value": "GL Assessment says children may not have met verbal and non-verbal reasoning questions before.",
+      "source": "https://11plus.gl-assessment.co.uk/free-materials/",
+      "label": "GL Assessment free familiarisation materials",
+      "checked": "2026-11-29",
+      "quote": "particularly useful for verbal reasoning and non-verbal reasoning tests as children may not have encountered these types of questions before"
+    },
+    "order_of_preference": {
+      "value": "You list the schools you're applying for in order of preference; listing only one won't increase your chances there.",
+      "source": "https://www.gov.uk/schools-admissions/how-to-apply",
+      "label": "Secondary application deadline and offer day",
+      "checked": "2026-11-29",
+      "quote": "Listing only one school will not increase your chances of getting a place there."
+    }
+  }
+}
