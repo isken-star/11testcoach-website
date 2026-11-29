@@ -1,0 +1,3428 @@
+[
+  {
+    "id": "kent-test",
+    "name": {
+      "value": "Kent Test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Kent Test / official area assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English and Mathematics paper; Reasoning paper covering Verbal, Non-Verbal and Spatial Reasoning; unmarked writing exercise may support a headteacher review.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "west-midlands-grammar-schools-consortium",
+    "name": {
+      "value": "West Midlands Grammar Schools entrance test",
+      "source": "https://kingedwardvifoundation.co.uk/the-test/",
+      "checked": "2026-11-29",
+      "quote": "The entrance test for The Grammar Schools in Birmingham is shared with other grammar schools in the West Midlands."
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": "https://kingedwardvifoundation.co.uk/the-test/",
+      "checked": "2026-11-29",
+      "quote": "The test is provided by GL Assessment."
+    },
+    "exam_type": {
+      "value": "gl",
+      "source": "https://kingedwardvifoundation.co.uk/the-test/",
+      "checked": "2026-11-29",
+      "quote": "The test is provided by GL Assessment."
+    },
+    "format": {
+      "value": "Two papers of about 60 minutes each, split into separately timed sections. Every question is multiple choice, answered on a separate answer sheet, with no writing. Weighting: 50% English and verbal reasoning, 25% non-verbal reasoning, 25% maths. Scores are standardised for age. One test covers all 16 grammar schools in the West Midlands partnership.",
+      "source": "https://kingedwardvifoundation.co.uk/the-test/",
+      "checked": "2026-11-29",
+      "quote": "Candidates will sit two papers, each approximately 60 minutes long... all questions are multiple choice"
+    },
+    "subjects": {
+      "value": [
+        "English comprehension",
+        "Verbal reasoning",
+        "Maths",
+        "Non-verbal and spatial reasoning"
+      ],
+      "source": "https://kingedwardvifoundation.co.uk/the-test/",
+      "checked": "2026-11-29",
+      "quote": "test English Comprehension, Verbal Reasoning, Mathematics and Non-Verbal/Spatial Reasoning"
+    },
+    "qualifying_score": {
+      "value": "205 for September 2027 entry at all the Birmingham grammar schools (priority score for the King Edward VI schools: 224)",
+      "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+      "checked": "2026-11-29",
+      "quote": "The Qualifying Score for all of the Birmingham grammar schools for 2027 entry is 205."
+    },
+    "familiarisation_url": {
+      "value": "https://kingedwardvifoundation.co.uk/the-test/",
+      "source": "https://kingedwardvifoundation.co.uk/the-test/",
+      "checked": "2026-11-29",
+      "quote": "Familiarisation questions can be found at the bottom of this page"
+    },
+    "official_url": {
+      "value": "https://kingedwardvifoundation.co.uk/the-test/",
+      "source": "https://kingedwardvifoundation.co.uk/the-test/",
+      "checked": "2026-11-29"
+    },
+    "cycles": [
+      {
+        "entry_year": 2027,
+        "events": [
+          {
+            "event": "registration_opens",
+            "value": "2026-05-05",
+            "source": "https://kingedwardvifoundation.co.uk/admissions-timetable/",
+            "checked": "2026-11-29",
+            "quote": "5th May 2026 – Test registration opens"
+          },
+          {
+            "event": "registration_closes",
+            "value": "2026-06-26",
+            "source": "https://kingedwardvifoundation.co.uk/admissions-timetable/",
+            "checked": "2026-11-29",
+            "quote": "26th June 2026 – 4pm – Test registration deadline",
+            "label": "Registration closes (4pm)"
+          },
+          {
+            "event": "test",
+            "value": "2026-09-12",
+            "source": "https://kingedwardvifoundation.co.uk/admissions-timetable/",
+            "checked": "2026-11-29",
+            "quote": "12th September 2026 – Entrance test",
+            "label": "Entrance test"
+          },
+          {
+            "event": "results",
+            "value": "2026-10-16",
+            "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+            "checked": "2026-11-29",
+            "quote": "you will receive your child's test score by Friday 16th October 2026",
+            "label": "Test scores sent to parents (by this date)"
+          },
+          {
+            "event": "caf_deadline",
+            "value": "2026-10-31",
+            "source": "https://kingedwardvifoundation.co.uk/admissions-timetable/",
+            "checked": "2026-11-29",
+            "quote": "31st October 2026 – Preference form deadline"
+          },
+          {
+            "event": "offer_day",
+            "value": "2027-03-01",
+            "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+            "checked": "2026-11-29",
+            "quote": "offers will be made by your Local Authority on 1 March 2027."
+          }
+        ]
+      },
+      {
+        "entry_year": 2028,
+        "events": [
+          {
+            "event": "registration_opens",
+            "value": "By May 2027",
+            "source": "https://www.camphillboys.bham.sch.uk/attachments/download.asp?file=692&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "will be available online at https://kingedwardvifoundation.co.uk/ by May 2027.",
+            "label": "Registration opens",
+            "sort_date": "2027-05-01"
+          },
+          {
+            "event": "registration_closes",
+            "value": "2027-06-25",
+            "source": "https://www.camphillboys.bham.sch.uk/attachments/download.asp?file=692&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "must be submitted by 4pm on 25 June 2027.",
+            "label": "Registration closes (4pm)"
+          },
+          {
+            "event": "test",
+            "value": "September 2027",
+            "source": "https://www.camphillboys.bham.sch.uk/attachments/download.asp?file=692&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "The entrance test will take place in September 2027.",
+            "label": "Entrance test",
+            "sort_date": "2027-09-01"
+          },
+          {
+            "event": "caf_deadline",
+            "value": "2027-10-31",
+            "source": "https://www.camphillboys.bham.sch.uk/attachments/download.asp?file=692&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "applications must be submitted by 31 October 2027."
+          },
+          {
+            "event": "offer_day",
+            "value": "2028-03-01",
+            "source": "https://www.camphillboys.bham.sch.uk/attachments/download.asp?file=692&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "Parents will be notified in writing on 1 March 2028 or next working day"
+          }
+        ]
+      }
+    ],
+    "notes": "2028 dates come from Camp Hill Boys' 2028 admissions policy (the Foundation timetable covers 2027 only); they apply across the Foundation schools but re-check on the Foundation site.",
+    "app_match": [
+      "english",
+      "verbalReasoning",
+      "maths",
+      "nonVerbalReasoning"
+    ]
+  },
+  {
+    "id": "lincolnshire-consortium-of-grammar-schools",
+    "name": {
+      "value": "Lincolnshire Consortium of Grammar Schools",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment (consortium pattern; recheck)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Established consortium pattern: Verbal Reasoning and Non-Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.lincgrammars.com/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "buckinghamshire-secondary-transfer-test",
+    "name": {
+      "value": "Buckinghamshire Secondary Transfer Test",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/the-secondary-transfer-test/",
+      "checked": "2026-11-29",
+      "quote": "The Secondary Transfer Test is produced by GL Assessment."
+    },
+    "provider": {
+      "value": "GL Assessment, run by Buckinghamshire Council",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/the-secondary-transfer-test/",
+      "checked": "2026-11-29",
+      "quote": "The Secondary Transfer Test is produced by GL Assessment."
+    },
+    "exam_type": {
+      "value": "gl",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/the-secondary-transfer-test/",
+      "checked": "2026-11-29",
+      "quote": "The Secondary Transfer Test is produced by GL Assessment."
+    },
+    "format": {
+      "value": "Two papers on the same day with a short break between them, each about 60 minutes including an introduction and practice examples. One paper covers verbal skills, the other mathematical and non-verbal skills. A shorter practice test is held two days before. The three scores are age-standardised and added together.",
+      "source": "https://www.thebucksgrammarschools.org/the-secondary-transfer-test",
+      "checked": "2026-11-29",
+      "quote": "Children sit two test papers, each about 60 minutes long, with a break between."
+    },
+    "subjects": {
+      "value": [
+        "Verbal skills",
+        "Mathematical skills",
+        "Non-verbal skills"
+      ],
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/the-secondary-transfer-test/",
+      "checked": "2026-11-29",
+      "quote": "The Secondary Transfer Test measures verbal, non-verbal and mathematical skills."
+    },
+    "qualifying_score": {
+      "value": "121 (Secondary Transfer Test Score)",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/",
+      "checked": "2026-11-29",
+      "quote": "Children who achieve a score of at least 121 in the test are considered qualified for a Buckinghamshire grammar school."
+    },
+    "familiarisation_url": {
+      "value": "https://11plus.gl-assessment.co.uk/free-materials/",
+      "source": "https://www.thebucksgrammarschools.org/the-secondary-transfer-test",
+      "checked": "2026-11-29",
+      "quote": "Official familiarisation materials are made available to parents in the summer term of Year 5."
+    },
+    "official_url": {
+      "value": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/",
+      "checked": "2026-11-29"
+    },
+    "cycles": [
+      {
+        "entry_year": 2027,
+        "events": [
+          {
+            "event": "registration_opens",
+            "value": "2026-05-01",
+            "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/",
+            "checked": "2026-11-29",
+            "quote": "1 May to 2 June (3pm) 2026: registration"
+          },
+          {
+            "event": "registration_closes",
+            "value": "2026-06-02",
+            "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/",
+            "checked": "2026-11-29",
+            "quote": "1 May to 2 June (3pm) 2026: registration",
+            "label": "Registration closes (3pm)"
+          },
+          {
+            "event": "other",
+            "value": "2026-09-08",
+            "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/",
+            "checked": "2026-11-29",
+            "quote": "8 September 2026: Practice Test.",
+            "label": "Practice test"
+          },
+          {
+            "event": "test",
+            "value": "2026-09-10",
+            "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/",
+            "checked": "2026-11-29",
+            "quote": "10 September 2026: Transfer Test.",
+            "label": "Transfer Test"
+          },
+          {
+            "event": "results",
+            "value": "2026-10-09",
+            "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/secondary-transfer-test-results/",
+            "checked": "2026-11-29",
+            "quote": "informed of their child's Secondary Transfer Test result by email ... after 4pm on 9 October 2026"
+          },
+          {
+            "event": "caf_deadline",
+            "value": "2026-10-31",
+            "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/grammar-schools-and-transfer-testing-11/",
+            "checked": "2026-11-29",
+            "quote": "31 October 2026: deadline to submit a secondary school application to your home local authority."
+          },
+          {
+            "event": "offer_day",
+            "value": "2027-03-01",
+            "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/apply-for-a-secondary-school-place/",
+            "checked": "2026-11-29",
+            "quote": "1 March 2027 | National school offer day"
+          }
+        ]
+      },
+      {
+        "entry_year": 2028,
+        "events": [
+          {
+            "event": "registration_opens",
+            "value": "May to June 2027",
+            "source": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/grammar-schools-and-transfer-testing-11/timeline-for-following-year/",
+            "checked": "2026-11-29",
+            "quote": "May to June 2027",
+            "label": "Registration window",
+            "sort_date": "2027-05-01"
+          },
+          {
+            "event": "test",
+            "value": "Early September 2027",
+            "source": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/grammar-schools-and-transfer-testing-11/timeline-for-following-year/",
+            "checked": "2026-11-29",
+            "quote": "Early September 2027",
+            "label": "Practice test and Transfer Test",
+            "sort_date": "2027-09-01"
+          },
+          {
+            "event": "results",
+            "value": "Mid-October 2027",
+            "source": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/grammar-schools-and-transfer-testing-11/timeline-for-following-year/",
+            "checked": "2026-11-29",
+            "quote": "Mid-October 2027",
+            "sort_date": "2027-10-15"
+          },
+          {
+            "event": "caf_deadline",
+            "value": "2027-10-31",
+            "source": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/grammar-schools-and-transfer-testing-11/timeline-for-following-year/",
+            "checked": "2026-11-29",
+            "quote": "31 October 2027: deadline to submit a secondary school application"
+          }
+        ]
+      }
+    ],
+    "notes": "No percentage weighting is published (the app catalogue's 50/25/25 is not on the council pages). Multiple choice is not stated on any Bucks page.",
+    "app_match": [
+      "english",
+      "verbalReasoning",
+      "maths",
+      "nonVerbalReasoning"
+    ]
+  },
+  {
+    "id": "consortium-of-selective-schools-in-essex-csse",
+    "name": {
+      "value": "Consortium of Selective Schools in Essex (CSSE)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "CSSE bespoke test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://csse.org.uk/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "gloucestershire-grammar-schools-common-test",
+    "name": {
+      "value": "Gloucestershire Grammar Schools common test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Common grammar-school test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Verbal Ability, Numerical Reasoning and Non-Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "verbalReasoning",
+        "maths",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://gloucestershire.gov.uk/media/jxmc0brf/pates-1.pdf",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "medway-test",
+    "name": {
+      "value": "Medway Test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English, Mathematics and Reasoning, including verbal, non-verbal and spatial reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.medway.gov.uk/info/200137/schools_and_learning/1049/medway_test_11",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "trafford-grammar-schools-consortium",
+    "name": {
+      "value": "Trafford Grammar Schools Consortium",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Two GL papers assessing verbal skills, non-verbal skills and mathematics. Verbal skills include word knowledge, verbal reasoning and comprehension.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.stretfordgrammar.com/page/?pid=151&title=Admissions",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "bexley-selection-test",
+    "name": {
+      "value": "Bexley Selection Test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Quest",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Verbal ability including English comprehension; Numerical Reasoning; Non-Verbal Reasoning. Published weighting: 50% verbal/English, 25% numerical, 25% non-verbal.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.bexley.gov.uk/services/schools-and-education/selection-tests/about-test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "dorset-grammar-schools-consortium",
+    "name": {
+      "value": "Dorset Grammar Schools Consortium",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English, Mathematics and Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.bournemouth-school.org/admissions-2/joining-year-7-in-september/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "lancashire-school-specific-grammar-test",
+    "name": {
+      "value": "Lancashire school-specific grammar test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Varies / school-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Official prior-year material indicates English, Mathematics and Verbal Reasoning; schools should be rechecked individually for 2027.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.lancashire.gov.uk/media/955275/lancaster-morecambe-wyre-and-fylde-north-secondary-schools-2025-26.pdf",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "slough-consortium-of-grammar-schools",
+    "name": {
+      "value": "Slough Consortium of Grammar Schools",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Two papers covering Verbal Reasoning, Non-Verbal Reasoning, English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.herschel.slough.sch.uk/year-7-admissions-2027/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "wirral-council-grammar-school-assessment",
+    "name": {
+      "value": "Wirral Council grammar-school assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Quest",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Verbal Reasoning, Non-Verbal Reasoning and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.wirral.gov.uk/schools-and-learning/school-admissions/step-by-step/apply-secondary-school-place/assessment-grammar",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "sutton-set-boys-shared-second-stage-test",
+    "name": {
+      "value": "Sutton SET + boys' shared second-stage test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Sutton schools' shared tests",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Selective Eligibility Test followed by a shared second-stage English paper and Mathematics paper; no Verbal or Non-Verbal Reasoning in the second stage.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.wilsons.school/admissions-process/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "torbay-selective-schools-test",
+    "name": {
+      "value": "Torbay selective schools test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.tbgs.co.uk/join-us/apply-to-join-us/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "calderdale-grammar-schools-fsce-test",
+    "name": {
+      "value": "Calderdale Grammar Schools FSCE test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "FSCE",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English, Mathematics and Creative Writing.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "creativeWriting",
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.crossleyheath.org.uk/school-information/admissions",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "plymouth-grammar-school-test-girls-schools",
+    "name": {
+      "value": "Plymouth grammar-school test — girls' schools",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Quest",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.phsg.org/page/?pid=418&title=The+11%2B+Examination+Process",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "redbridge-11",
+    "name": {
+      "value": "Redbridge 11+",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Paper 1: English and Verbal Reasoning. Paper 2: Mathematics and Non-Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.redbridge.gov.uk/schools/school-admissions/redbridge-11-plus/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "sutton-set-girls-second-stage-test",
+    "name": {
+      "value": "Sutton SET + girls' second-stage test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Sutton schools' shared tests",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Selective Eligibility Test in English and Mathematics; second-stage written English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.nonsuchschool.org/_site/data/files/about_us/policies/4A715CECA527C5E4627605BB5657113E.pdf",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "bishop-wordsworth-s-school-11",
+    "name": {
+      "value": "Bishop Wordsworth's School 11+",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific / GL indicated by secondary sources",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "2027 test and timetable are official; current detailed subject specification was not located on the admissions page in this pass.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.bishopwordsworths.org.uk/admissions/year-7-admissions",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "cchs-fsce-entrance-test",
+    "name": {
+      "value": "CCHS FSCE entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "FSCE",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Most recent detailed official guide located: English, Mathematics and Creative Writing.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "creativeWriting",
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.cchs.co.uk/admissions/admission-to-year-7-september-2027/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "colyton-grammar-school-entrance-test",
+    "name": {
+      "value": "Colyton Grammar School entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "School-specific selective test; an official current component statement was not confirmed in this research pass.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.colytongrammar.com/admissions/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "ermysted-s-fsce-entrance-test",
+    "name": {
+      "value": "Ermysted's FSCE entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "FSCE",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Two papers covering English and Mathematics, with multiple-choice and short written responses. No Non-Verbal Reasoning and no Creative Writing.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://ermysteds.uk/admissions/admission-into-year-7/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "heckmondwike-grammar-school-fsce-test",
+    "name": {
+      "value": "Heckmondwike Grammar School FSCE test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "FSCE",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English, Mathematics and Creative Writing.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "creativeWriting",
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.heckgrammar.co.uk/admissions/entrance-exam/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "henrietta-barnett-two-round-test",
+    "name": {
+      "value": "Henrietta Barnett two-round test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Round 1: Verbal Reasoning, Non-Verbal Reasoning and English. Round 2: English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.hbschool.org.uk/admissions/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "kendrick-school-entrance-test",
+    "name": {
+      "value": "Kendrick School entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English, Mathematics, Verbal Reasoning and Non-Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.kendrick.reading.sch.uk/_site/data/files/users/admissions/2027/3AC2AB115A861CE1D468CC078A4D3627.pdf",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "liverpool-blue-coat-two-phase-test",
+    "name": {
+      "value": "Liverpool Blue Coat two-phase test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "CEM",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Phase 1: Reading, Spelling, General Maths, Mental Arithmetic and Developed Ability. Phase 2: Verbal, Numerical and Non-Verbal Ability.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.bluecoatschoolliverpool.org.uk/page/?pid=58&title=Year+7",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "loreto-grammar-school-entrance-examination",
+    "name": {
+      "value": "Loreto Grammar School entrance examination",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment (English and VR identified; mathematics paper listed)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Mathematics, English and Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.loretogrammar.co.uk/Admissions/Open-Day-2026/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "newstead-wood-selection-test",
+    "name": {
+      "value": "Newstead Wood selection test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Verbal Reasoning and Non-Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.newsteadwood.co.uk/Portals/0/adam/Content/gVILoh3nKEmD5vD8KRHoXg/Link/Admission%20Policy%202027-28.pdf",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "north-yorkshire-ripon-selection-test",
+    "name": {
+      "value": "North Yorkshire Ripon selection test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Verbal skills including English comprehension, spelling/grammar and verbal reasoning; Mathematics; Non-Verbal/Spatial Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.northyorks.gov.uk/education-and-learning/school-admissions/selective-schools",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "plymouth-grammar-school-test-dhsb",
+    "name": {
+      "value": "Plymouth grammar-school test — DHSB",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Quest",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English and Mathematics, plus a Creative Writing task for Devonport High School for Boys.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "creativeWriting",
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.phsg.org/page/?pid=418&title=The+11%2B+Examination+Process",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "qegs-penrith-school-entrance-test",
+    "name": {
+      "value": "QEGS Penrith school entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "FSCE",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "FSCE entrance test; exact paper components need confirmation from the 2027 school materials.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://qegspenrith.education/admissions/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "queen-elizabeth-s-school-barnet-entrance-test",
+    "name": {
+      "value": "Queen Elizabeth's School Barnet entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.qebarnet.co.uk/admissions-information/admissions/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "reading-school-fsce-entrance-test",
+    "name": {
+      "value": "Reading School Year 7 Entrance Test (FSCE)",
+      "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1463&type=docx",
+      "checked": "2026-11-29",
+      "quote": "we have adopted the Future Stories Community Enterprise Ltd (FSCE) Test as our Year 7 Entrance Test."
+    },
+    "provider": {
+      "value": "FSCE (Future Stories Community Enterprise Ltd)",
+      "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1463&type=docx",
+      "checked": "2026-11-29",
+      "quote": "Future Stories Community Enterprise Ltd (FSCE) Test"
+    },
+    "exam_type": {
+      "value": "fsce",
+      "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+      "checked": "2026-11-29",
+      "quote": "there are no commercially available practice test papers for the FSCE Ltd tests."
+    },
+    "format": {
+      "value": "Four papers, all sat on one day, with instructions given by audio recording: Adventure and Compass are multiple choice, Beacon has short written answers, and Discovery is a handwritten creativity task. The creativity task is only marked for boys who reach the eligible score on the other papers. A child can sit the test only once.",
+      "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1520&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The test consists of four papers: Adventure, Beacon, Compass, and Discovery."
+    },
+    "subjects": {
+      "value": [
+        "Thinking like an author (English)",
+        "Thinking like a problem solver (maths)",
+        "Key Stage 2 subjects, up to the Year 5 programme of study",
+        "Thinking creatively (a handwritten creativity task)"
+      ],
+      "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1520&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "covering: Thinking Like an Author; Thinking Like a Problem Solver; Key Stage 2 subjects...; Thinking Creatively"
+    },
+    "qualifying_score": {
+      "value": "No fixed pass mark. The governors set an eligible score each year, and a boy must be of the standard in every part of the test.",
+      "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1520&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "eligible score is set each year by governors"
+    },
+    "familiarisation_url": {
+      "value": "https://www.reading-school.co.uk/attachments/download.asp?file=1697&type=pdf",
+      "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+      "checked": "2026-11-29",
+      "quote": "Parents' Familiarisation Guide"
+    },
+    "official_url": {
+      "value": "https://www.reading-school.co.uk/admissions/year-7-entry",
+      "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+      "checked": "2026-11-29"
+    },
+    "cycles": [
+      {
+        "entry_year": 2027,
+        "events": [
+          {
+            "event": "registration_opens",
+            "value": "2026-03-27",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "will be available from Friday 27th March to midnight on Sunday 17th May 2026."
+          },
+          {
+            "event": "registration_closes",
+            "value": "2026-05-17",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "Registration for the entrance exam for 2027 entry closed at midnight on 17th May 2026."
+          },
+          {
+            "event": "other",
+            "value": "2026-07-12",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "Sporting Aptitude Assessment: Sunday 12th July",
+            "label": "Sporting aptitude assessment"
+          },
+          {
+            "event": "test",
+            "value": "2026-07-15",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "Test date for SEN applicants: Wednesday 15th July",
+            "label": "Test for applicants with special educational needs arrangements"
+          },
+          {
+            "event": "test",
+            "value": "2026-07-16",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "Testing date for Day and Boarding applicants: Thursday 16th July",
+            "label": "Test for day and boarding applicants"
+          },
+          {
+            "event": "test",
+            "value": "2026-09-25",
+            "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1520&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "for candidates living outside the catchment area... The proposed date is 25th September 2026. This test will be held online.",
+            "label": "Online test for day applicants living outside the catchment (proposed date)"
+          },
+          {
+            "event": "results",
+            "value": "2026-10-09",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "All applicants were told whether they had achieved an eligible score or not on 9th October.",
+            "label": "Parents told whether their son reached the eligible score"
+          },
+          {
+            "event": "caf_deadline",
+            "value": "2026-10-31",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "The CAF deadline was 31st October."
+          },
+          {
+            "event": "offer_day",
+            "value": "2027-03-01",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "Offers will be sent out via local authorities on 1st March 2027."
+          },
+          {
+            "event": "acceptance_deadline",
+            "value": "2027-03-12",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "Acceptance Deadline: 12th March"
+          }
+        ]
+      },
+      {
+        "entry_year": 2028,
+        "events": [
+          {
+            "event": "open_day",
+            "value": "2027-03-17",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "The open day for 2028 entry will take place on 17th March 2027."
+          },
+          {
+            "event": "registration_opens",
+            "value": "2027-03-17",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "Registration for the entrance exam for 2028 entry will open on 17th March 2027 and close on 16th May 2027."
+          },
+          {
+            "event": "registration_closes",
+            "value": "2027-05-16",
+            "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+            "checked": "2026-11-29",
+            "quote": "Registration for the entrance exam for 2028 entry will open on 17th March 2027 and close on 16th May 2027."
+          }
+        ]
+      }
+    ],
+    "notes": "2027 registration opening: the year 7 page and policy key-dates say 27 March 2026; one policy paragraph says 25 March. Used 27 March.",
+    "app_match": [
+      "english",
+      "maths"
+    ],
+    "not_covered": "the handwritten creativity task or the wider Key Stage 2 subject knowledge"
+  },
+  {
+    "id": "skipton-girls-high-school-fsce-test",
+    "name": {
+      "value": "Skipton Girls' High School FSCE test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "FSCE",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Current route is FSCE. Secondary descriptions indicate two English and Mathematics papers; official subject detail still needs direct confirmation.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.sgs.sentrust.co.uk/admissions/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "south-wilts-grammar-school-11",
+    "name": {
+      "value": "South Wilts Grammar School 11+",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Mathematics, English and Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.swgs.wilts.sch.uk/the-11-plus-process/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "st-ambrose-college-entrance-examination",
+    "name": {
+      "value": "St Ambrose College entrance examination",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment for VR; school-produced Maths and English",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Verbal Reasoning, Mathematics and English comprehension/other English elements. No creative writing.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.st-ambrosecollege.org.uk/page/?pid=503&title=Year+7+Admissions+2027",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "st-anselm-s-college-entrance-examination",
+    "name": {
+      "value": "St Anselm's College entrance examination",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "English, Mathematics and Verbal Reasoning.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://st-anselms.com/storage/2026/02/admissions-policy-2027-28-.pdf",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "st-joseph-s-college-entrance-test",
+    "name": {
+      "value": "St Joseph's College entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Official school page describes Verbal Reasoning and Non-Verbal Reasoning papers.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.stjosephstrentvale.com/admissions/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "st-michael-s-catholic-grammar-school-entrance-test",
+    "name": {
+      "value": "St Michael's Catholic Grammar School entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "2027 test date and application process are official; the accessible official page did not publish the subject breakdown.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.st-michaels.barnet.sch.uk/home/admissions/admissions-2027-28/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "st-olave-s-two-stage-entrance-test",
+    "name": {
+      "value": "St Olave's two-stage entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "School-specific two-stage test. Secondary current summaries indicate Stage 1 English, Mathematics, Verbal and Non-Verbal Reasoning; Stage 2 written English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.saintolaves.net/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "the-latymer-school-entrance-test",
+    "name": {
+      "value": "The Latymer School entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "GL Assessment for Maths/VR; school English",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Mathematics, Verbal Reasoning and English reading/writing.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.latymer.co.uk/north-london-grammar-school-admissions/year-7",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "tiffin-girls-school-two-stage-test",
+    "name": {
+      "value": "Tiffin Girls' School two-stage test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Two-stage selective process confirmed; exact 2027 paper components require a final policy check.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.tiffingirls.org/admissions/year-7/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "tiffin-school-two-stage-test",
+    "name": {
+      "value": "Tiffin School two-stage test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Quest",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Stage 1: multiple-choice English and Mathematics. Stage 2: written English and Mathematics.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.tiffinschool.co.uk/wp-content/uploads/2026/04/FREQUENTLY-ASKED-QUESTIONS-FAQs-Entry-Sept-2027.pdf",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "upton-hall-school-fcj-entrance-examination",
+    "name": {
+      "value": "Upton Hall School FCJ entrance examination",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "School-specific",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "2027 examination and dates are officially confirmed, but the current public admissions page does not state the paper subjects.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.uptonhallschool.co.uk/page/?pid=1808&title=Arrangements+for+Admission+-+September+2027",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "sw-herts-consortium-test",
+    "name": {
+      "value": "South West Herts Consortium test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "South West Herts Schools Consortium (GL Assessment)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "GL Assessment Mathematics paper (~50 minutes) and Verbal Reasoning paper (~50 minutes), sat Saturday 5 September 2026 for September 2027 entry.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.swhertsschools.org.uk/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "dame-alice-owens-entrance-test",
+    "name": {
+      "value": "Dame Alice Owen's entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Dame Alice Owen's School (GL Assessment Part 1)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Two stages: Part 1 GL Verbal Reasoning (50 minutes, 80 questions) on 1 September 2026; highest-ranking children sit Part 2 (English and Mathematics papers) on 26 September 2026.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://damealiceowens.herts.sch.uk/sixth-form/admissions/secondary-transfer/entrance-exam-information/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "wandsworth-year-6-test",
+    "name": {
+      "value": "Wandsworth Year 6 Test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Wandsworth Council (GL Assessment)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "GL Assessment Non-Verbal Reasoning (55 minutes) and Verbal Reasoning (50 minutes), sat mid-September 2026 for September 2027 entry.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.wandsworth.gov.uk/schools-and-admissions/school-admissions/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "sutton-set-single-stage",
+    "name": {
+      "value": "Sutton SET (single stage)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Sutton borough Selective Eligibility Test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Sutton Selective Eligibility Test only: two multiple-choice papers in English (reading and vocabulary) and Mathematics (KS2 arithmetic and problem solving), 15 September 2026. No second-stage paper.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.sutton.gov.uk/schools-and-learning/school-admissions/information-applying-secondary-school-2027/secondary-school-tests-assessments-and-supplementary-forms",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "reading-girls-select-insight",
+    "name": {
+      "value": "Reading Girls' School Cambridge Select Insight",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Cambridge CEM (Select Insight)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Cambridge Select Insight online assessment (~60 minutes; formerly CEM Select) covering verbal, non-verbal and numerical ability, sat Saturday 3 October 2026 for September 2027 entry.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.readinggirlsschool.co.uk/page/?title=Selective+Stream+Test&pid=151",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "kings-peterborough-selection-test",
+    "name": {
+      "value": "The King's (The Cathedral) School selection test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "The King's (The Cathedral) School",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Selection arrangements identified; current test components not yet confirmed against the school's published 2027 policy.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.kings.peterborough.sch.uk/admissions",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "poole-high-expressly-academic-test",
+    "name": {
+      "value": "Poole High School Expressly Academic test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Poole High School",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Three papers reported: Mathematics, English and Reasoning, for the 10% Expressly Academic places.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://poolehigh.co.uk/admissions-home",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "winston-churchill-specialist-academic-test",
+    "name": {
+      "value": "The Winston Churchill School specialist academic test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "The Winston Churchill School",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "School-set test of verbal, non-verbal and mathematical skills, sat at the school in early October for the specialist academic places.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.wcsc.org.uk/academic-specialist-places/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "king-john-ability-test",
+    "name": {
+      "value": "The King John School ability test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "The King John School",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "School information describes a 30-minute multiple-choice Non-Verbal Reasoning paper for the ability places; some third-party guides instead reference the CSSE exam.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.thekjs.essex.sch.uk/Admissions/Admissions-Policy/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "osh-flexi-boarding-select-insight",
+    "name": {
+      "value": "Old Swinford Hospital flexi-boarding assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Cambridge CEM (Select Insight)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Cambridge Select Insight online academic ability test (with optional separate music/sport aptitude assessments), early October 2026; applies to flexi-boarding places only.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.oshsch.com/admissions",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "seag-entrance-assessment",
+    "name": {
+      "value": "SEAG Entrance Assessment",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Schools' Entrance Assessment Group (GL Assessment)",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Two assessment papers (14 and 21 November 2026), each containing English and Mathematics sections; produced with GL Assessment. Registration 18 May – 18 September 2026; results 23 January 2027.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://seagni.co.uk/",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "homewood-test",
+    "name": {
+      "value": "Homewood Test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "Homewood School and Sixth Form Centre",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "School-set ability test for the 20% 'Grammar Plus' places; sat early December 2026 for September 2027 entry.",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning",
+        "nonVerbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.homewood-school.co.uk/756/admissions",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  },
+  {
+    "id": "archbishops-school-canterbury-entrance-test",
+    "name": {
+      "value": "The Archbishop's School entrance test",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "provider": {
+      "value": "The Archbishop's School",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "exam_type": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "format": {
+      "value": "Competitive entrance test for up to 21 general-ability places (15% of 140).",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "subjects": {
+      "value": [
+        "english",
+        "maths",
+        "verbalReasoning"
+      ],
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "qualifying_score": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "familiarisation_url": {
+      "value": null,
+      "source": null,
+      "checked": null
+    },
+    "official_url": {
+      "value": "https://www.kent.gov.uk/__data/assets/pdf_file/0015/164040/Archbishop-School-admission-criteria-2025-2026.pdf",
+      "source": null,
+      "checked": null,
+      "seed": "app"
+    },
+    "cycles": [],
+    "notes": ""
+  }
+]
