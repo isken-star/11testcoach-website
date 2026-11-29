@@ -69,6 +69,13 @@ route. On routes, `qualifying_applies_to` (list of councils) limits where the
 route-wide pass mark is shown, and `"not_shared": true` stops the "other schools
 that use this test" list for a route that is really one test per school.
 
+Wording for tests outside England (used by the SEAG route for Northern Ireland):
+`year_group` ("Year 8" instead of "Year 7"), `area_label` ("Council area"
+instead of "Local authority"), `authority` (who runs admissions, for the "not
+connected to" line), `aka` (e.g. "the transfer test") and `key_events` (which
+event types appear in the key dates on school pages). A route with no
+`qualifying_score` is described by its "results", not a "pass mark".
+
 **Publish gate:** a school can only be published with name, admissions URL,
 places, who gets a place, and at least one admissions figure or open event.
 The build stops otherwise.

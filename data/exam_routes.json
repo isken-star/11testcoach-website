@@ -3558,35 +3558,36 @@
     "id": "seag-entrance-assessment",
     "name": {
       "value": "SEAG Entrance Assessment",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://seagni.co.uk/guidance/faqs",
+      "checked": "2026-11-29",
+      "quote": "The role of SEAG is to provide an Entrance Assessment with standardised outcomes (results) for pupils who will be transferring from primary school"
     },
     "provider": {
-      "value": "Schools' Entrance Assessment Group (GL Assessment)",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Schools' Entrance Assessment Group (SEAG). GL Assessment sets and marks the papers.",
+      "source": "https://seagni.co.uk/guidance/faqs",
+      "checked": "2026-11-29",
+      "quote": "The SEAG Entrance Assessment is being set and marked by GL Assessment."
     },
     "exam_type": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "seag",
+      "source": "https://seagni.co.uk/guidance/assessment-guide",
+      "checked": "2026-11-29",
+      "quote": "It is based entirely upon the content and syllabus of the statutory Northern Ireland Curriculum"
     },
     "format": {
-      "value": "Two assessment papers (14 and 21 November 2026), each containing English and Mathematics sections; produced with GL Assessment. Registration 18 May – 18 September 2026; results 23 January 2027.",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Two papers a week apart, both with the same format. Each starts with an untimed practice section (5 English and 5 maths questions) that doesn't count. Then comes a 60-minute main test of 56 questions: 28 English (punctuation, grammar, spelling and a comprehension passage) and 28 maths. Most questions are multiple choice with five options; the last few in each section are written answers. Answers go on a separate answer sheet, and pupils can start with either English or maths.",
+      "source": "https://seagni.co.uk/guidance/assessment-guide",
+      "checked": "2026-11-29",
+      "quote": "60 minutes to answer the 56 questions in the Main Test"
     },
     "subjects": {
       "value": [
-        "english",
-        "maths"
+        "English (or Gaeilge): comprehension, spelling, punctuation, grammar, vocabulary",
+        "Maths: number, measures, shape and space, money, probability, data"
       ],
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://seagni.co.uk/guidance/assessment-guide",
+      "checked": "2026-11-29",
+      "quote": "The SEAG Specification assesses knowledge and understanding in English (or Gaeilge) and Mathematics."
     },
     "qualifying_score": {
       "value": null,
@@ -3594,18 +3595,500 @@
       "checked": null
     },
     "familiarisation_url": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "https://seagni.co.uk/guidance/practice-materials",
+      "source": "https://seagni.co.uk/guidance/faqs",
+      "checked": "2026-11-29",
+      "quote": "All the Practice Papers, Answer Sheets and the “SEAG Practice Papers with Answer Keys –Parents’ Guide” are free to download from our website."
     },
     "official_url": {
       "value": "https://seagni.co.uk/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://seagni.co.uk/",
+      "checked": "2026-11-29"
     },
-    "cycles": [],
-    "notes": ""
+    "cycles": [
+      {
+        "entry_year": 2027,
+        "events": [
+          {
+            "event": "registration_opens",
+            "value": "2026-05-18",
+            "source": "https://seagni.co.uk/guidance/faqs",
+            "checked": "2026-11-29",
+            "quote": "The Registration period is open from 8am on Monday 18th May 2026 until 11:59pm on Friday 18th September 2026.",
+            "label": "SEAG registration opens (8am)"
+          },
+          {
+            "event": "registration_closes",
+            "value": "2026-09-18",
+            "source": "https://seagni.co.uk/guidance/faqs",
+            "checked": "2026-11-29",
+            "quote": "The Registration period is open from 8am on Monday 18th May 2026 until 11:59pm on Friday 18th September 2026.",
+            "label": "SEAG registration closes (11.59pm)"
+          },
+          {
+            "event": "test",
+            "value": "2026-11-14",
+            "source": "https://seagni.co.uk/guidance/assessment-guide",
+            "checked": "2026-11-29",
+            "quote": "SEAG Entrance Assessment Paper 1: Saturday 14th November 2026 (am)",
+            "label": "Paper 1"
+          },
+          {
+            "event": "test",
+            "value": "2026-11-21",
+            "source": "https://seagni.co.uk/guidance/assessment-guide",
+            "checked": "2026-11-29",
+            "quote": "SEAG Entrance Assessment Paper 2: Saturday 21st November 2026 (am)",
+            "label": "Paper 2"
+          },
+          {
+            "event": "other",
+            "value": "2026-12-09",
+            "source": "https://www.eani.org.uk/publication/key-dates-applying-for-a-post-primary-year-8-place-for-september-2027/key-dates",
+            "checked": "2026-11-29",
+            "quote": "9 December 2026 Admissions criteria published on EA Admissions website.",
+            "label": "Schools' 2027 admissions criteria published by the Education Authority"
+          },
+          {
+            "event": "results",
+            "value": "2027-01-23",
+            "source": "https://seagni.co.uk/guidance/faqs",
+            "checked": "2026-11-29",
+            "quote": "It is planned that SEAG results will be released on Saturday 23rd January 2027.",
+            "label": "Results (Statement of Outcomes) online"
+          },
+          {
+            "event": "other",
+            "value": "2027-01-27",
+            "source": "https://www.eani.org.uk/publication/key-dates-applying-for-a-post-primary-year-8-place-for-september-2027/key-dates",
+            "checked": "2026-11-29",
+            "quote": "27 January 2027 EA Connect opens at 12 noon for applications.",
+            "label": "Year 8 applications open on EA Connect (12 noon)"
+          },
+          {
+            "event": "caf_deadline",
+            "value": "2027-03-03",
+            "source": "https://www.eani.org.uk/publication/key-dates-applying-for-a-post-primary-year-8-place-for-september-2027/key-dates",
+            "checked": "2026-11-29",
+            "quote": "3 March 2027 EA Connect closes at 12 noon for applications, inc. birth certificates and supporting documents.",
+            "label": "Year 8 applications close on EA Connect (12 noon)"
+          },
+          {
+            "event": "offer_day",
+            "value": "2027-05-08",
+            "source": "https://www.eani.org.uk/publication/key-dates-applying-for-a-post-primary-year-8-place-for-september-2027/key-dates",
+            "checked": "2026-11-29",
+            "quote": "8 May 2027 Outcome of application issued via email or letter.",
+            "label": "Outcome of Year 8 applications sent"
+          }
+        ]
+      }
+    ],
+    "notes": "SEAG key-dates page showed garbled October registration dates on 2026-11-29; registration dates taken from SEAG FAQs + Guidance Notes PDF (both 18 May - 18 Sept). PDFs on assessment-guide page are S3 presigned links, so the page is cited.",
+    "page_slug": "seag-entrance-assessment",
+    "app_match": [
+      "english",
+      "maths"
+    ],
+    "year_group": "Year 8",
+    "area_label": "Council area",
+    "authority": "the Education Authority",
+    "aka": "the transfer test",
+    "glance": [
+      {
+        "label": "Who can sit it",
+        "value": "Children born between 2 July 2015 and 1 July 2016 who move to Year 8 in September 2027.",
+        "source": "https://seagni.co.uk/guidance/faqs",
+        "checked": "2026-11-29",
+        "quote": "Children born between 2nd July 2015 and 1st July 2016, who will be transferring from primary to Year 8 post- primary education in September 2027 are eligible to take the SEAG 2026 Entrance Assessment."
+      },
+      {
+        "label": "Which schools use it",
+        "value": "All 63 schools in Northern Ireland that select by academic ability, including grammar schools and some integrated colleges.",
+        "source": "https://seagni.co.uk/guidance/assessment-guide",
+        "checked": "2026-11-29",
+        "quote": "All 63 post-primary schools in N. Ireland which use academic selection are members of SEAG"
+      },
+      {
+        "label": "Cost",
+        "value": "£20 to register, waived for children entitled to Free School Meals.",
+        "source": "https://seagni.co.uk/guidance/assessment-guide",
+        "checked": "2026-11-29",
+        "quote": "The fee is £20 if the Pupil Application is submitted during the Registration Period."
+      },
+      {
+        "label": "Results",
+        "value": "A Total Standardised Age Score (TSAS) from 138 to 282, averaging 200, plus a Band from 1 (highest) to 6. Band 1 is the top 40% of children who sat it.",
+        "source": "https://seagni.co.uk/guidance/assessment-guide",
+        "checked": "2026-11-29",
+        "quote": "The Total SAS range is 138-282 with a mean (or average) of 200."
+      },
+      {
+        "label": "Is there a pass mark?",
+        "value": "No. Each school's governors decide how to use the results: by TSAS, by Band or both. A result isn't a place.",
+        "source": "https://seagni.co.uk/guidance/faqs",
+        "checked": "2026-11-29",
+        "quote": "Decisions relating to the Year 8 Admissions Criteria such as whether to use Total Standardised Age Score, Band, a combination of both or by some other method are entirely a matter for the Board of Governors of each SEAG school."
+      },
+      {
+        "label": "Where it's sat",
+        "value": "At one of the 63 member schools, chosen at registration. Where your child sits it makes no difference to which schools you can apply to.",
+        "source": "https://seagni.co.uk/guidance/faqs",
+        "checked": "2026-11-29",
+        "quote": "There is no connection between where a pupil sits the SEAG Entrance Assessment and the Post Primary Admissions Process."
+      },
+      {
+        "label": "In Irish",
+        "value": "A Gaeilge version is available at 12 of the centres.",
+        "source": "https://seagni.co.uk/guidance/assessment-guide",
+        "checked": "2026-11-29",
+        "quote": "12 of our Assessment Centres can provide the “Gaeilge version” of the Entrance Assessment as well as the “English version”."
+      }
+    ],
+    "faq_extra": [
+      {
+        "question": "Does my child have to sit both SEAG papers?",
+        "value": "Yes. The assessment is both papers together. A child who sits only one gets an estimated result marked 'e', and each school's criteria say how it treats an estimate.",
+        "source": "https://seagni.co.uk/guidance/faqs",
+        "checked": "2026-11-29",
+        "quote": "A pupil who only takes one paper (i.e., either Paper 1 or Paper 2 but not both) will not have completed the full Entrance Assessment."
+      },
+      {
+        "question": "What are the SEAG Bands?",
+        "value": "There are six. Band 1 is the top 40% of children who sat the assessment, and Bands 2 to 5 each hold the next 10%. Band 6 is the rest. The TSAS needed for each Band can shift slightly from year to year.",
+        "source": "https://seagni.co.uk/guidance/assessment-guide",
+        "checked": "2026-11-29",
+        "quote": "Although the Cohort Percentile needed for each Band remains the same from year to year, the TSAS needed for each Band may vary slightly from year to year."
+      },
+      {
+        "question": "Who decides which school my child gets?",
+        "value": "Not SEAG. You apply through the Education Authority's EA Connect, and each school's Board of Governors applies its own published admissions criteria.",
+        "source": "https://seagni.co.uk/guidance/faqs",
+        "checked": "2026-11-29",
+        "quote": "The Post Primary Admissions Process is run by the Education Authority – SEAG has no role in this."
+      }
+    ],
+    "schools_list": {
+      "value": [
+        {
+          "name": "Abbey Christian Brothers' Grammar School",
+          "town": "Newry",
+          "slug": "abbey-christian-brothers-grammar-school-11-plus"
+        },
+        {
+          "name": "Antrim Grammar School",
+          "town": "Antrim",
+          "slug": "antrim-grammar-school-11-plus"
+        },
+        {
+          "name": "Aquinas Diocesan Grammar School",
+          "town": "Belfast",
+          "slug": "aquinas-diocesan-grammar-school-11-plus"
+        },
+        {
+          "name": "Assumption Grammar School",
+          "town": "Ballynahinch",
+          "slug": "assumption-grammar-school-11-plus"
+        },
+        {
+          "name": "Ballyclare High School",
+          "town": "Ballyclare",
+          "slug": "ballyclare-high-school-11-plus"
+        },
+        {
+          "name": "Ballymena Academy",
+          "town": "Ballymena",
+          "slug": "ballymena-academy-11-plus"
+        },
+        {
+          "name": "Banbridge Academy",
+          "town": "Banbridge",
+          "slug": "banbridge-academy-11-plus"
+        },
+        {
+          "name": "Bangor Grammar School",
+          "town": "Bangor",
+          "slug": "bangor-grammar-school-11-plus"
+        },
+        {
+          "name": "Belfast High School",
+          "town": "Newtownabbey",
+          "slug": "belfast-high-school-11-plus"
+        },
+        {
+          "name": "Belfast Royal Academy",
+          "town": "Belfast",
+          "slug": "belfast-royal-academy-11-plus"
+        },
+        {
+          "name": "Bloomfield Collegiate",
+          "town": "Belfast",
+          "slug": "bloomfield-collegiate-11-plus"
+        },
+        {
+          "name": "Cambridge House Grammar School",
+          "town": "Ballymena",
+          "slug": "cambridge-house-grammar-school-11-plus"
+        },
+        {
+          "name": "Campbell College",
+          "town": "Belfast",
+          "slug": "campbell-college-11-plus"
+        },
+        {
+          "name": "Carrickfergus Grammar School",
+          "town": "Carrickfergus",
+          "slug": "carrickfergus-grammar-school-11-plus"
+        },
+        {
+          "name": "Christian Brothers' Grammar School",
+          "town": "Omagh",
+          "slug": "christian-brothers-grammar-school-11-plus"
+        },
+        {
+          "name": "Coleraine Grammar School",
+          "town": "Coleraine",
+          "slug": "coleraine-grammar-school-11-plus"
+        },
+        {
+          "name": "Dalriada School",
+          "town": "Ballymoney",
+          "slug": "dalriada-school-11-plus"
+        },
+        {
+          "name": "Dominican College",
+          "town": "Belfast",
+          "slug": "dominican-college-11-plus"
+        },
+        {
+          "name": "Down High School",
+          "town": "Downpatrick",
+          "slug": "down-high-school-11-plus"
+        },
+        {
+          "name": "Enniskillen Royal Grammar School",
+          "town": "Enniskillen",
+          "slug": "enniskillen-royal-grammar-school-11-plus"
+        },
+        {
+          "name": "Foyle College",
+          "town": "Londonderry",
+          "slug": "foyle-college-11-plus"
+        },
+        {
+          "name": "Friends' School Lisburn",
+          "slug": "friends-school-lisburn-11-plus"
+        },
+        {
+          "name": "Glenlola Collegiate",
+          "town": "Bangor",
+          "slug": "glenlola-collegiate-11-plus"
+        },
+        {
+          "name": "Grosvenor Grammar School",
+          "town": "Belfast",
+          "slug": "grosvenor-grammar-school-11-plus"
+        },
+        {
+          "name": "Hunterhouse College",
+          "town": "Belfast",
+          "slug": "hunterhouse-college-11-plus"
+        },
+        {
+          "name": "Lagan College",
+          "town": "Belfast",
+          "slug": "lagan-college-11-plus"
+        },
+        {
+          "name": "Larne Grammar School",
+          "town": "Larne",
+          "slug": "larne-grammar-school-11-plus"
+        },
+        {
+          "name": "Lecale Trinity Grammar School",
+          "town": "Downpatrick",
+          "slug": "lecale-trinity-grammar-school-11-plus"
+        },
+        {
+          "name": "Limavady Grammar School",
+          "town": "Limavady",
+          "slug": "limavady-grammar-school-11-plus"
+        },
+        {
+          "name": "Loreto Grammar School Omagh",
+          "slug": "loreto-grammar-school-omagh-11-plus"
+        },
+        {
+          "name": "Lumen Christi College",
+          "town": "Derry",
+          "slug": "lumen-christi-college-11-plus"
+        },
+        {
+          "name": "Methodist College Belfast",
+          "slug": "methodist-college-belfast-11-plus"
+        },
+        {
+          "name": "Mount Lourdes Grammar School",
+          "town": "Enniskillen",
+          "slug": "mount-lourdes-grammar-school-11-plus"
+        },
+        {
+          "name": "Omagh Academy Grammar School",
+          "town": "Omagh",
+          "slug": "omagh-academy-grammar-school-11-plus"
+        },
+        {
+          "name": "Our Lady and St Patrick's College, Knock",
+          "town": "Belfast",
+          "slug": "our-lady-and-st-patricks-college-knock-11-plus"
+        },
+        {
+          "name": "Our Lady's Grammar School",
+          "town": "Newry",
+          "slug": "our-ladys-grammar-school-11-plus"
+        },
+        {
+          "name": "Rainey Endowed School",
+          "town": "Magherafelt",
+          "slug": "rainey-endowed-school-11-plus"
+        },
+        {
+          "name": "Rathmore Grammar School",
+          "town": "Belfast",
+          "slug": "rathmore-grammar-school-11-plus"
+        },
+        {
+          "name": "Regent House School",
+          "town": "Newtownards",
+          "slug": "regent-house-school-11-plus"
+        },
+        {
+          "name": "Royal Belfast Academical Institution",
+          "town": "Belfast",
+          "slug": "royal-belfast-academical-institution-11-plus"
+        },
+        {
+          "name": "Royal School Armagh",
+          "slug": "royal-school-armagh-11-plus"
+        },
+        {
+          "name": "Royal School Dungannon",
+          "slug": "royal-school-dungannon-11-plus"
+        },
+        {
+          "name": "Sacred Heart Grammar School",
+          "town": "Newry",
+          "slug": "sacred-heart-grammar-school-11-plus"
+        },
+        {
+          "name": "Slemish College",
+          "town": "Ballymena",
+          "slug": "slemish-college-11-plus"
+        },
+        {
+          "name": "St Colman's College",
+          "town": "Newry",
+          "slug": "st-colmans-college-11-plus"
+        },
+        {
+          "name": "St Columb's College",
+          "town": "Derry",
+          "slug": "st-columbs-college-11-plus"
+        },
+        {
+          "name": "St Dominic's High School",
+          "town": "Belfast",
+          "slug": "st-dominics-high-school-11-plus"
+        },
+        {
+          "name": "St Joseph's Grammar School Donaghmore",
+          "town": "Dungannon",
+          "slug": "st-josephs-grammar-school-donaghmore-11-plus"
+        },
+        {
+          "name": "St Louis Grammar School Ballymena",
+          "slug": "st-louis-grammar-school-ballymena-11-plus"
+        },
+        {
+          "name": "St Louis Grammar School Kilkeel",
+          "slug": "st-louis-grammar-school-kilkeel-11-plus"
+        },
+        {
+          "name": "St Malachy's College",
+          "town": "Belfast",
+          "slug": "st-malachys-college-11-plus"
+        },
+        {
+          "name": "St Mary's Christian Brothers' Grammar School",
+          "town": "Belfast",
+          "slug": "st-marys-christian-brothers-grammar-school-11-plus"
+        },
+        {
+          "name": "St Mary's Grammar School Magherafelt",
+          "slug": "st-marys-grammar-school-magherafelt-11-plus"
+        },
+        {
+          "name": "St Michael's College",
+          "town": "Enniskillen",
+          "slug": "st-michaels-college-11-plus"
+        },
+        {
+          "name": "St Patrick's Academy Dungannon",
+          "slug": "st-patricks-academy-dungannon-11-plus"
+        },
+        {
+          "name": "Strabane Academy",
+          "town": "Strabane",
+          "slug": "strabane-academy-11-plus"
+        },
+        {
+          "name": "Strangford Integrated College",
+          "town": "Carrowdore",
+          "slug": "strangford-integrated-college-11-plus"
+        },
+        {
+          "name": "Strathearn School",
+          "town": "Belfast",
+          "slug": "strathearn-school-11-plus"
+        },
+        {
+          "name": "Sullivan Upper School",
+          "town": "Holywood",
+          "slug": "sullivan-upper-school-11-plus"
+        },
+        {
+          "name": "Thornhill College",
+          "town": "Derry",
+          "slug": "thornhill-college-11-plus"
+        },
+        {
+          "name": "Victoria College Belfast",
+          "slug": "victoria-college-belfast-11-plus"
+        },
+        {
+          "name": "Wallace High School",
+          "town": "Lisburn",
+          "slug": "wallace-high-school-11-plus"
+        },
+        {
+          "name": "Wellington College",
+          "town": "Belfast",
+          "slug": "wellington-college-11-plus"
+        }
+      ],
+      "source": "https://seagni.co.uk/about-us/member-schools",
+      "checked": "2026-11-29",
+      "quote": "63 SEAG Assessment Centres are all SEAG Member Schools."
+    },
+    "key_events": [
+      "registration_opens",
+      "registration_closes",
+      "test",
+      "results",
+      "other",
+      "caf_deadline",
+      "offer_day"
+    ]
   },
   {
     "id": "homewood-test",
