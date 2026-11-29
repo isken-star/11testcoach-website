@@ -450,7 +450,7 @@
       "name": "Lincolnshire",
       "slug": "lincolnshire"
     },
-    "exam_route": "lincolnshire-consortium-of-grammar-schools",
+    "exam_route": "caistor-grammar-school-test",
     "name": {
       "value": "Caistor Grammar School",
       "source": "https://cdn.yello.link/caistorgrammar/files/2025/12/CF-Admissions-Policy-2027-Entry.pdf",
@@ -7689,7 +7689,7 @@
       "name": "Lancashire",
       "slug": "lancashire"
     },
-    "exam_route": "lancashire-school-specific-grammar-test",
+    "exam_route": "lancashire-bacup-and-rawtenstall-grammar-school",
     "name": {
       "value": "Bacup and Rawtenstall Grammar School",
       "source": "https://www.brgs.org.uk/download/determined-admission-arrangements-2027/?wpdmdl=14987",
@@ -7801,7 +7801,7 @@
       "name": "Lancashire",
       "slug": "lancashire"
     },
-    "exam_route": "lancashire-school-specific-grammar-test",
+    "exam_route": "lancashire-clitheroe-royal-grammar-school",
     "name": {
       "value": "Clitheroe Royal Grammar School",
       "source": "https://crgs.org.uk/wp-content/uploads/2026/02/Clitheroe-Royal-Grammar-School-Determined-Admissions-Policy-2027-2028-1.pdf",
@@ -7923,7 +7923,7 @@
       "name": "Lancashire",
       "slug": "lancashire"
     },
-    "exam_route": "lancashire-school-specific-grammar-test",
+    "exam_route": "lancashire-lancaster-girls-grammar-school",
     "name": {
       "value": "Lancaster Girls' Grammar School",
       "source": "https://lancastergirls.reactfiles.co.uk/uploads/document/Determined-2027-Admissions-Policy.pdf?t=1780325761",
@@ -8045,7 +8045,7 @@
       "name": "Lancashire",
       "slug": "lancashire"
     },
-    "exam_route": "lancashire-school-specific-grammar-test",
+    "exam_route": "lancashire-lancaster-royal-grammar-school",
     "name": {
       "value": "Lancaster Royal Grammar School",
       "source": "https://www.lrgs.org.uk/attachments/download.asp?file=3997&type=pdf",

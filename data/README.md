@@ -142,3 +142,16 @@ footer in subjects/index.html, which every generated page copies.
 - `subject_examples.json` is written by `python3 tools/pick_subject_examples.py` (needs the app repo next door): one approved question per type, never one already in a sample paper, plus question and lesson counts. NVR diagrams go to `assets/subject-examples/`. Look at every NVR picture after re-picking; set `hide_stem` on a type whose app stem just repeats the options.
 
 Rebuild with `python3 tools/build_subjects.py`; `--check` fails if a page is stale.
+
+## Test formats and timelines on school pages
+
+Every school page shows its test's sourced format (provider, subjects, format) and a timeline for the latest entry year with dates: the test's own dates from `exam_routes.json` cycles, plus England's council application deadline (31 October) and national offer day (1 March, or the next working day) from `guide_facts.json`, added at build time by `with_national_dates()` in `tools/build_schools.py` where the route doesn't list its own. Northern Ireland (SEAG, Year 8) is left as it is. A page's title says "test dates" only when the test's own dates are shown.
+
+Research for the 49 tests without a guide page was added 2026-11-29; each route's `notes` field starts "Research 2026-11-29" with what couldn't be confirmed. Approximate dates ("Mid-October 2026") carry a `sort_date` for ordering. To re-check quotes:
+
+```bash
+python3 tools/check_route_quotes.py                 # every route (HTML, PDF and Word sources)
+python3 tools/check_route_quotes.py ROUTE_ID [...]  # some routes
+```
+
+"Found once punctuation is ignored" means the quote spans table cells; "wouldn't load" pages need checking in a browser.

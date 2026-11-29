@@ -237,10 +237,48 @@ def cycles_to_show(route):
     return cycles[-1], (cycles[-2] if len(cycles) > 1 else None)
 
 
+def with_national_dates(route, today):
+    """A copy of the route whose latest cycle also has England's council application deadline
+    and national offer day (from gov.uk, data/guide_facts.json) where the route doesn't give its
+    own. Every grammar school in England is applied for through the home council, so these
+    dates hold for each one. Routes outside England (year_group other than Year 7) are unchanged.
+    With no dated cycle at all, the cycle is the entry year whose offer day is still ahead."""
+    if route.get("year_group", "Year 7") != "Year 7":
+        return route
+    facts = json.loads((DATA / "guide_facts.json").read_text())["facts"]
+    r = json.loads(json.dumps(route))
+    cycle, _ = cycles_to_show(r)
+    if not cycle:
+        year = today.year + (1 if (today.month, today.day) >= (3, 1) else 0)
+        cycle = {"entry_year": year, "events": []}
+        r["cycles"] = r.get("cycles", []) + [cycle]
+    y = cycle["entry_year"]
+    have = {e["event"] for e in cycle["events"] if ok(e)}
+    offer = dt.date(y, 3, 1)
+    while offer.weekday() >= 5:  # "the next working day if it falls on a weekend"
+        offer += dt.timedelta(days=1)
+    for kind, fact, day in (("caf_deadline", facts["apply_deadline"], f"{y - 1}-10-31"),
+                            ("offer_day", facts["offer_day"], offer.isoformat())):
+        if kind not in have and ok(fact):
+            cycle["events"].append({"event": kind, "value": day, "source": fact["source"],
+                                    "checked": fact["checked"], "quote": fact["quote"], "national": True})
+    return r
+
+
+def has_test_dates(route):
+    """Whether the route's latest cycle has a sourced date of its own (not just the national ones)."""
+    cycle, _ = cycles_to_show(route)
+    return bool(cycle) and any(ok(e) and not e.get("national") for e in cycle["events"])
+
+
 def cycle_note(main, today):
     """A plain warning when the test date isn't known exactly or has passed."""
     tests = [e for e in sorted_events(main) if e["event"] == "test"]
     y = main["entry_year"]
+    if all(e.get("national") for e in sorted_events(main)):
+        return (f"We haven't found published dates for this test for September {y} entry yet, so check "
+                "the official admissions page for registration and the test day. The dates below are "
+                "England's council application deadline and offer day, which apply to every grammar school.")
     if not tests:
         return (f"The test date for September {y} entry hasn't been published yet. "
                 "The dates below are the ones that have been.")
@@ -708,6 +746,7 @@ def publish_problems(s):
 # ---------------------------------------------------------------- school page
 
 def build_school(s, route, ctx, shell, today):
+    route = with_national_dates(route, today)
     src = Sources()
     name = src.use("School name", s["name"])
     town = src.use("Town", s["town"])
@@ -793,7 +832,8 @@ def build_school(s, route, ctx, shell, today):
         nxt = sorted_events(cycle) if cycle else []
         for e in nxt:
             src.use(event_label(e), e)
-        key_events = route.get("key_events", ("registration_opens", "registration_closes", "test", "results"))
+        key_events = route.get("key_events", ("registration_opens", "registration_closes", "test", "results",
+                                              "caf_deadline", "offer_day"))
         key = [e for e in nxt if e["event"] in key_events]
         note = cycle_note(cycle, today) if cycle else None
         official_next = src.use("Next year's dates", route.get("next_dates_note"))
@@ -802,8 +842,9 @@ def build_school(s, route, ctx, shell, today):
         out.append(f"""    <section class="sch-sec" id="test">
       <h2>The {esc(test_name)}</h2>
       <p>{esc(name)} doesn't set its own 11+ paper. Children sit the {esc(test_name)}{f", which covers {esc(subject_list(in_sentence(x) for x in val(route['subjects'])))}" if ok(route['subjects']) else ''}.</p>
+      {f'<p><b>Format:</b> {esc(src.use("Test format", route["format"]))}</p>' if ok(route.get("format")) else ''}
       {f'<p class="sch-note">{esc(note)}</p>' if note else ''}
-      {f'<h3>Key dates for September {cycle["entry_year"]} entry</h3>' if key else ''}
+      {f'<h3>Timeline for September {cycle["entry_year"]} entry</h3>' if key else ''}
       {f'<ol class="sch-dates">{chr(10)}{date_list(key, today)}{chr(10)}      </ol>' if key else ''}
       <p><a class="btn ghost" href="{tpath}">Full {esc(test_name)} guide: format, all dates and how to prepare</a></p>
     </section>""")
@@ -824,7 +865,7 @@ def build_school(s, route, ctx, shell, today):
                                           ("Format", fmt)) if v]
         trows += labelled_rows(route.get("glance"), src)
         out.append(glance(trows, "The test at a glance", "exam"))
-        d = dates_section(route, src, today)
+        d = dates_section(route, src, today, "Timeline")
         if d:
             out.append(d)
         out.append(mid_cta(route, today, who))
@@ -885,7 +926,7 @@ def build_school(s, route, ctx, shell, today):
 
     # ---- meta
     # Promise only what the page shows: "test dates" only when there is a dates list.
-    has_dates = any('class="sch-dates"' in (x or "") for x in out)
+    has_dates = has_test_dates(route) and any('class="sch-dates"' in (x or "") for x in out)
     if has_dates and stats:
         options = (f"{name} 11+: places, test dates and admissions figures", f"{name} 11+: places and test dates")
     elif has_dates:
