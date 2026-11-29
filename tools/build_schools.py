@@ -23,6 +23,7 @@ import datetime as dt
 import html
 import json
 import re
+import unicodedata
 import sys
 from collections import OrderedDict, defaultdict
 from pathlib import Path
@@ -375,12 +376,44 @@ def cta_block(heading, line):
     </section>"""
 
 
-def school_card(s):
+def school_card(s, search=False):
     bits = [b for b in (val(s["town"]),
                         GENDER_LABELS.get(val(s["gender"]) or "", ""),
                         TYPE_LABELS.get(val(s["school_type"]) or "", "")) if b]
-    return (f'<a class="sch-card" href="/schools/{s["slug"]}/"><b>{esc(val(s["name"]))}</b>'
+    q = ""
+    if search:
+        words = " ".join(x for x in (val(s["name"]), s.get("short_name"), val(s["town"]),
+                                     council_of(s), s["region"], *bits) if x)
+        q = f' data-q="{esc(fold(words))}"'
+    return (f'<a class="sch-card" href="/schools/{s["slug"]}/"{q}><b>{esc(val(s["name"]))}</b>'
             f'<span>{esc(" · ".join(bits))}</span></a>')
+
+
+def fold(text):
+    """Lower case, no accents or punctuation: what the search box compares."""
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+# Regions run roughly from London outwards, then Northern Ireland.
+REGION_ORDER = ["Greater London", "South East England", "South West England", "East of England",
+                "East Midlands", "West Midlands", "North West England", "Yorkshire and the Humber",
+                "Northern Ireland"]
+
+
+def council_of(s):
+    """The council a school sits under on the hubs (our grouping, so seeded values count)."""
+    return (s.get("local_authority") or {}).get("value") or s["area"]["name"]
+
+
+def region_slug(region):
+    return re.sub(r"[^a-z0-9]+", "-", region.lower()).strip("-")
+
+
+def council_block(council, schools, hub, search=False):
+    head = f'<a href="/schools/{hub}/">{esc(council)}</a>' if hub else esc(council)
+    return (f'        <div class="sch-area"><h3>{head} <span class="sch-n">{len(schools)}</span></h3>'
+            '<div class="sch-cards">' + "".join(school_card(x, search) for x in schools) + "</div></div>")
 
 
 # ---------------------------------------------------------------- shared blocks
@@ -1018,10 +1051,10 @@ def build_area(area, schools, region, siblings, routes, shell, today):
                    + "".join(f'<a class="sch-card" href="{test_path(r)}"><b>{esc(val(r["name"]))}</b>'
                              f'<span>Format, dates, {"pass standard" if ok(r["qualifying_score"]) else "results"} and how to prepare</span></a>' for r in tests)
                    + "</div>\n    </section>")
-    if siblings:
-        out.append(f'    <section class="sch-sec">\n      <h2>Also in {esc(region)}</h2>\n      <p class="sch-links">'
-                   + " · ".join(f'<a href="/schools/{a["slug"]}/">{esc(a["name"])}</a>' for a in siblings)
-                   + "</p>\n    </section>")
+    out.append(f'    <section class="sch-sec">\n      <h2>Also in {esc(region)}</h2>\n      <p class="sch-links">'
+               + " · ".join([f'<a href="/schools/{region_slug(region)}/">All schools in {esc(region)}</a>']
+                            + [f'<a href="/schools/{a["slug"]}/">{esc(a["name"])}</a>' for a in siblings])
+               + "</p>\n    </section>")
     out.append(cta_block("Practise for the 11+ with Taco",
                          "Short lessons that teach each topic, then exam-style practice and timed mocks in "
                          "maths, English, verbal and non-verbal reasoning. <b>7-day free trial.</b>"))
@@ -1039,34 +1072,106 @@ def build_area(area, schools, region, siblings, routes, shell, today):
                 body="\n\n".join(out), jsonld=jsonld)
 
 
-def build_index(by_region, test_routes, shell):
+SEARCH_JS = """<script>
+  (function () {
+    var box = document.getElementById('sch-q'), count = document.getElementById('sch-count'),
+        none = document.getElementById('sch-none'), cards = document.querySelectorAll('[data-q]'),
+        total = cards.length;
+    function fold(t) { return t.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+    function run() {
+      var words = fold(box.value).split(' ').filter(Boolean), shown = 0;
+      cards.forEach(function (c) {
+        var hit = words.every(function (w) { return c.dataset.q.indexOf(w) > -1; });
+        c.hidden = !hit; if (hit) shown++;
+      });
+      document.querySelectorAll('.sch-area, .sch-region').forEach(function (g) {
+        g.hidden = !g.querySelector('[data-q]:not([hidden])');
+      });
+      count.textContent = words.length ? shown + (shown === 1 ? ' school matches' : ' schools match') : total + ' schools';
+      none.hidden = shown > 0;
+    }
+    box.addEventListener('input', run);
+    run();
+  })();
+</script>"""
+
+
+def build_index(regions, hubs, test_routes, shell):
+    """regions: {region: {council: [schools]}}; hubs: council -> hub slug (councils with their own page)."""
     crumb_html, crumb_ld = crumbs([("Home", "/"), ("Schools", "/schools/")])
+    total = sum(len(x) for r in regions.values() for x in r.values())
+    nav = "".join(f'<a href="#{region_slug(r)}">{esc(r)} <small>{sum(len(x) for x in c.values())}</small></a>'
+                  for r, c in regions.items())
     out = [f"    {crumb_html}",
-           """    <section class="page-head sch-head">
+           f"""    <section class="page-head sch-head">
       <div class="kicker">11+ school guides</div>
-      <h1 class="section-title">11+ guides by school</h1>
-      <p class="section-sub">For each school: Year 7 places, recent admissions figures, who gets a place, and the test it uses. Every fact is checked against the school's or council's own pages, and we leave a fact out rather than guess. More schools are being added.</p>
-    </section>"""]
+      <h1 class="section-title">Find your 11+ school</h1>
+      <p class="section-sub">Guides to {total} grammar and selective schools: Year 7 places, recent admissions figures, who gets a place, and the test each one uses. Every fact is checked against the school's or council's own pages.</p>
+      <div class="sch-find" role="search">
+        <label for="sch-q">Search by school, town or council</label>
+        <input id="sch-q" type="search" placeholder="e.g. Torbay, Reading or Tiffin" autocomplete="off" spellcheck="false">
+        <p id="sch-count" aria-live="polite"></p>
+      </div>
+      <nav class="sch-regions" aria-label="Jump to a region">{nav}</nav>
+    </section>""",
+           '    <p class="sch-none" id="sch-none" hidden>No school matches that. Try a town or council name, or pick a region above.</p>']
+    for region, councils in regions.items():
+        n = sum(len(x) for x in councils.values())
+        out.append(f'    <section class="sch-sec sch-region" id="{region_slug(region)}">\n'
+                   f'      <h2><a href="/schools/{region_slug(region)}/">{esc(region)}</a> <span class="sch-n">{n} schools</span></h2>\n'
+                   + "\n".join(council_block(c, xs, hubs.get(c), True) for c, xs in councils.items())
+                   + "\n    </section>")
     if test_routes:
-        out.append('    <section class="sch-sec">\n      <h2>By test</h2>\n      <div class="sch-cards">'
+        out.append('    <section class="sch-sec">\n      <h2>Guides to the tests</h2>\n      <div class="sch-cards">'
                    + "".join(f'<a class="sch-card" href="{test_path(r)}"><b>{esc(val(r["name"]))}</b>'
                              f'<span>Format, dates and {"pass standard" if ok(r["qualifying_score"]) else "results"}</span></a>' for r in test_routes)
                    + "</div>\n    </section>")
-    for region, areas in by_region.items():
-        blocks = []
-        for area, schools in areas:
-            blocks.append(f'        <div class="sch-area"><h3><a href="/schools/{area["slug"]}/">{esc(area["name"])}</a></h3>'
-                          '<div class="sch-cards">' + "".join(school_card(s) for s in schools) + "</div></div>")
-        out.append(f'    <section class="sch-sec">\n      <h2>{esc(region)}</h2>\n' + "\n".join(blocks) + "\n    </section>")
     out.append(cta_block("Practise for the 11+ with Taco",
                          "Short lessons that teach each topic, then exam-style practice and timed mocks in "
                          "maths, English, verbal and non-verbal reasoning. <b>7-day free trial.</b>"))
-    title = "11+ school guides: places, dates and entry scores | 11+ Test Coach"
-    description = ("11+ guides for grammar and selective schools: Year 7 places, admissions figures, "
-                   "who gets a place, the test each school uses and its dates.")
+    title = "Find your 11+ school: grammar school guides by region | 11+ Test Coach"
+    description = (f"Search {total} grammar and selective schools by name, town or council: Year 7 places, "
+                   "admissions figures, who gets a place, and the test each school uses.")
     jsonld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
                "url": f"{SITE}/schools/", "description": description, "inLanguage": "en-GB"}, crumb_ld]
     return page(shell, title=title, description=description, path="/schools/",
+                body="\n\n".join(out) + "\n" + SEARCH_JS, jsonld=jsonld)
+
+
+def build_region(region, councils, hubs, others, routes, shell):
+    slug = region_slug(region)
+    trail = [("Home", "/"), ("Schools", "/schools/"), (region, f"/schools/{slug}/")]
+    crumb_html, crumb_ld = crumbs(trail)
+    schools = [x for xs in councils.values() for x in xs]
+    out = [f"    {crumb_html}",
+           f"""    <section class="page-head sch-head">
+      <div class="kicker">11+ schools</div>
+      <h1 class="section-title">11+ schools in {esc(region)}</h1>
+      <p class="section-sub">Guides to {len(schools)} grammar and selective schools in {esc(region)}, by council: places, admissions figures, who gets a place, and the test each one uses.</p>
+    </section>"""]
+    out.append('    <section class="sch-sec">\n' + "\n".join(council_block(c, xs, hubs.get(c)) for c, xs in councils.items())
+               + "\n    </section>")
+    tests = [routes[r] for r in sorted({x["exam_route"] for x in schools}) if test_path(routes[r])]
+    if tests:
+        out.append('    <section class="sch-sec">\n      <h2>The tests</h2>\n      <div class="sch-cards">'
+                   + "".join(f'<a class="sch-card" href="{test_path(r)}"><b>{esc(val(r["name"]))}</b>'
+                             f'<span>Format, dates, {"pass standard" if ok(r["qualifying_score"]) else "results"} and how to prepare</span></a>' for r in tests)
+                   + "</div>\n    </section>")
+    out.append('    <section class="sch-sec">\n      <h2>Other regions</h2>\n      <p class="sch-links">'
+               + " · ".join(f'<a href="/schools/{region_slug(r)}/">{esc(r)}</a>' for r in others)
+               + "</p>\n    </section>")
+    out.append(cta_block("Practise for the 11+ with Taco",
+                         "Short lessons that teach each topic, then exam-style practice and timed mocks in "
+                         "maths, English, verbal and non-verbal reasoning. <b>7-day free trial.</b>"))
+    title = f"11+ schools in {region}: grammar school guides | 11+ Test Coach"
+    description = (f"11+ guides for {len(schools)} grammar and selective schools in {region}, by council "
+                   f"({', '.join(list(councils)[:4])}{' and more' if len(councils) > 4 else ''}). Places, admissions figures and test dates.")
+    jsonld = [
+        {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
+         "url": f"{SITE}/schools/{slug}/", "description": description, "inLanguage": "en-GB",
+         "hasPart": [{"@type": "WebPage", "name": val(x["name"]), "url": f"{SITE}/schools/{x['slug']}/"} for x in schools]},
+        crumb_ld]
+    return page(shell, title=title, description=description, path=f"/schools/{slug}/",
                 body="\n\n".join(out), jsonld=jsonld)
 
 
@@ -1127,15 +1232,39 @@ def build(today):
 
     areas = {s["area"]["slug"]: s["area"] for s in live}
     region_of = {s["area"]["slug"]: s["region"] for s in live}
+    missing = {r for r in region_of.values() if r not in REGION_ORDER}
+    if missing:
+        sys.exit(f"Add these regions to REGION_ORDER: {', '.join(sorted(missing))}")
     by_region = defaultdict(list)
     for slug, area in sorted(areas.items(), key=lambda kv: kv[1]["name"]):
         by_region[region_of[slug]].append((area, by_area[slug]))
+    # A council with its own hub keeps it. Councils with only a school or two were
+    # pooled under an area named after the region: the region hub replaces that page.
+    region_slugs = {region_slug(r) for r in REGION_ORDER}
+    hubs = {}
     for slug, area in areas.items():
-        siblings = [a for a, _ in by_region[region_of[slug]] if a["slug"] != slug]
+        if slug in region_slugs:
+            continue
+        for x in by_area[slug]:
+            hubs[council_of(x)] = slug
+        siblings = [a for a, _ in by_region[region_of[slug]] if a["slug"] != slug and a["slug"] not in region_slugs]
         files[f"schools/{slug}/index.html"] = build_area(area, by_area[slug], region_of[slug], siblings,
                                                          routes, shell, today)
         urls.append((f"/schools/{slug}/", max(school_lastmod[x["slug"]] for x in by_area[slug])))
-    files["schools/index.html"] = build_index(OrderedDict(sorted(by_region.items())), test_routes, shell)
+    regions = OrderedDict()
+    for r in REGION_ORDER:
+        xs = sorted((x for x in live if x["region"] == r), key=lambda x: (council_of(x), val(x["name"])))
+        if not xs:
+            continue
+        councils = OrderedDict()
+        for x in xs:
+            councils.setdefault(council_of(x), []).append(x)
+        regions[r] = councils
+    for r, councils in regions.items():
+        files[f"schools/{region_slug(r)}/index.html"] = build_region(r, councils, hubs, [o for o in regions if o != r],
+                                                                     routes, shell)
+        urls.append((f"/schools/{region_slug(r)}/", max(school_lastmod[x["slug"]] for xs in councils.values() for x in xs)))
+    files["schools/index.html"] = build_index(regions, hubs, test_routes, shell)
     urls.insert(0, ("/schools/", max((l for _, l in urls), default=today.isoformat())))
 
     return files, sitemap((ROOT / "sitemap.xml").read_text(), urls)
