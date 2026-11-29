@@ -112,3 +112,19 @@ python3 -m http.server 8899                    # preview at http://localhost:889
 Rebuild after every data change and commit the data and the generated pages
 together. Pages also mark dates as past or upcoming when they are built, so
 rebuild every few weeks during the admissions season even if no data changed.
+
+## Free sample papers (/11-plus-sample-papers/)
+
+`sample_papers.json` defines the hub copy and each paper: its sections, timings and
+`pick` rules (which question skills to draw from the app's bank). Our own questions
+only, always "<test>-style", never "official" or "past paper".
+
+```bash
+python3 tools/pick_samples.py     # needs the app repo next door: fills ids, writes
+                                  # sample_questions.json, sample_passages.json, assets/samples/*.png (NVR drawn like the app)
+python3 tools/build_samples.py    # writes 11-plus-sample-papers/ and its sitemap entries
+python3 tools/build_404.py        # 404.html in the site shell
+```
+
+Re-run all three builders (schools, samples, 404) after changing the header or
+footer in subjects/index.html, which every generated page copies.

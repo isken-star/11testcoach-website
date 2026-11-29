@@ -1,0 +1,602 @@
+{
+  "updated": "2026-11-29",
+  "hub": {
+    "title": "Free 11+ Sample Papers with Answers (GL, Kent, SEAG style) | 11+ Test Coach",
+    "description": "Free 11+ sample papers in GL, Kent Test, Bucks and SEAG style. Sit them online with a timer and instant marking, or print them with the answers. No sign-up.",
+    "h1": "Free 11+ sample papers with answers",
+    "lead": "Sit a paper online with a timer and instant marking, or print it with the answer key. Every question has a worked explanation. No sign-up, no email, nothing to download.",
+    "sections": [
+      [
+        "Which paper should we try?",
+        "<ul class=\"sch-list\"><li><b>Kent</b>: the <a href=\"/11-plus-sample-papers/kent-test-style/\">Kent Test-style paper</a>. The Kent Test is set by Quest Assessments; see the <a href=\"/11-plus-tests/kent-test/\">Kent Test guide</a>.</li><li><b>Buckinghamshire</b>: the <a href=\"/11-plus-sample-papers/bucks-style/\">Bucks-style paper</a> and the <a href=\"/11-plus-tests/buckinghamshire-secondary-transfer-test/\">Bucks test guide</a>.</li><li><b>Northern Ireland</b>: the <a href=\"/11-plus-sample-papers/seag-style/\">SEAG-style paper</a> and the <a href=\"/11-plus-tests/seag-entrance-assessment/\">SEAG guide</a>.</li><li><b>Most other grammar school areas</b> (for example Birmingham and the West Midlands): the <a href=\"/11-plus-sample-papers/gl-style/\">GL-style paper</a>. Not sure which test your school uses? <a href=\"/schools/\">Find your school</a>.</li></ul>"
+      ],
+      [
+        "How to use them",
+        "<p>Pick a quiet time and start the timer: the papers are short, so they show how your child copes with the pace as well as the questions. Encourage a guess rather than a blank, because 11+ papers don't take marks off for wrong answers. When the paper is marked, go through the explanations together: the questions your child got wrong are the most useful part.</p><p>A score on one short paper isn't a prediction of a pass. Real 11+ scores are standardised against every child who sits the test, and each area decides its own standard.</p>"
+      ],
+      [
+        "Official practice materials",
+        "<p>The test providers publish their own familiarisation materials, and they are worth doing first because they show the real layout and answer sheet. Our papers are extra practice in the same style. Links to the official materials are on each <a href=\"/11-plus-tests/\">test guide</a>.</p>"
+      ]
+    ],
+    "faq": [
+      [
+        "Are these real past papers?",
+        "No. They are our own questions, written in the style of each test. Real 11+ papers are not published as past papers, and the test providers don't allow their questions to be copied."
+      ],
+      [
+        "Are the sample papers really free?",
+        "Yes. There is no sign-up and no email address to give. The answers are marked in your browser, so nothing is sent to us."
+      ],
+      [
+        "Can we print them?",
+        "Yes. Use the Print button on any paper. The printed copy ends with the answers and explanations on a separate page."
+      ],
+      [
+        "What about CEM-style papers?",
+        "CEM no longer sets a grammar school 11+. The areas that used it now use GL Assessment, Quest Assessments or their own papers, so check which test your school uses on our school guides."
+      ],
+      [
+        "Where can we get more practice like this?",
+        "The 11+ Test Coach app has short lessons that teach each topic, then thousands of exam-style questions in all four subjects, timed mock tests, and Taco the hamster's hints. There's a 7-day free trial."
+      ]
+    ]
+  },
+  "papers": [
+    {
+      "slug": "gl-style",
+      "short": "GL-style sample paper",
+      "title": "GL-Style 11+ Sample Paper: Free, with Answers | 11+ Test Coach",
+      "description": "A free GL Assessment-style 11+ sample paper: English, verbal reasoning, maths and non-verbal reasoning, with a timer, instant marking and explanations. Print it or sit it online. No sign-up.",
+      "h1": "Free GL-style 11+ sample paper",
+      "lead": "Thirty questions across all four 11+ subjects, in the multiple-choice style of GL Assessment's tests: five options, one right answer. Sit it here with a timer and instant marking, or print it.",
+      "subjects": "English, verbal reasoning, maths, non-verbal reasoning",
+      "about": [
+        "GL Assessment sets the 11+ in many grammar school areas, including Buckinghamshire, Birmingham and the West Midlands, and Northern Ireland's SEAG test. Each area chooses its own mix of subjects, timings and number of questions, so a real paper may look different from this one.",
+        "Written by 11+ Test Coach in the style of GL Assessment's 11+ tests. Not produced by or affiliated with GL Assessment or any council."
+      ],
+      "tips": [
+        "Aim for about a minute a question. If one is taking too long, choose your best guess and move on.",
+        "Read every option before you choose: the wrong answers are often close.",
+        "For the verbal reasoning, it helps to write the alphabet along the top of a piece of paper and number it."
+      ],
+      "after": "Taco marks every question like this in the app, spots the topics your child finds hardest and suggests what to practise next.",
+      "test_line": "Every area's test is a little different. Our test guides explain the format, dates and results for each one.",
+      "test_links": [
+        [
+          "All 11+ test guides",
+          "/11-plus-tests/"
+        ],
+        [
+          "West Midlands test",
+          "/11-plus-tests/west-midlands-grammar-schools-test/"
+        ],
+        [
+          "Find your school",
+          "/schools/"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "English",
+          "minutes": 9,
+          "howto": "Read the passage, then answer the questions about it. Then answer the spelling, punctuation and grammar questions.",
+          "pick": {
+            "subject": "english",
+            "passage": "eng_passage_026",
+            "passage_questions": 4,
+            "skills": [
+              "error_line_spelling",
+              "error_line_punctuation",
+              "grammar_fit",
+              "closest_meaning"
+            ]
+          },
+          "ids": [
+            "eng_q_188",
+            "eng_q_189",
+            "eng_q_190",
+            "eng_q_192",
+            "eng_hp_059",
+            "eng_hp_164",
+            "eng_g28_042",
+            "eng_w3_078"
+          ]
+        },
+        {
+          "title": "Verbal reasoning",
+          "minutes": 9,
+          "howto": "Find the answer to each puzzle. Letters, codes and words follow a rule: work out the rule first.",
+          "pick": {
+            "subject": "verbal_reasoning",
+            "skills": [
+              "equal_letter_movement",
+              "paired_coding_rules",
+              "letter_number_positions",
+              "complete_the_sum",
+              "hidden_across_two_words",
+              "two_word_construction",
+              "insert_a_letter",
+              "precise_meaning",
+              "two_odd_ones_out",
+              "logical_implication"
+            ]
+          },
+          "ids": [
+            "vr_exp_letter_analogies_053",
+            "vr_exp_alphabet_codes_125",
+            "vr_exp_alphabet_codes_046",
+            "vr_hp_032",
+            "vr_w3_148",
+            "vr_t31_076",
+            "vr_hp_210",
+            "vr_exp_synonyms_012",
+            "vr_hp_187",
+            "vr_t31_097"
+          ]
+        },
+        {
+          "title": "Maths",
+          "minutes": 8,
+          "howto": "Work each question out on rough paper, then choose the answer. You can't use a calculator in the real test.",
+          "pick": {
+            "subject": "maths",
+            "skills": [
+              "multi_step_word_problem",
+              "fractions_of_amounts",
+              "percentage_word_problems",
+              "missing_terms",
+              "angles_in_triangle",
+              "area",
+              "averages",
+              "time_word_problems"
+            ]
+          },
+          "ids": [
+            "maths_g28_026",
+            "maths_g26_367",
+            "maths_g29_088",
+            "maths_g29_132",
+            "maths_g26_096",
+            "maths_g26_318",
+            "maths_g28_015",
+            "maths_g26_250"
+          ]
+        },
+        {
+          "title": "Non-verbal reasoning",
+          "minutes": 4,
+          "howto": "Look closely at the shapes. Work out what changes from one picture to the next, then choose the answer.",
+          "pick": {
+            "subject": "nvr",
+            "skills": [
+              "rotation_sequence",
+              "missing_matrix_cell",
+              "different_shading",
+              "horizontal_reflection"
+            ]
+          },
+          "ids": [
+            "nvr_w4_055",
+            "nvr_w6_884",
+            "nvr_w6_642",
+            "nvr_w6_527"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kent-test-style",
+      "short": "Kent Test-style paper",
+      "title": "Kent Test-Style Practice Paper (Free, with Answers) | 11+ Test Coach",
+      "description": "A free practice paper in the style of the Kent Test: English, maths, verbal and non-verbal reasoning, timed in sections like the real test. Instant marking and explanations, or print it.",
+      "h1": "Free Kent Test-style practice paper",
+      "lead": "Forty-two questions in the multiple-choice style of the Kent Test, in four timed sections: English, maths, verbal reasoning and non-verbal reasoning. Sit it here with instant marking, or print it.",
+      "subjects": "English, maths, verbal and non-verbal reasoning",
+      "about": [
+        "The Kent Test is set by Quest Assessments for Kent County Council. It has an English and maths paper, where each subject has a 5-minute practice and then a 25-minute test, and a reasoning paper of about an hour with verbal and non-verbal sections. There is also a 40-minute writing exercise that isn't marked. The answers go on a separate answer sheet that is marked by computer. Our sections are shorter than the real ones, so they make a good warm-up.",
+        "Written by 11+ Test Coach in the style of the Kent Test. Not produced by or affiliated with Quest Assessments or Kent County Council."
+      ],
+      "tips": [
+        "Time each section separately, as the real test does: stop when the time is up, then start the next section fresh.",
+        "In the real test you mark your answers on a separate sheet, so practise checking that each answer is next to the right question number.",
+        "A guess is better than a blank."
+      ],
+      "after": "Taco marks every question like this in the app, finds the topics your child finds hardest and builds them a plan for each day.",
+      "test_line": "Our Kent Test guide covers the format, registration and test dates, the pass standard and the grammar schools that use it.",
+      "test_links": [
+        [
+          "Kent Test guide",
+          "/11-plus-tests/kent-test/"
+        ],
+        [
+          "Kent grammar schools",
+          "/schools/kent/"
+        ],
+        [
+          "All free sample papers",
+          "/11-plus-sample-papers/"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "English",
+          "minutes": 12,
+          "howto": "Read the passage carefully, then answer the questions. Then answer the spelling, punctuation and vocabulary questions.",
+          "pick": {
+            "subject": "english",
+            "passage": "eng_passage_044",
+            "passage_questions": 5,
+            "skills": [
+              "error_line_spelling",
+              "error_line_punctuation",
+              "homophone_choice",
+              "commas",
+              "word_class",
+              "closest_meaning",
+              "opposite_meaning"
+            ]
+          },
+          "ids": [
+            "eng_q_461",
+            "eng_q_462",
+            "eng_q_463",
+            "eng_q_464",
+            "eng_q_465",
+            "eng_hp_075",
+            "eng_hp_136",
+            "eng_w4_227",
+            "eng_q_345",
+            "eng_exp_grammar_204",
+            "eng_w4_127",
+            "eng_w3_131"
+          ]
+        },
+        {
+          "title": "Maths",
+          "minutes": 12,
+          "howto": "Use rough paper for working out. No calculator.",
+          "pick": {
+            "subject": "maths",
+            "skills": [
+              "digit_value",
+              "negative_numbers",
+              "unit_conversion",
+              "change",
+              "scaling",
+              "remainders",
+              "equivalent_fractions",
+              "multi_step_problems",
+              "rounding",
+              "multi_step_multiplication",
+              "elapsed_time",
+              "percentage_of_amount"
+            ]
+          },
+          "ids": [
+            "maths_g26_246",
+            "maths_g29_040",
+            "maths_g26_239",
+            "maths_g26_399",
+            "maths_g26_123",
+            "maths_g29_063",
+            "maths_g26_275",
+            "maths_g26_306",
+            "maths_g29_029",
+            "maths_g26_262",
+            "maths_g29_156",
+            "maths_g26_142"
+          ]
+        },
+        {
+          "title": "Verbal reasoning",
+          "minutes": 10,
+          "howto": "Work out the rule behind each puzzle, then choose the answer.",
+          "pick": {
+            "subject": "verbal_reasoning",
+            "skills": [
+              "reverse_alphabet",
+              "word_code_matching",
+              "related_numbers",
+              "consecutive_hidden_word",
+              "make_a_word",
+              "shared_linking_word",
+              "contextual_opposition",
+              "semantic_category",
+              "ranking",
+              "letter_position_sums",
+              "alternating_patterns",
+              "multiple_meanings"
+            ]
+          },
+          "ids": [
+            "vr_exp_alphabet_codes_057",
+            "vr_hp_113",
+            "vr_hp_069",
+            "vr_g26_218",
+            "vr_hp_153",
+            "vr_q_142",
+            "vr_q_106",
+            "vr_w9_402",
+            "vr_w3_281",
+            "vr_w4_233",
+            "vr_w9_030",
+            "vr_w3_258"
+          ]
+        },
+        {
+          "title": "Non-verbal reasoning",
+          "minutes": 6,
+          "howto": "Look at what changes in each picture: shape, shading, size, number or direction.",
+          "pick": {
+            "subject": "nvr",
+            "skills": [
+              "shading_sequence",
+              "combined_row_and_column_rule",
+              "most_like",
+              "vertical_reflection",
+              "count_sequence",
+              "different_count"
+            ]
+          },
+          "ids": [
+            "nvr_w6_012",
+            "nvr_w5_211",
+            "nvr_hp_180",
+            "nvr_w6_444",
+            "nvr_w3_074",
+            "nvr_w6_699"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bucks-style",
+      "short": "Bucks-style sample paper",
+      "title": "Bucks 11+ Sample Paper (GL-Style, Free, with Answers) | 11+ Test Coach",
+      "description": "A free sample paper in the style of the Buckinghamshire Secondary Transfer Test: verbal skills, then maths and non-verbal skills. Instant marking and explanations, or print it.",
+      "h1": "Free Bucks 11+ style sample paper",
+      "lead": "Twenty-six questions laid out like Buckinghamshire's two papers: verbal skills first, then maths and non-verbal skills. Sit it here with instant marking, or print it.",
+      "subjects": "Verbal skills, maths, non-verbal reasoning",
+      "about": [
+        "Buckinghamshire's Secondary Transfer Test is set by GL Assessment and run by Buckinghamshire Council. It has two papers on the same day, each about 60 minutes including an introduction and practice examples: one covers verbal skills, the other mathematical and non-verbal skills. Our version is much shorter, so it works as a taster.",
+        "Written by 11+ Test Coach in the style of the Buckinghamshire Secondary Transfer Test. Not produced by or affiliated with GL Assessment or Buckinghamshire Council."
+      ],
+      "tips": [
+        "Do the two parts with a short break in between, like the real test.",
+        "Verbal skills mixes reading and word puzzles: read each instruction carefully, because they change from question to question.",
+        "If a question is taking too long, guess and move on."
+      ],
+      "after": "Taco marks every question like this in the app, finds the topics your child finds hardest and suggests what to practise next.",
+      "test_line": "Our Buckinghamshire guide covers the test format, registration and test dates, the qualifying score and the 13 grammar schools.",
+      "test_links": [
+        [
+          "Bucks test guide",
+          "/11-plus-tests/buckinghamshire-secondary-transfer-test/"
+        ],
+        [
+          "Buckinghamshire grammar schools",
+          "/schools/buckinghamshire/"
+        ],
+        [
+          "All free sample papers",
+          "/11-plus-sample-papers/"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Verbal skills",
+          "minutes": 15,
+          "howto": "Read the passage and answer the questions, then solve the word puzzles.",
+          "pick": {
+            "subject": "verbal_reasoning",
+            "skills": [
+              "shifted_alphabets",
+              "paired_transformations",
+              "beginning_word",
+              "word_completion",
+              "category_relationships",
+              "contextual_similarity",
+              "function_relationships",
+              "ordering_statements",
+              "definition",
+              "paired_word_completion"
+            ]
+          },
+          "ids": [
+            "vr_w3_236",
+            "vr_exp_letter_analogies_122",
+            "vr_exp_compound_words_012",
+            "vr_q_432",
+            "vr_g29_026",
+            "vr_t31_054",
+            "vr_q_051",
+            "vr_g28_019",
+            "vr_q_448",
+            "vr_exp_missing_letters_002"
+          ]
+        },
+        {
+          "title": "Reading",
+          "minutes": 7,
+          "howto": "Read the passage, then answer the questions about it.",
+          "pick": {
+            "subject": "english",
+            "passage": "eng_passage_041",
+            "passage_questions": 5,
+            "skills": [],
+            "exclude": [
+              "eng_q_449"
+            ]
+          },
+          "ids": [
+            "eng_q_446",
+            "eng_q_447",
+            "eng_q_448",
+            "eng_q_450"
+          ]
+        },
+        {
+          "title": "Maths",
+          "minutes": 8,
+          "howto": "Use rough paper. No calculator.",
+          "pick": {
+            "subject": "maths",
+            "skills": [
+              "ordering_decimals",
+              "multi_step_word_problem",
+              "unit_price",
+              "comparing_fractions",
+              "geometric_sequences",
+              "missing_numbers",
+              "digital_time"
+            ]
+          },
+          "ids": [
+            "maths_g28_046",
+            "maths_g28_032",
+            "maths_g29_118",
+            "maths_g26_192",
+            "maths_g26_267",
+            "maths_g26_298",
+            "maths_g28_073"
+          ]
+        },
+        {
+          "title": "Non-verbal reasoning",
+          "minutes": 5,
+          "howto": "Spot the rule in the shapes, then choose the answer.",
+          "pick": {
+            "subject": "nvr",
+            "skills": [
+              "position_sequence",
+              "column_rule",
+              "line_symmetry",
+              "clockwise_rotation",
+              "alternating_transformation"
+            ]
+          },
+          "ids": [
+            "nvr_w6_096",
+            "nvr_w6_1095",
+            "nvr_t31_117",
+            "nvr_w6_428",
+            "nvr_w6_279"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seag-style",
+      "short": "SEAG-style practice paper",
+      "title": "SEAG-Style Practice Paper: Free Transfer Test Practice | 11+ Test Coach",
+      "description": "28 English and maths questions in the style of Northern Ireland's SEAG Entrance Assessment: half a real paper, with a timer, instant marking and explanations. Print it or sit it online. Free, no sign-up.",
+      "h1": "Free SEAG-style practice paper",
+      "lead": "Fourteen English and fourteen maths questions in the style of the SEAG Entrance Assessment, Northern Ireland's transfer test. That's half a real paper, so give it 30 minutes.",
+      "subjects": "English and maths",
+      "about": [
+        "The SEAG Entrance Assessment is two papers a week apart, both with the same format. Each starts with an untimed practice section, then a 60-minute main test of 56 questions: 28 English and 28 maths. Most questions are multiple choice with five options, and the last few in each section are written answers. Our paper is all multiple choice.",
+        "Written by 11+ Test Coach in the style of the SEAG Entrance Assessment. Not produced by or affiliated with SEAG or GL Assessment."
+      ],
+      "tips": [
+        "In the real test you can start with either English or maths. Try both orders in practice and see which suits your child.",
+        "Sixty minutes for 56 questions is about a minute each, the same pace as this paper.",
+        "SEAG publishes its own practice papers with answers: do those as well, because they show the real answer sheet."
+      ],
+      "after": "Taco marks every question like this in the app, finds the topics your child finds hardest and builds them a plan for each day.",
+      "test_line": "Our SEAG guide covers the format, registration, test and results dates, how Bands and scores work, and the 63 schools that use the test.",
+      "test_links": [
+        [
+          "SEAG Entrance Assessment guide",
+          "/11-plus-tests/seag-entrance-assessment/"
+        ],
+        [
+          "Northern Ireland grammar schools",
+          "/schools/northern-ireland/"
+        ],
+        [
+          "All free sample papers",
+          "/11-plus-sample-papers/"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "English",
+          "minutes": 15,
+          "howto": "Read the poem, then answer the questions. Then answer the spelling, punctuation and grammar questions.",
+          "pick": {
+            "subject": "english",
+            "passage": "eng_passage_hp_07",
+            "passage_questions": 6,
+            "skills": [
+              "identify_misspelling",
+              "punctuation_choice",
+              "subject_verb_agreement",
+              "tense_consistency",
+              "synonyms",
+              "relative_clauses",
+              "fewer_less",
+              "pronoun_case"
+            ]
+          },
+          "ids": [
+            "eng_hp_303",
+            "eng_hp_304",
+            "eng_hp_305",
+            "eng_hp_306",
+            "eng_hp_309",
+            "eng_hp_310",
+            "eng_w4_210",
+            "eng_t31_149",
+            "eng_exp_grammar_179",
+            "eng_exp_grammar_026",
+            "eng_g26_104",
+            "eng_exp_grammar_047",
+            "eng_exp_grammar_002",
+            "eng_exp_grammar_322"
+          ]
+        },
+        {
+          "title": "Maths",
+          "minutes": 15,
+          "howto": "Use rough paper for working out. No calculator.",
+          "pick": {
+            "subject": "maths",
+            "skills": [
+              "missing_numbers",
+              "ordering_decimals",
+              "percentage_word_problems",
+              "unit_price",
+              "change",
+              "elapsed_time",
+              "length",
+              "two_d_shapes",
+              "angles_in_triangle",
+              "averages",
+              "fractions_of_amounts",
+              "range",
+              "identifying_fractions",
+              "multi_step_problems"
+            ]
+          },
+          "ids": [
+            "maths_g26_342",
+            "maths_g28_045",
+            "maths_g29_081",
+            "maths_g29_119",
+            "maths_g26_379",
+            "maths_g29_161",
+            "maths_g26_200",
+            "maths_g26_391",
+            "maths_g26_042",
+            "maths_g28_025",
+            "maths_g26_292",
+            "maths_g28_005",
+            "maths_g28_061",
+            "maths_g26_219"
+          ]
+        }
+      ]
+    }
+  ]
+}

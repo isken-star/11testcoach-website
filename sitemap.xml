@@ -7,45 +7,23 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/guide/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://11testcoach.co.uk/11-plus-sample-papers/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/kids/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://11testcoach.co.uk/11-plus-sample-papers/bucks-style/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/support/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://11testcoach.co.uk/11-plus-sample-papers/gl-style/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/privacy/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://11testcoach.co.uk/11-plus-sample-papers/kent-test-style/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/terms/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/subjects/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/taco/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/</loc>
+    <loc>https://11testcoach.co.uk/11-plus-sample-papers/seag-style/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -69,6 +47,28 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/guide/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/kids/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/privacy/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/abbey-christian-brothers-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -85,11 +85,19 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/antrim-and-newtownabbey/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/antrim-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/aquinas-diocesan-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/ards-and-north-down/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -121,6 +129,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/barnet/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/barton-court-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -137,11 +149,23 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/belfast/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/beths-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/bexley-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/bexley/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/birmingham/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -169,11 +193,19 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/bournemouth-christchurch-and-poole/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/bournemouth-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/bournemouth-school-for-girls-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/buckinghamshire/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -202,6 +234,10 @@
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/carres-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/causeway-coast-and-glens/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -277,6 +313,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/derry-city-and-strabane/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/devonport-high-school-for-boys-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -305,7 +345,23 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/east-midlands/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/east-of-england/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/ermysteds-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/essex/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/fermanagh-and-omagh/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -321,11 +377,19 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/gloucestershire/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/graveney-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/gravesend-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/greater-london/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -341,11 +405,19 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/harvey-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/heckmondwike-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/herschel-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/hertfordshire/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -382,6 +454,10 @@
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/kendrick-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/kent/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -433,6 +509,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/lancashire/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/lancaster-girls-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -450,6 +530,10 @@
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/lawrence-sheriff-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/lincolnshire/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -473,11 +557,27 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/medway/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/methodist-college-belfast-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/mid-and-east-antrim/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/mid-ulster/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/newport-girls-high-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/newry-mourne-and-down/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -490,6 +590,18 @@
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/north-halifax-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/north-west-england/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/north-yorkshire/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/northern-ireland/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -525,6 +637,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/plymouth/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/poole-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -537,15 +653,15 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/queen-elizabeths-grammar-school-alford-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/queen-elizabeths-grammar-school-faversham-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/queen-elizabeths-grammar-school-horncastle-11-plus/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/queen-elizabeths-grammar-school-alford-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -589,6 +705,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/reading/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/regent-house-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -609,6 +729,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/royal-grammar-school-high-wycombe-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/royal-latin-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -622,10 +746,6 @@
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/rugby-high-school-11-plus/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/st-ambrose-college-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -677,6 +797,18 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/slough/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/south-east-england/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/south-west-england/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/south-wilts-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -689,11 +821,19 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/southend-on-sea/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/spalding-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/spalding-high-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/st-ambrose-college-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -733,15 +873,15 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/st-olaves-and-st-saviours-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/st-patricks-academy-dungannon-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/st-thomas-more-high-school-11-plus/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/st-olaves-and-st-saviours-grammar-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -781,6 +921,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/sutton/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/the-crossley-heath-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -793,10 +937,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/schools/harvey-grammar-school-11-plus/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://11testcoach.co.uk/schools/the-judd-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -805,11 +945,11 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/schools/the-kings-the-cathedral-school-11-plus/</loc>
+    <loc>https://11testcoach.co.uk/schools/the-kings-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/schools/the-kings-school-11-plus/</loc>
+    <loc>https://11testcoach.co.uk/schools/the-kings-the-cathedral-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -825,10 +965,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/schools/royal-grammar-school-high-wycombe-11-plus/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://11testcoach.co.uk/schools/the-skinners-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -837,11 +973,11 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/schools/tiffin-girls-school-11-plus/</loc>
+    <loc>https://11testcoach.co.uk/schools/the-winston-churchill-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/schools/the-winston-churchill-school-11-plus/</loc>
+    <loc>https://11testcoach.co.uk/schools/tiffin-girls-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -850,6 +986,10 @@
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/tonbridge-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/torbay/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -862,6 +1002,10 @@
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/townley-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/trafford/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -897,6 +1041,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/warwickshire/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/watford-grammar-school-for-boys-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -914,6 +1062,10 @@
   </url>
   <url>
     <loc>https://11testcoach.co.uk/schools/west-kirby-grammar-school-11-plus/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/schools/west-midlands/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -945,6 +1097,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://11testcoach.co.uk/schools/wirral/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://11testcoach.co.uk/schools/woodford-county-high-school-11-plus/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -953,163 +1109,27 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/schools/newry-mourne-and-down/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/warwickshire/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/trafford/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/antrim-and-newtownabbey/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/belfast/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/buckinghamshire/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/lancashire/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/ards-and-north-down/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/kent/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/bexley/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/birmingham/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/lincolnshire/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/bournemouth-christchurch-and-poole/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/wirral/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/mid-and-east-antrim/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/medway/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/essex/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/fermanagh-and-omagh/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/torbay/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/causeway-coast-and-glens/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/hertfordshire/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/gloucestershire/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/plymouth/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/north-yorkshire/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/sutton/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/slough/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/reading/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/barnet/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/mid-ulster/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/southend-on-sea/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/derry-city-and-strabane/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/greater-london/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/south-east-england/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/south-west-england/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/east-of-england/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/east-midlands/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/west-midlands/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://11testcoach.co.uk/schools/north-west-england/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://11testcoach.co.uk/schools/yorkshire-and-the-humber/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://11testcoach.co.uk/schools/northern-ireland/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://11testcoach.co.uk/subjects/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/support/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/taco/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://11testcoach.co.uk/terms/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>

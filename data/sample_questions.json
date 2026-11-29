@@ -1,0 +1,3870 @@
+[
+ {
+  "id": "eng_q_188",
+  "subject": "english",
+  "text": "Read with what Berners-Lee did next, what does his boss's note suggest about the proposal?",
+  "answer": "a",
+  "explanation": "The answer is 'It was promising enough to pursue, though not yet clear': 'vague' means unclear and 'exciting' means promising, and he went on to write the first browser and server. He gave the code away rather than patenting it.",
+  "options": [
+   {
+    "id": "a",
+    "text": "It was promising enough to pursue, though not yet clear"
+   },
+   {
+    "id": "b",
+    "text": "It was turned down at first and accepted only later"
+   },
+   {
+    "id": "c",
+    "text": "It was clear in its details but rather dull to read"
+   },
+   {
+    "id": "d",
+    "text": "It excited the boss far more than Berners-Lee himself"
+   },
+   {
+    "id": "e",
+    "text": "It was approved once a patent had been agreed for it"
+   }
+  ],
+  "passage": "eng_passage_026"
+ },
+ {
+  "id": "eng_q_189",
+  "subject": "english",
+  "text": "What did he choose about patents?",
+  "answer": "e",
+  "explanation": "The answer is 'He gave code away rather than patenting'. He did warn about misuse later, but he never used a patent for it, and he wrote both the browser and the server.",
+  "options": [
+   {
+    "id": "a",
+    "text": "He patented the browser but not the server"
+   },
+   {
+    "id": "b",
+    "text": "He sold the code to fund research at CERN"
+   },
+   {
+    "id": "c",
+    "text": "He patented it to guard against misuse"
+   },
+   {
+    "id": "d",
+    "text": "He let CERN hold the patent for him"
+   },
+   {
+    "id": "e",
+    "text": "He gave code away rather than patenting"
+   }
+  ],
+  "passage": "eng_passage_026"
+ },
+ {
+  "id": "eng_q_190",
+  "subject": "english",
+  "text": "What citizenship topics does he raise?",
+  "answer": "c",
+  "explanation": "The answer is 'Data ownership and platform neutrality': he asks who owns data and whether platforms can be neutral. He says coding matters less than citizenship.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Coding skills and good web page design"
+   },
+   {
+    "id": "b",
+    "text": "Broken links and early NeXT computers"
+   },
+   {
+    "id": "c",
+    "text": "Data ownership and platform neutrality"
+   },
+   {
+    "id": "d",
+    "text": "Shared disks and physics research results"
+   },
+   {
+    "id": "e",
+    "text": "Patents and the prices of software"
+   }
+  ],
+  "passage": "eng_passage_026"
+ },
+ {
+  "id": "eng_q_192",
+  "subject": "english",
+  "text": "How does the final sentence connect with the questions 'Who owns data? Can platforms be neutral?'",
+  "answer": "d",
+  "explanation": "The answer is 'It shows the web raises questions all its users share': a public square belongs to everyone, so everyone must think about ownership and fairness. Berners-Lee says coding matters less than citizenship, so it is not only for coders.",
+  "options": [
+   {
+    "id": "a",
+    "text": "It shows physicists still decide who owns the web"
+   },
+   {
+    "id": "b",
+    "text": "It suggests those questions were settled long ago"
+   },
+   {
+    "id": "c",
+    "text": "It shows that only coders must answer such questions"
+   },
+   {
+    "id": "d",
+    "text": "It shows the web raises questions all its users share"
+   },
+   {
+    "id": "e",
+    "text": "It suggests platforms should close to keep data safe"
+   }
+  ],
+  "passage": "eng_passage_026"
+ },
+ {
+  "id": "eng_hp_059",
+  "subject": "english",
+  "text": "Find the section with a spelling mistake. If there is no mistake, choose N.",
+  "answer": "d",
+  "explanation": "The mistake is in section D: 'temprature' should be spelt 'temperature'. The rule: people often say it quickly and drop a syllable. Say it slowly: tem-PER-a-ture. N (no mistake) is tempting because the wrong spelling looks close to the real word, but every other section is correct.",
+  "options": [
+   {
+    "id": "a",
+    "text": "The scientist"
+   },
+   {
+    "id": "b",
+    "text": "recorded the water's"
+   },
+   {
+    "id": "c",
+    "text": "highest"
+   },
+   {
+    "id": "d",
+    "text": "temprature at noon."
+   },
+   {
+    "id": "e",
+    "text": "N — no mistake"
+   }
+  ]
+ },
+ {
+  "id": "eng_hp_164",
+  "subject": "english",
+  "text": "Find the section with a punctuation or capital letter mistake. If there is no mistake, choose N.",
+  "answer": "b",
+  "explanation": "The tickets belong to everyone, so it needs an apostrophe: everyone's.",
+  "options": [
+   {
+    "id": "a",
+    "text": "The bus driver"
+   },
+   {
+    "id": "b",
+    "text": "checked everyones"
+   },
+   {
+    "id": "c",
+    "text": "tickets before"
+   },
+   {
+    "id": "d",
+    "text": "we set off."
+   },
+   {
+    "id": "e",
+    "text": "N — no mistake"
+   }
+  ]
+ },
+ {
+  "id": "eng_g28_042",
+  "subject": "english",
+  "text": "Choose the correct spelling to complete the sentence: \"The baker ___ the dough until it was smooth.\"",
+  "answer": "e",
+  "explanation": "\"The baker kneaded the dough until it was smooth.\" — 'kneaded' is the correct spelling here.",
+  "options": [
+   {
+    "id": "a",
+    "text": "needed"
+   },
+   {
+    "id": "b",
+    "text": "kneeded"
+   },
+   {
+    "id": "c",
+    "text": "neded"
+   },
+   {
+    "id": "d",
+    "text": "kneadid"
+   },
+   {
+    "id": "e",
+    "text": "kneaded"
+   }
+  ]
+ },
+ {
+  "id": "eng_w3_078",
+  "subject": "english",
+  "text": "Which word is closest in meaning to 'genial'?",
+  "answer": "a",
+  "explanation": "'Friendly' is closest: 'genial' means cheerful, warm and pleasant to be with. 'Clever' is the trap – 'genial' looks like 'genius', but it describes warmth, not brains.",
+  "options": [
+   {
+    "id": "a",
+    "text": "friendly"
+   },
+   {
+    "id": "b",
+    "text": "gentle"
+   },
+   {
+    "id": "c",
+    "text": "clever"
+   },
+   {
+    "id": "d",
+    "text": "hostile"
+   },
+   {
+    "id": "e",
+    "text": "generous"
+   }
+  ]
+ },
+ {
+  "id": "vr_exp_letter_analogies_053",
+  "subject": "verbal_reasoning",
+  "text": "ML is to KI as ZD is to ( ? )",
+  "answer": "b",
+  "explanation": "The first letter changes by -2 and the second by -3, so ZD maps to XA.",
+  "options": [
+   {
+    "id": "a",
+    "text": "WB"
+   },
+   {
+    "id": "b",
+    "text": "XA"
+   },
+   {
+    "id": "c",
+    "text": "BG"
+   },
+   {
+    "id": "d",
+    "text": "XB"
+   },
+   {
+    "id": "e",
+    "text": "VX"
+   }
+  ]
+ },
+ {
+  "id": "vr_exp_alphabet_codes_125",
+  "subject": "verbal_reasoning",
+  "text": "In a code, WELL is written as XGOP. Using the same code, how is TUBA written?",
+  "answer": "c",
+  "explanation": "In this code the first letter moves forward 1, the next 2, then 3, and so on. WELL becomes XGOP, so TUBA becomes UWEE.",
+  "options": [
+   {
+    "id": "a",
+    "text": "XXDB"
+   },
+   {
+    "id": "b",
+    "text": "TVDD"
+   },
+   {
+    "id": "c",
+    "text": "UWEE"
+   },
+   {
+    "id": "d",
+    "text": "UVCB"
+   },
+   {
+    "id": "e",
+    "text": "SSYW"
+   }
+  ]
+ },
+ {
+  "id": "vr_exp_alphabet_codes_046",
+  "subject": "verbal_reasoning",
+  "text": "In a code, HAND is written as FYLB. Using the same code, how is RAIN written?",
+  "answer": "a",
+  "explanation": "Each letter moves back 2 places in the alphabet, so RAIN becomes PYGL.",
+  "options": [
+   {
+    "id": "a",
+    "text": "PYGL"
+   },
+   {
+    "id": "b",
+    "text": "OXFK"
+   },
+   {
+    "id": "c",
+    "text": "NWEJ"
+   },
+   {
+    "id": "d",
+    "text": "TCKP"
+   },
+   {
+    "id": "e",
+    "text": "QZHM"
+   }
+  ]
+ },
+ {
+  "id": "vr_hp_032",
+  "subject": "verbal_reasoning",
+  "text": "Find the missing number that makes both sides equal.\n8 × 8 + 8 = 23 + ?",
+  "answer": "e",
+  "explanation": "Work out the left side first: 8 × 8 + 8 = 72 (multiply or divide before you add or subtract). Then make the right side equal 72: 23 + 49 = 72.",
+  "options": [
+   {
+    "id": "a",
+    "text": "72"
+   },
+   {
+    "id": "b",
+    "text": "50"
+   },
+   {
+    "id": "c",
+    "text": "95"
+   },
+   {
+    "id": "d",
+    "text": "128"
+   },
+   {
+    "id": "e",
+    "text": "49"
+   }
+  ]
+ },
+ {
+  "id": "vr_w3_148",
+  "subject": "verbal_reasoning",
+  "text": "A four-letter word is hidden at the end of one word and the start of the next. Find it: \"The cow and her calf rested.\"",
+  "answer": "b",
+  "explanation": "WAND is hidden across 'cow and' (W + AND). DAWN uses some of the same letters, but they never appear in a row in this sentence.",
+  "options": [
+   {
+    "id": "a",
+    "text": "DAWN"
+   },
+   {
+    "id": "b",
+    "text": "WAND"
+   },
+   {
+    "id": "c",
+    "text": "WANT"
+   },
+   {
+    "id": "d",
+    "text": "CLAW"
+   },
+   {
+    "id": "e",
+    "text": "DOWN"
+   }
+  ]
+ },
+ {
+  "id": "vr_t31_076",
+  "subject": "verbal_reasoning",
+  "text": "Which word joins with 'shoe' to make a compound word?",
+  "answer": "a",
+  "explanation": "'shoe' + 'lace' makes 'shoelace'.",
+  "options": [
+   {
+    "id": "a",
+    "text": "lace"
+   },
+   {
+    "id": "b",
+    "text": "strap"
+   },
+   {
+    "id": "c",
+    "text": "cord"
+   },
+   {
+    "id": "d",
+    "text": "buckle"
+   },
+   {
+    "id": "e",
+    "text": "thread"
+   }
+  ]
+ },
+ {
+  "id": "vr_hp_210",
+  "subject": "verbal_reasoning",
+  "text": "Find the ONE letter that will complete the word in front of the brackets AND begin the word after the brackets. The same letter must fit both pairs.\nfro ( ? ) ust\nle ( ? ) own",
+  "answer": "b",
+  "explanation": "The letter is g: fro + g = frog and g + ust = gust; le + g = leg and g + own = gown. It is the only option that makes all four words. Option m works for the first pair (from, must), but 'lem' is not a word; option d works for the second pair (led, down), but 'frod' is not a word.",
+  "options": [
+   {
+    "id": "a",
+    "text": "d"
+   },
+   {
+    "id": "b",
+    "text": "g"
+   },
+   {
+    "id": "c",
+    "text": "m"
+   },
+   {
+    "id": "d",
+    "text": "j"
+   },
+   {
+    "id": "e",
+    "text": "t"
+   }
+  ]
+ },
+ {
+  "id": "vr_exp_synonyms_012",
+  "subject": "verbal_reasoning",
+  "text": "Which word means the same, or nearly the same, as 'abundant'?",
+  "answer": "b",
+  "explanation": "'Abundant' means existing in large numbers or amounts, so 'plentiful' is the closest match. 'Enormous' is wrong because it means very big in size, not great in number.",
+  "options": [
+   {
+    "id": "a",
+    "text": "absent"
+   },
+   {
+    "id": "b",
+    "text": "plentiful"
+   },
+   {
+    "id": "c",
+    "text": "scarce"
+   },
+   {
+    "id": "d",
+    "text": "enormous"
+   },
+   {
+    "id": "e",
+    "text": "valuable"
+   }
+  ]
+ },
+ {
+  "id": "vr_hp_187",
+  "subject": "verbal_reasoning",
+  "text": "Three of these words are related in some way. Which TWO words do not belong with the other three?\nraucous, mute, rowdy, hushed, boisterous",
+  "answer": "d",
+  "explanation": "Raucous, rowdy and boisterous all describe noisy, lively behaviour. Mute means silent and hushed means very quiet, the opposite. Raucous is tempting to remove because it is less familiar, but it means harsh and loud.",
+  "options": [
+   {
+    "id": "a",
+    "text": "mute and boisterous"
+   },
+   {
+    "id": "b",
+    "text": "raucous and mute"
+   },
+   {
+    "id": "c",
+    "text": "rowdy and hushed"
+   },
+   {
+    "id": "d",
+    "text": "mute and hushed"
+   },
+   {
+    "id": "e",
+    "text": "raucous and rowdy"
+   }
+  ]
+ },
+ {
+  "id": "vr_t31_097",
+  "subject": "verbal_reasoning",
+  "text": "Every runner who finished the race got a medal. Kofi did not get a medal. What must be true?",
+  "answer": "b",
+  "explanation": "Finishing guarantees a medal, so no medal means he did not finish.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Kofi came last"
+   },
+   {
+    "id": "b",
+    "text": "Kofi did not finish the race"
+   },
+   {
+    "id": "c",
+    "text": "Kofi did not enter the race"
+   },
+   {
+    "id": "d",
+    "text": "The medals ran out"
+   },
+   {
+    "id": "e",
+    "text": "Kofi finished but refused a medal"
+   }
+  ]
+ },
+ {
+  "id": "maths_g28_026",
+  "subject": "maths",
+  "text": "It takes 3 craftspeople 4 days to make 3 stools (one each). How many days would it take 6 craftspeople to make 15 stools? Assume everyone works at the same speed.",
+  "answer": "a",
+  "explanation": "One person makes one stool in 4 days, so 15 stools need 15 × 4 = 60 person-days. 60 ÷ 6 craftspeople = 10 days.",
+  "options": [
+   {
+    "id": "a",
+    "text": "10 days"
+   },
+   {
+    "id": "b",
+    "text": "14 days"
+   },
+   {
+    "id": "c",
+    "text": "6 days"
+   },
+   {
+    "id": "d",
+    "text": "4 days"
+   },
+   {
+    "id": "e",
+    "text": "20 days"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_367",
+  "subject": "maths",
+  "text": "Ben had £128, then spent 3/8 of it on a game and £3 on a snack. How much money is left?",
+  "answer": "d",
+  "explanation": "3/8 of £128: £128 ÷ 8 × 3 = £48. Spent altogether: £48 + £3 = £51. Left: £128 − £51 = £77.",
+  "options": [
+   {
+    "id": "a",
+    "text": "£74"
+   },
+   {
+    "id": "b",
+    "text": "£109"
+   },
+   {
+    "id": "c",
+    "text": "£17"
+   },
+   {
+    "id": "d",
+    "text": "£77"
+   },
+   {
+    "id": "e",
+    "text": "£13"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_088",
+  "subject": "maths",
+  "text": "A game usually costs £160. In a sale it is reduced by 25%. What is the sale price?",
+  "answer": "b",
+  "explanation": "25% of £160 is £40. £160 − £40 = £120.",
+  "options": [
+   {
+    "id": "a",
+    "text": "£40"
+   },
+   {
+    "id": "b",
+    "text": "£120"
+   },
+   {
+    "id": "c",
+    "text": "£160"
+   },
+   {
+    "id": "d",
+    "text": "£130"
+   },
+   {
+    "id": "e",
+    "text": "£140"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_132",
+  "subject": "maths",
+  "text": "What is the missing number in this sequence? 3, 10, ?, 24, 31",
+  "answer": "d",
+  "explanation": "The sequence goes up in 7s, so the missing number is 17.",
+  "options": [
+   {
+    "id": "a",
+    "text": "24"
+   },
+   {
+    "id": "b",
+    "text": "10"
+   },
+   {
+    "id": "c",
+    "text": "18"
+   },
+   {
+    "id": "d",
+    "text": "17"
+   },
+   {
+    "id": "e",
+    "text": "16"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_096",
+  "subject": "maths",
+  "text": "The angles in a triangle add to 180°. Two angles are 83° and 30°. What is the third angle?",
+  "answer": "d",
+  "explanation": "180° − 83° − 30° = 67°.",
+  "options": [
+   {
+    "id": "a",
+    "text": "73°"
+   },
+   {
+    "id": "b",
+    "text": "57°"
+   },
+   {
+    "id": "c",
+    "text": "83°"
+   },
+   {
+    "id": "d",
+    "text": "67°"
+   },
+   {
+    "id": "e",
+    "text": "72°"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_318",
+  "subject": "maths",
+  "text": "A rectangle has an area of 130 cm². Its length is 13 cm. What is its perimeter?",
+  "answer": "e",
+  "explanation": "Width = 130 ÷ 13 = 10 cm. Perimeter = 2 × (13 + 10) = 46 cm.",
+  "options": [
+   {
+    "id": "a",
+    "text": "32 cm"
+   },
+   {
+    "id": "b",
+    "text": "36 cm"
+   },
+   {
+    "id": "c",
+    "text": "16 cm"
+   },
+   {
+    "id": "d",
+    "text": "42 cm"
+   },
+   {
+    "id": "e",
+    "text": "46 cm"
+   }
+  ]
+ },
+ {
+  "id": "maths_g28_015",
+  "subject": "maths",
+  "text": "Chloe has 5 scores with a mean of 29. The first 4 scores are 22, 28, 32, 30. What is the last score?",
+  "answer": "b",
+  "explanation": "The total must be 29 × 5 = 145. Subtracting the known scores (112) leaves 33.",
+  "options": [
+   {
+    "id": "a",
+    "text": "34"
+   },
+   {
+    "id": "b",
+    "text": "33"
+   },
+   {
+    "id": "c",
+    "text": "32"
+   },
+   {
+    "id": "d",
+    "text": "29"
+   },
+   {
+    "id": "e",
+    "text": "38"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_250",
+  "subject": "maths",
+  "text": "Three lessons of 55 minutes run one after another, with a 20-minute break between lessons. The first lesson starts at 10:25. What time does the last lesson finish?",
+  "answer": "b",
+  "explanation": "Lesson time: 3 × 55 = 165 minutes. There are 2 breaks BETWEEN 3 lessons: 2 × 20 = 40 minutes. 205 minutes after 10:25 is 13:50.",
+  "options": [
+   {
+    "id": "a",
+    "text": "14:15"
+   },
+   {
+    "id": "b",
+    "text": "13:50"
+   },
+   {
+    "id": "c",
+    "text": "14:00"
+   },
+   {
+    "id": "d",
+    "text": "14:10"
+   },
+   {
+    "id": "e",
+    "text": "14:05"
+   }
+  ]
+ },
+ {
+  "id": "nvr_w4_055",
+  "subject": "nvr",
+  "text": "Which shape comes next in the sequence?",
+  "answer": "b",
+  "explanation": "Each shape turns 135° clockwise; the next rotation is 45°.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w4_055-a.png",
+    "w": 68,
+    "h": 68
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w4_055-b.png",
+    "w": 68,
+    "h": 68
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w4_055-c.png",
+    "w": 68,
+    "h": 68
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w4_055-d.png",
+    "w": 68,
+    "h": 68
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w4_055-e.png",
+    "w": 68,
+    "h": 68
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w4_055.png",
+  "stem_w": 581,
+  "stem_h": 140
+ },
+ {
+  "id": "nvr_w6_884",
+  "subject": "nvr",
+  "text": "Which option completes the grid?",
+  "answer": "e",
+  "explanation": "Every row and every column has one of each outer shape; the number of dots goes up by one along each row, and each row starts one higher than the row above. Work out each feature for the missing square from its row and its column, then find the option that has them all.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_884-a.png",
+    "w": 171,
+    "h": 171
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_884-b.png",
+    "w": 171,
+    "h": 171
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_884-c.png",
+    "w": 171,
+    "h": 171
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_884-d.png",
+    "w": 171,
+    "h": 171
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_884-e.png",
+    "w": 171,
+    "h": 171
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_884.png",
+  "stem_w": 521,
+  "stem_h": 544
+ },
+ {
+  "id": "nvr_w6_642",
+  "subject": "nvr",
+  "text": "Which option is the odd one out?",
+  "answer": "b",
+  "explanation": "In the other four figures there are exactly as many black shapes as striped shapes. The odd one breaks this.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_642-a.png",
+    "w": 104,
+    "h": 104
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_642-b.png",
+    "w": 104,
+    "h": 104
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_642-c.png",
+    "w": 104,
+    "h": 104
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_642-d.png",
+    "w": 104,
+    "h": 104
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_642-e.png",
+    "w": 104,
+    "h": 104
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_642.png",
+  "stem_w": 613,
+  "stem_h": 100
+ },
+ {
+  "id": "nvr_w6_527",
+  "subject": "nvr",
+  "text": "Which option shows the figure reflected in the horizontal mirror line?",
+  "answer": "b",
+  "explanation": "Reflect the figure in the horizontal mirror line.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_527-a.png",
+    "w": 132,
+    "h": 132
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_527-b.png",
+    "w": 132,
+    "h": 132
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_527-c.png",
+    "w": 132,
+    "h": 132
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_527-d.png",
+    "w": 132,
+    "h": 132
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_527-e.png",
+    "w": 132,
+    "h": 132
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_527.png",
+  "stem_w": 390,
+  "stem_h": 365
+ },
+ {
+  "id": "eng_q_461",
+  "subject": "english",
+  "text": "The writer says Ada's lessons 'did not crush her imagination. Instead, they gave it tools.' Which detail best shows this?",
+  "answer": "d",
+  "explanation": "The answer is 'She tested paper, silk and feathers for her wings': it joins her imaginative goal (wings to fly) with a careful scientific method. Daily maths shows only the lessons, and deciding to fly shows only the imagination.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Her mother made her study mathematics every day"
+   },
+   {
+    "id": "b",
+    "text": "She decided at twelve that she was going to fly"
+   },
+   {
+    "id": "c",
+    "text": "Her mother urged her to put her studies first"
+   },
+   {
+    "id": "d",
+    "text": "She tested paper, silk and feathers for her wings"
+   },
+   {
+    "id": "e",
+    "text": "She was meant to become less wild than her father"
+   }
+  ],
+  "passage": "eng_passage_044"
+ },
+ {
+  "id": "eng_q_462",
+  "subject": "english",
+  "text": "In the final sentence, what does the word 'soar' suggest about Ada's work on the Analytical Engine?",
+  "answer": "a",
+  "explanation": "The answer is 'It let her mind reach heights her body never did': 'soar' is figurative: she never flew, but her thinking rose to great heights. The 'mother' option is a trap, because her later work was mathematical, exactly what her mother wanted.",
+  "options": [
+   {
+    "id": "a",
+    "text": "It let her mind reach heights her body never did"
+   },
+   {
+    "id": "b",
+    "text": "It finally gave her the chance to build her wings"
+   },
+   {
+    "id": "c",
+    "text": "It made her far more famous than her father"
+   },
+   {
+    "id": "d",
+    "text": "It let her rise above her mother's wish for maths"
+   },
+   {
+    "id": "e",
+    "text": "It carried her ideas far beyond the shores of England"
+   }
+  ],
+  "passage": "eng_passage_044"
+ },
+ {
+  "id": "eng_q_463",
+  "subject": "english",
+  "text": "What does the writer mean by saying Ada's lessons 'gave it tools'?",
+  "answer": "c",
+  "explanation": "'It' refers to Ada's imagination. The lessons gave her imagination ways of working, which is why she then approached flying like a scientist.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Her mother bought her real tools so that she could build wings"
+   },
+   {
+    "id": "b",
+    "text": "Her lessons stopped her from imagining anything at all"
+   },
+   {
+    "id": "c",
+    "text": "Her training helped her explore ideas in a careful, organised way"
+   },
+   {
+    "id": "d",
+    "text": "She studied woodwork instead of the subjects her mother chose"
+   },
+   {
+    "id": "e",
+    "text": "Her father sent her a toolbox as a birthday present"
+   }
+  ],
+  "passage": "eng_passage_044"
+ },
+ {
+  "id": "eng_q_464",
+  "subject": "english",
+  "text": "What is ironic about Lady Byron's plan for Ada's education?",
+  "answer": "b",
+  "explanation": "The answer is: Mathematics, meant to tame Ada's imagination, gave it new strength. Lady Byron hoped logic would stop Ada becoming wild, but the passage says her lessons did not crush her imagination and instead 'gave it tools'.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Ada learned poetry from her father instead"
+   },
+   {
+    "id": "b",
+    "text": "Mathematics, meant to tame Ada's imagination, gave it new strength"
+   },
+   {
+    "id": "c",
+    "text": "Ada refused to study mathematics at all"
+   },
+   {
+    "id": "d",
+    "text": "Lady Byron did not really like mathematics"
+   },
+   {
+    "id": "e",
+    "text": "The lessons made Ada exactly as wild as her father"
+   }
+  ],
+  "passage": "eng_passage_044"
+ },
+ {
+  "id": "eng_q_465",
+  "subject": "english",
+  "text": "The paragraph about Ada never flying ends: 'But the habits she had practised... stayed with her.' Why does the writer end it this way?",
+  "answer": "e",
+  "explanation": "The answer is 'To link her childhood to the work she did later': the 'But' turns from failure to what lasted, preparing for her work with Babbage. Her mother's plan was to stop her being wild, yet the passage says her imagination was not crushed, so that option goes too far.",
+  "options": [
+   {
+    "id": "a",
+    "text": "To show that her failure to fly was her mother's fault"
+   },
+   {
+    "id": "b",
+    "text": "To suggest she went back to Flyology once she was well"
+   },
+   {
+    "id": "c",
+    "text": "To show that her mother's plan for logic had worked"
+   },
+   {
+    "id": "d",
+    "text": "To show she kept dreaming of flight all her life"
+   },
+   {
+    "id": "e",
+    "text": "To link her childhood to the work she did later"
+   }
+  ],
+  "passage": "eng_passage_044"
+ },
+ {
+  "id": "eng_hp_075",
+  "subject": "english",
+  "text": "Find the section with a spelling mistake. If there is no mistake, choose N.",
+  "answer": "e",
+  "explanation": "There is no mistake, so the answer is N. The tricky word is 'millennium', and it is spelt correctly: it has a double l and a double n. 'Mille' means thousand and 'annus' means year, and both bring a double letter. Every other word is spelt correctly too, so choosing a section here would be a mistake.",
+  "options": [
+   {
+    "id": "a",
+    "text": "People across"
+   },
+   {
+    "id": "b",
+    "text": "the world celebrated"
+   },
+   {
+    "id": "c",
+    "text": "the new millennium"
+   },
+   {
+    "id": "d",
+    "text": "with fireworks."
+   },
+   {
+    "id": "e",
+    "text": "N — no mistake"
+   }
+  ]
+ },
+ {
+  "id": "eng_hp_136",
+  "subject": "english",
+  "text": "Find the section with a punctuation or capital letter mistake. If there is no mistake, choose N.",
+  "answer": "c",
+  "explanation": "'I' is always a capital letter when you mean yourself, so 'i' in section C is wrong. 'rugby' is a sport, not a name, so it stays small.",
+  "options": [
+   {
+    "id": "a",
+    "text": "My brother supports"
+   },
+   {
+    "id": "b",
+    "text": "Manchester United,"
+   },
+   {
+    "id": "c",
+    "text": "but my sister and i"
+   },
+   {
+    "id": "d",
+    "text": "prefer rugby."
+   },
+   {
+    "id": "e",
+    "text": "N — no mistake"
+   }
+  ]
+ },
+ {
+  "id": "eng_w4_227",
+  "subject": "english",
+  "text": "Choose the word that completes the sentence correctly: Yesterday, the detectives ___ over the map for hours.",
+  "answer": "e",
+  "explanation": "The answer is 'pored': to pore over something means to study it closely, and 'Yesterday' needs the past tense. The trap is 'poured', which is what you do with a drink.",
+  "options": [
+   {
+    "id": "a",
+    "text": "poured"
+   },
+   {
+    "id": "b",
+    "text": "pore"
+   },
+   {
+    "id": "c",
+    "text": "pour"
+   },
+   {
+    "id": "d",
+    "text": "poring"
+   },
+   {
+    "id": "e",
+    "text": "pored"
+   }
+  ]
+ },
+ {
+  "id": "eng_q_345",
+  "subject": "english",
+  "text": "Sam has only one sister. Which sentence is punctuated to show this?",
+  "answer": "c",
+  "explanation": "The answer is \"My sister, who lives in Leeds, is a nurse.\" A pair of commas marks the clause as extra information, so there is just one sister; without commas the clause picks out one sister from several.",
+  "options": [
+   {
+    "id": "a",
+    "text": "My sister who lives in Leeds is a nurse."
+   },
+   {
+    "id": "b",
+    "text": "My sister, who lives in Leeds is a nurse."
+   },
+   {
+    "id": "c",
+    "text": "My sister, who lives in Leeds, is a nurse."
+   },
+   {
+    "id": "d",
+    "text": "My sister who lives in Leeds, is a nurse."
+   },
+   {
+    "id": "e",
+    "text": "My, sister who lives in Leeds, is a nurse."
+   }
+  ]
+ },
+ {
+  "id": "eng_exp_grammar_204",
+  "subject": "english",
+  "text": "In 'We will meet outside the library at noon', what word class is 'outside'?",
+  "answer": "a",
+  "explanation": "The answer is preposition. 'Outside' is followed by the noun phrase 'the library', so it links that noun to the sentence.",
+  "options": [
+   {
+    "id": "a",
+    "text": "preposition"
+   },
+   {
+    "id": "b",
+    "text": "adverb"
+   },
+   {
+    "id": "c",
+    "text": "noun"
+   },
+   {
+    "id": "d",
+    "text": "adjective"
+   },
+   {
+    "id": "e",
+    "text": "verb"
+   }
+  ]
+ },
+ {
+  "id": "eng_w4_127",
+  "subject": "english",
+  "text": "Which word is closest in meaning to 'audacious'?",
+  "answer": "a",
+  "explanation": "'Daring' is closest: 'audacious' means bold and willing to take risks. 'Audible' is the trap – 'audible' shares its first letters but means able to be heard.",
+  "options": [
+   {
+    "id": "a",
+    "text": "daring"
+   },
+   {
+    "id": "b",
+    "text": "audible"
+   },
+   {
+    "id": "c",
+    "text": "timid"
+   },
+   {
+    "id": "d",
+    "text": "clever"
+   },
+   {
+    "id": "e",
+    "text": "anxious"
+   }
+  ]
+ },
+ {
+  "id": "eng_w3_131",
+  "subject": "english",
+  "text": "Which word is most nearly OPPOSITE in meaning to 'hoard'?",
+  "answer": "b",
+  "explanation": "'Squander' is the opposite: 'hoard' means to collect and store a lot of something. 'Stockpile' is the trap – stockpile means the same as hoard, so it is a synonym trap.",
+  "options": [
+   {
+    "id": "a",
+    "text": "stockpile"
+   },
+   {
+    "id": "b",
+    "text": "squander"
+   },
+   {
+    "id": "c",
+    "text": "hide"
+   },
+   {
+    "id": "d",
+    "text": "borrow"
+   },
+   {
+    "id": "e",
+    "text": "guard"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_246",
+  "subject": "maths",
+  "text": "What is the difference between the values of the two 3s in 37,390?",
+  "answer": "e",
+  "explanation": "The first 3 is worth 30,000 and the second is worth 300. 30,000 − 300 = 29,700.",
+  "options": [
+   {
+    "id": "a",
+    "text": "27,000"
+   },
+   {
+    "id": "b",
+    "text": "297"
+   },
+   {
+    "id": "c",
+    "text": "2,997"
+   },
+   {
+    "id": "d",
+    "text": "27"
+   },
+   {
+    "id": "e",
+    "text": "29,700"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_040",
+  "subject": "maths",
+  "text": "At dawn in Moscow the temperature is 1°C. During the day it falls by 3°C. What is the new temperature?",
+  "answer": "e",
+  "explanation": "1 − 3 = -2, so the temperature is -2°C.",
+  "options": [
+   {
+    "id": "a",
+    "text": "-1°C"
+   },
+   {
+    "id": "b",
+    "text": "-3°C"
+   },
+   {
+    "id": "c",
+    "text": "2°C"
+   },
+   {
+    "id": "d",
+    "text": "1°C"
+   },
+   {
+    "id": "e",
+    "text": "-2°C"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_239",
+  "subject": "maths",
+  "text": "Convert 9,250 m into km.",
+  "answer": "d",
+  "explanation": "There are 1,000 m in 1 km, so 9,250 m = 9.25 km.",
+  "options": [
+   {
+    "id": "a",
+    "text": "92.5 km"
+   },
+   {
+    "id": "b",
+    "text": "7.59 km"
+   },
+   {
+    "id": "c",
+    "text": "0.0925 km"
+   },
+   {
+    "id": "d",
+    "text": "9.25 km"
+   },
+   {
+    "id": "e",
+    "text": "1.035 km"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_399",
+  "subject": "maths",
+  "text": "Max buys 5 drinks at 91p each and pays with a £5 note. How much change should Max get?",
+  "answer": "c",
+  "explanation": "5 × 91p = £4.55. Change: £5.00 − £4.55 = 45p.",
+  "options": [
+   {
+    "id": "a",
+    "text": "£1.45"
+   },
+   {
+    "id": "b",
+    "text": "£4.55"
+   },
+   {
+    "id": "c",
+    "text": "45p"
+   },
+   {
+    "id": "d",
+    "text": "40p"
+   },
+   {
+    "id": "e",
+    "text": "30p"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_123",
+  "subject": "maths",
+  "text": "156 sweets are shared equally among 12 children. Each child then eats 10 of their sweets. How many sweets are left altogether?",
+  "answer": "d",
+  "explanation": "Each child gets 156 ÷ 12 = 13. Each child has 13 − 10 = 3 left. Altogether: 12 × 3 = 36. The answer is 36.",
+  "options": [
+   {
+    "id": "a",
+    "text": "13"
+   },
+   {
+    "id": "b",
+    "text": "146"
+   },
+   {
+    "id": "c",
+    "text": "22"
+   },
+   {
+    "id": "d",
+    "text": "36"
+   },
+   {
+    "id": "e",
+    "text": "186"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_063",
+  "subject": "maths",
+  "text": "82 eggs must all be packed into boxes that hold 12 each. How many boxes are needed?",
+  "answer": "b",
+  "explanation": "82 ÷ 12 = 6 remainder 10. The remainder still needs a box, so 7 are needed.",
+  "options": [
+   {
+    "id": "a",
+    "text": "6"
+   },
+   {
+    "id": "b",
+    "text": "7"
+   },
+   {
+    "id": "c",
+    "text": "9"
+   },
+   {
+    "id": "d",
+    "text": "10"
+   },
+   {
+    "id": "e",
+    "text": "8"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_275",
+  "subject": "maths",
+  "text": "Which of these fractions is NOT equivalent to 1/3?",
+  "answer": "c",
+  "explanation": "Each equivalent fraction multiplies the top and bottom of 1/3 by the same number: 8/24 (× 8), 6/18 (× 6), 7/21 (× 7), 4/12 (× 4). 5/6 is 1 × 5 over 3 × 2: the top and bottom were multiplied by different numbers. So 5/6 is not equivalent to 1/3.",
+  "options": [
+   {
+    "id": "a",
+    "text": "4/12"
+   },
+   {
+    "id": "b",
+    "text": "6/18"
+   },
+   {
+    "id": "c",
+    "text": "5/6"
+   },
+   {
+    "id": "d",
+    "text": "7/21"
+   },
+   {
+    "id": "e",
+    "text": "8/24"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_306",
+  "subject": "maths",
+  "text": "Two numbers add up to 1,682. Their difference is 334. What is the larger number?",
+  "answer": "b",
+  "explanation": "Take the difference away from the total: 1,682 − 334 = 1,348. That is two lots of the smaller number. Halve it: 1,348 ÷ 2 = 674, the smaller number. The larger number is 674 + 334 = 1,008. The larger number is 1,008.",
+  "options": [
+   {
+    "id": "a",
+    "text": "674"
+   },
+   {
+    "id": "b",
+    "text": "1,008"
+   },
+   {
+    "id": "c",
+    "text": "1,508"
+   },
+   {
+    "id": "d",
+    "text": "1,348"
+   },
+   {
+    "id": "e",
+    "text": "1,588"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_029",
+  "subject": "maths",
+  "text": "Round 72,574 to the nearest 1,000.",
+  "answer": "b",
+  "explanation": "The digit after the 1,000s place decides: 72,574 rounds to 73,000.",
+  "options": [
+   {
+    "id": "a",
+    "text": "74,000"
+   },
+   {
+    "id": "b",
+    "text": "73,000"
+   },
+   {
+    "id": "c",
+    "text": "70,000"
+   },
+   {
+    "id": "d",
+    "text": "80,000"
+   },
+   {
+    "id": "e",
+    "text": "75,000"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_262",
+  "subject": "maths",
+  "text": "What is 41 × 9?",
+  "answer": "e",
+  "explanation": "41 × 9 = 369.",
+  "options": [
+   {
+    "id": "a",
+    "text": "410"
+   },
+   {
+    "id": "b",
+    "text": "328"
+   },
+   {
+    "id": "c",
+    "text": "378"
+   },
+   {
+    "id": "d",
+    "text": "379"
+   },
+   {
+    "id": "e",
+    "text": "369"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_156",
+  "subject": "maths",
+  "text": "A film starts at 17:15 and lasts 45 minutes. When does it finish?",
+  "answer": "e",
+  "explanation": "17:15 plus 45 minutes is 18:00.",
+  "options": [
+   {
+    "id": "a",
+    "text": "17:55"
+   },
+   {
+    "id": "b",
+    "text": "17:45"
+   },
+   {
+    "id": "c",
+    "text": "17:40"
+   },
+   {
+    "id": "d",
+    "text": "18:10"
+   },
+   {
+    "id": "e",
+    "text": "18:00"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_142",
+  "subject": "maths",
+  "text": "What is 5% of £16.80?",
+  "answer": "c",
+  "explanation": "10% of £16.80 is £1.68; use that to build 5%: £0.84.",
+  "options": [
+   {
+    "id": "a",
+    "text": "£1.68"
+   },
+   {
+    "id": "b",
+    "text": "£1.84"
+   },
+   {
+    "id": "c",
+    "text": "£0.84"
+   },
+   {
+    "id": "d",
+    "text": "£0.01"
+   },
+   {
+    "id": "e",
+    "text": "£0.94"
+   }
+  ]
+ },
+ {
+  "id": "vr_exp_alphabet_codes_057",
+  "subject": "verbal_reasoning",
+  "text": "In a code, COLD is written as XLOW. Using the same code, how is TIDE written?",
+  "answer": "a",
+  "explanation": "In this code each letter is swapped for its mirror letter (A↔Z, B↔Y, C↔X …). COLD becomes XLOW, so TIDE becomes GRWV.",
+  "options": [
+   {
+    "id": "a",
+    "text": "GRWV"
+   },
+   {
+    "id": "b",
+    "text": "SHCD"
+   },
+   {
+    "id": "c",
+    "text": "HRWV"
+   },
+   {
+    "id": "d",
+    "text": "EDIT"
+   },
+   {
+    "id": "e",
+    "text": "UJEF"
+   }
+  ]
+ },
+ {
+  "id": "vr_hp_113",
+  "subject": "verbal_reasoning",
+  "text": "Here are four words and three codes. The codes are not in the same order as the words, and one code is missing.\nLIFT LIST SAIL MEAL\n9216 6853 4186\nWhat is the code for LIST?",
+  "answer": "e",
+  "explanation": "Match the codes by looking for a pattern, such as a repeated or shared letter in the same place. The full set is: LIFT = 6853, LIST = 6843, SAIL = 4186, MEAL = 9216. LIST is the word with no code shown, and it is 6843.",
+  "options": [
+   {
+    "id": "a",
+    "text": "6834"
+   },
+   {
+    "id": "b",
+    "text": "8643"
+   },
+   {
+    "id": "c",
+    "text": "9216"
+   },
+   {
+    "id": "d",
+    "text": "6483"
+   },
+   {
+    "id": "e",
+    "text": "6843"
+   }
+  ]
+ },
+ {
+  "id": "vr_hp_069",
+  "subject": "verbal_reasoning",
+  "text": "The numbers in each group are related in the same way. Find the missing number.\n( 5 [25] 4 )\n( 2 [22] 10 )\n( 8 [ ? ] 2 )",
+  "answer": "b",
+  "explanation": "The rule is: multiply the outside numbers, then add the first. Check: 5 and 4 give 25, 2 and 10 give 22. So 8 and 2 give 24. A rule that only works for the first group is the trap.",
+  "options": [
+   {
+    "id": "a",
+    "text": "10"
+   },
+   {
+    "id": "b",
+    "text": "24"
+   },
+   {
+    "id": "c",
+    "text": "12"
+   },
+   {
+    "id": "d",
+    "text": "25"
+   },
+   {
+    "id": "e",
+    "text": "16"
+   }
+  ]
+ },
+ {
+  "id": "vr_g26_218",
+  "subject": "verbal_reasoning",
+  "text": "A four-letter word is hidden between two neighbouring words in this sentence: \"The cub eats early each day.\" What is the hidden word?",
+  "answer": "d",
+  "explanation": "The word BEAT is hidden across the boundary of two neighbouring words in the sentence.",
+  "options": [
+   {
+    "id": "a",
+    "text": "WARM"
+   },
+   {
+    "id": "b",
+    "text": "FISH"
+   },
+   {
+    "id": "c",
+    "text": "PORT"
+   },
+   {
+    "id": "d",
+    "text": "BEAT"
+   },
+   {
+    "id": "e",
+    "text": "NOON"
+   }
+  ]
+ },
+ {
+  "id": "vr_hp_153",
+  "subject": "verbal_reasoning",
+  "text": "The middle word in each group is made from letters of the two outside words, in the same way each time. Find the missing word.\n( drop [rope] fire )\n( food [rode] hare )\n( road [ ? ] same )",
+  "answer": "a",
+  "explanation": "In each group the middle word takes letter 3 of the second word, then letter 3 of the first word, then letter 4 of the first word, then letter 4 of the second word. Check the second group: food and hare make rode. So road and same make made.",
+  "options": [
+   {
+    "id": "a",
+    "text": "made"
+   },
+   {
+    "id": "b",
+    "text": "arms"
+   },
+   {
+    "id": "c",
+    "text": "some"
+   },
+   {
+    "id": "d",
+    "text": "rose"
+   },
+   {
+    "id": "e",
+    "text": "soda"
+   }
+  ]
+ },
+ {
+  "id": "vr_q_142",
+  "subject": "verbal_reasoning",
+  "text": "Which one word can follow each of these to make three new words: FIRE, SEA, COUNTRY?",
+  "answer": "b",
+  "explanation": "'side' works for all three: fireside, seaside, countryside. 'Weed' is the trap: seaweed is a word, but 'countryweed' is not.",
+  "options": [
+   {
+    "id": "a",
+    "text": "work"
+   },
+   {
+    "id": "b",
+    "text": "side"
+   },
+   {
+    "id": "c",
+    "text": "weed"
+   },
+   {
+    "id": "d",
+    "text": "place"
+   },
+   {
+    "id": "e",
+    "text": "fly"
+   }
+  ]
+ },
+ {
+  "id": "vr_q_106",
+  "subject": "verbal_reasoning",
+  "text": "Which word is most opposite in meaning to 'arrival'?",
+  "answer": "b",
+  "explanation": "'departure' is the best opposite of 'arrival'.",
+  "options": [
+   {
+    "id": "a",
+    "text": "entrance"
+   },
+   {
+    "id": "b",
+    "text": "departure"
+   },
+   {
+    "id": "c",
+    "text": "journey"
+   },
+   {
+    "id": "d",
+    "text": "welcome"
+   },
+   {
+    "id": "e",
+    "text": "landing"
+   }
+  ]
+ },
+ {
+  "id": "vr_w9_402",
+  "subject": "verbal_reasoning",
+  "text": "Which word is the odd one out? fork, spoon, saucer, knife, ladle",
+  "answer": "c",
+  "explanation": "Fork, spoon, knife and ladle are all cutlery; saucer is the odd one out because a saucer is crockery, not cutlery.",
+  "options": [
+   {
+    "id": "a",
+    "text": "fork"
+   },
+   {
+    "id": "b",
+    "text": "spoon"
+   },
+   {
+    "id": "c",
+    "text": "saucer"
+   },
+   {
+    "id": "d",
+    "text": "knife"
+   },
+   {
+    "id": "e",
+    "text": "ladle"
+   }
+  ]
+ },
+ {
+  "id": "vr_w3_281",
+  "subject": "verbal_reasoning",
+  "text": "Hassan is faster than Dev. Amy is faster than Hassan. Dev is faster than Finn. Who is the fastest?",
+  "answer": "a",
+  "explanation": "Chaining the clues gives the order Finn, Dev, Hassan, Amy — so Amy is the fastest.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Amy"
+   },
+   {
+    "id": "b",
+    "text": "Cannot be sure"
+   },
+   {
+    "id": "c",
+    "text": "Finn"
+   },
+   {
+    "id": "d",
+    "text": "Hassan"
+   },
+   {
+    "id": "e",
+    "text": "Dev"
+   }
+  ]
+ },
+ {
+  "id": "vr_w4_233",
+  "subject": "verbal_reasoning",
+  "text": "If A = 1, B = 2, C = 3 and so on, what is F + I − H?",
+  "answer": "a",
+  "explanation": "F=6, I=9, H=8: 6 + 9 − 8 = 7.",
+  "options": [
+   {
+    "id": "a",
+    "text": "7"
+   },
+   {
+    "id": "b",
+    "text": "8"
+   },
+   {
+    "id": "c",
+    "text": "23"
+   },
+   {
+    "id": "d",
+    "text": "6"
+   },
+   {
+    "id": "e",
+    "text": "9"
+   }
+  ]
+ },
+ {
+  "id": "vr_w9_030",
+  "subject": "verbal_reasoning",
+  "text": "Find the pair of letters that continues the sequence: PB, SE, VF, YI, ( ? )",
+  "answer": "e",
+  "explanation": "The first letter moves forward 3 places each time. The second letter moves forward 3 then 1, over and over. The next pair is BJ.",
+  "options": [
+   {
+    "id": "a",
+    "text": "BL"
+   },
+   {
+    "id": "b",
+    "text": "BK"
+   },
+   {
+    "id": "c",
+    "text": "CJ"
+   },
+   {
+    "id": "d",
+    "text": "ZL"
+   },
+   {
+    "id": "e",
+    "text": "BJ"
+   }
+  ]
+ },
+ {
+  "id": "vr_w3_258",
+  "subject": "verbal_reasoning",
+  "text": "Which word fits BOTH meanings: (an open space with grass) and (to leave a car somewhere)?",
+  "answer": "b",
+  "explanation": "'Park' means both: an open space with grass, and to leave a car somewhere.",
+  "options": [
+   {
+    "id": "a",
+    "text": "DRIVE"
+   },
+   {
+    "id": "b",
+    "text": "PARK"
+   },
+   {
+    "id": "c",
+    "text": "STOP"
+   },
+   {
+    "id": "d",
+    "text": "FIELD"
+   },
+   {
+    "id": "e",
+    "text": "GARDEN"
+   }
+  ]
+ },
+ {
+  "id": "nvr_w6_012",
+  "subject": "nvr",
+  "text": "Which option completes the series?",
+  "answer": "b",
+  "explanation": "The shading goes striped, black, white, then repeats; the figure turns 45 degrees anticlockwise each time. Only one option has every change right.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_012-a.png",
+    "w": 91,
+    "h": 91
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_012-b.png",
+    "w": 91,
+    "h": 91
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_012-c.png",
+    "w": 91,
+    "h": 91
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_012-d.png",
+    "w": 91,
+    "h": 91
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_012-e.png",
+    "w": 91,
+    "h": 91
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_012.png",
+  "stem_w": 618,
+  "stem_h": 123
+ },
+ {
+  "id": "nvr_w5_211",
+  "subject": "nvr",
+  "text": "Which option completes the grid?",
+  "answer": "d",
+  "explanation": "Every row and every column has one of each outer shape; the number of dots goes up by one along each row, and each row starts one higher than the row above. Work out each feature for the missing square from its row and its column, then find the option that has them all.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w5_211-a.png",
+    "w": 171,
+    "h": 171
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w5_211-b.png",
+    "w": 171,
+    "h": 171
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w5_211-c.png",
+    "w": 171,
+    "h": 171
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w5_211-d.png",
+    "w": 171,
+    "h": 171
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w5_211-e.png",
+    "w": 171,
+    "h": 171
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w5_211.png",
+  "stem_w": 511,
+  "stem_h": 544
+ },
+ {
+  "id": "nvr_hp_180",
+  "subject": "nvr",
+  "text": "Look at the pictures in the boxes. They are alike in some way. Which option is most like them?",
+  "answer": "b",
+  "explanation": "In every box, there are as many black shapes as white shapes, and all the shapes are the same kind of shape. Only one option has both of these. Each of the other options gets just one of them right.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_hp_180-a.png",
+    "w": 159,
+    "h": 159
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_hp_180-b.png",
+    "w": 159,
+    "h": 159
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_hp_180-c.png",
+    "w": 159,
+    "h": 159
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_hp_180-d.png",
+    "w": 159,
+    "h": 159
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_hp_180-e.png",
+    "w": 159,
+    "h": 159
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_hp_180.png",
+  "stem_w": 640,
+  "stem_h": 224
+ },
+ {
+  "id": "nvr_w6_444",
+  "subject": "nvr",
+  "text": "Which option shows the figure reflected in the vertical mirror line?",
+  "answer": "d",
+  "explanation": "Reflect the figure in the vertical mirror line.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_444-a.png",
+    "w": 104,
+    "h": 104
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_444-b.png",
+    "w": 104,
+    "h": 104
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_444-c.png",
+    "w": 104,
+    "h": 104
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_444-d.png",
+    "w": 104,
+    "h": 104
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_444-e.png",
+    "w": 104,
+    "h": 104
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_444.png",
+  "stem_w": 334,
+  "stem_h": 390
+ },
+ {
+  "id": "nvr_w3_074",
+  "subject": "nvr",
+  "text": "Which option completes the series?",
+  "answer": "a",
+  "explanation": "The number of squares underneath goes up by 1 each time; the shading goes white, striped, black, then repeats. Only one option has every change right.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w3_074-a.png",
+    "w": 169,
+    "h": 169
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w3_074-b.png",
+    "w": 169,
+    "h": 169
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w3_074-c.png",
+    "w": 169,
+    "h": 169
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w3_074-d.png",
+    "w": 169,
+    "h": 169
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w3_074-e.png",
+    "w": 169,
+    "h": 169
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w3_074.png",
+  "stem_w": 618,
+  "stem_h": 150
+ },
+ {
+  "id": "nvr_w6_699",
+  "subject": "nvr",
+  "text": "Which option is the odd one out?",
+  "answer": "b",
+  "explanation": "In the other four figures there is one dot fewer than the shape has sides. The odd one breaks this.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_699-a.png",
+    "w": 148,
+    "h": 148
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_699-b.png",
+    "w": 148,
+    "h": 148
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_699-c.png",
+    "w": 148,
+    "h": 148
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_699-d.png",
+    "w": 148,
+    "h": 148
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_699-e.png",
+    "w": 148,
+    "h": 148
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_699.png",
+  "stem_w": 624,
+  "stem_h": 140
+ },
+ {
+  "id": "vr_w3_236",
+  "subject": "verbal_reasoning",
+  "text": "If the code for MILD is PLOG, what is the code for LINE?",
+  "answer": "d",
+  "explanation": "Each letter moves 3 places forward in the alphabet, so LINE becomes OLQH.",
+  "options": [
+   {
+    "id": "a",
+    "text": "QNSJ"
+   },
+   {
+    "id": "b",
+    "text": "ENIL"
+   },
+   {
+    "id": "c",
+    "text": "IFKB"
+   },
+   {
+    "id": "d",
+    "text": "OLQH"
+   },
+   {
+    "id": "e",
+    "text": "NKPG"
+   }
+  ]
+ },
+ {
+  "id": "vr_exp_letter_analogies_122",
+  "subject": "verbal_reasoning",
+  "text": "PK is to LQ as XJ is to ( ? )",
+  "answer": "c",
+  "explanation": "From PK to LQ: P moves back 4 places and K moves forward 6 places. Do the same to XJ: TP.",
+  "options": [
+   {
+    "id": "a",
+    "text": "DP"
+   },
+   {
+    "id": "b",
+    "text": "TF"
+   },
+   {
+    "id": "c",
+    "text": "TP"
+   },
+   {
+    "id": "d",
+    "text": "DF"
+   },
+   {
+    "id": "e",
+    "text": "BP"
+   }
+  ]
+ },
+ {
+  "id": "vr_exp_compound_words_012",
+  "subject": "verbal_reasoning",
+  "text": "Which word joins with 'pig' to make a compound word?",
+  "answer": "d",
+  "explanation": "'pig' + 'tail' makes 'pigtail'. 'Snout' is linked to 'pig' in meaning, but 'pigsnout' is not a word.",
+  "options": [
+   {
+    "id": "a",
+    "text": "snout"
+   },
+   {
+    "id": "b",
+    "text": "farm"
+   },
+   {
+    "id": "c",
+    "text": "pink"
+   },
+   {
+    "id": "d",
+    "text": "tail"
+   },
+   {
+    "id": "e",
+    "text": "mud"
+   }
+  ]
+ },
+ {
+  "id": "vr_q_432",
+  "subject": "verbal_reasoning",
+  "text": "Find the three-letter word that completes the word in capitals so the sentence makes sense: Keep the eggs SEATE from the flour.",
+  "answer": "e",
+  "explanation": "PAR makes SEPARATE. PAL differs by one letter, but SEPALATE is not a word.",
+  "options": [
+   {
+    "id": "a",
+    "text": "PAL"
+   },
+   {
+    "id": "b",
+    "text": "ART"
+   },
+   {
+    "id": "c",
+    "text": "APT"
+   },
+   {
+    "id": "d",
+    "text": "SAT"
+   },
+   {
+    "id": "e",
+    "text": "PAR"
+   }
+  ]
+ },
+ {
+  "id": "vr_g29_026",
+  "subject": "verbal_reasoning",
+  "text": "Complete the analogy: Leveret is to hare as cygnet is to ___.",
+  "answer": "c",
+  "explanation": "Swan is the answer: a leveret is a young hare and a cygnet is a young swan. Duck and goose are similar birds, but their young are ducklings and goslings.",
+  "options": [
+   {
+    "id": "a",
+    "text": "duck"
+   },
+   {
+    "id": "b",
+    "text": "goose"
+   },
+   {
+    "id": "c",
+    "text": "swan"
+   },
+   {
+    "id": "d",
+    "text": "rabbit"
+   },
+   {
+    "id": "e",
+    "text": "pond"
+   }
+  ]
+ },
+ {
+  "id": "vr_t31_054",
+  "subject": "verbal_reasoning",
+  "text": "Which word is closest in meaning to 'persuade'?",
+  "answer": "b",
+  "explanation": "'convince' is the closest match for 'persuade'.",
+  "options": [
+   {
+    "id": "a",
+    "text": "forbid"
+   },
+   {
+    "id": "b",
+    "text": "convince"
+   },
+   {
+    "id": "c",
+    "text": "discourage"
+   },
+   {
+    "id": "d",
+    "text": "command"
+   },
+   {
+    "id": "e",
+    "text": "ignore"
+   }
+  ]
+ },
+ {
+  "id": "vr_q_051",
+  "subject": "verbal_reasoning",
+  "text": "Hammer is to Nail as Pen is to …?",
+  "answer": "a",
+  "explanation": "A hammer is used on a nail; a pen is used on paper. The answer is Paper.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Paper"
+   },
+   {
+    "id": "b",
+    "text": "Pencil"
+   },
+   {
+    "id": "c",
+    "text": "Writer"
+   },
+   {
+    "id": "d",
+    "text": "Nail"
+   },
+   {
+    "id": "e",
+    "text": "Lid"
+   }
+  ]
+ },
+ {
+  "id": "vr_g28_019",
+  "subject": "verbal_reasoning",
+  "text": "These words can be rearranged into a sensible sentence, except one word which is not needed: \"match the team won the final cheered\". Which word is NOT needed?",
+  "answer": "e",
+  "explanation": "The sentence is 'The team won the final match', so cheered is not needed. Won is needed: 'The team cheered the final match' does not make sense.",
+  "options": [
+   {
+    "id": "a",
+    "text": "won"
+   },
+   {
+    "id": "b",
+    "text": "team"
+   },
+   {
+    "id": "c",
+    "text": "final"
+   },
+   {
+    "id": "d",
+    "text": "match"
+   },
+   {
+    "id": "e",
+    "text": "cheered"
+   }
+  ]
+ },
+ {
+  "id": "vr_q_448",
+  "subject": "verbal_reasoning",
+  "text": "Which word means 'happening at exactly the same time'?",
+  "answer": "e",
+  "explanation": "'Simultaneous' means at the same time. 'Consecutive' is the trap: it means one straight after another.",
+  "options": [
+   {
+    "id": "a",
+    "text": "frequent"
+   },
+   {
+    "id": "b",
+    "text": "sudden"
+   },
+   {
+    "id": "c",
+    "text": "consecutive"
+   },
+   {
+    "id": "d",
+    "text": "gradual"
+   },
+   {
+    "id": "e",
+    "text": "simultaneous"
+   }
+  ]
+ },
+ {
+  "id": "vr_exp_missing_letters_002",
+  "subject": "verbal_reasoning",
+  "text": "Which one letter ends the first word and starts the second in both pairs? HAL ( _ ) VAL   and   LIMB ( _ ) PAL",
+  "answer": "a",
+  "explanation": "O makes HALO, OVAL, LIMBO and OPAL. S makes LIMBS, but SVAL and SPAL are not words, so it fails.",
+  "options": [
+   {
+    "id": "a",
+    "text": "O"
+   },
+   {
+    "id": "b",
+    "text": "T"
+   },
+   {
+    "id": "c",
+    "text": "E"
+   },
+   {
+    "id": "d",
+    "text": "L"
+   },
+   {
+    "id": "e",
+    "text": "S"
+   }
+  ]
+ },
+ {
+  "id": "eng_q_446",
+  "subject": "english",
+  "text": "Why does the writer include the paragraph about Victorian hotbeds?",
+  "answer": "a",
+  "explanation": "The answer is 'To show a practical use people once made of the heat': it begins 'Victorian gardeners put this heat to clever use'. Killing seeds is explained in an earlier paragraph, and nothing says the Victorians invented composting.",
+  "options": [
+   {
+    "id": "a",
+    "text": "To show a practical use people once made of the heat"
+   },
+   {
+    "id": "b",
+    "text": "To explain how compost destroys weed seeds and germs"
+   },
+   {
+    "id": "c",
+    "text": "To argue that horse manure works better than greens"
+   },
+   {
+    "id": "d",
+    "text": "To show that Victorian gardeners invented compost"
+   },
+   {
+    "id": "e",
+    "text": "To explain why melons grow best in cold spring soil"
+   }
+  ],
+  "passage": "eng_passage_041"
+ },
+ {
+  "id": "eng_q_447",
+  "subject": "english",
+  "text": "A gardener's heap is damp and turned often but barely warms up. Based on the passage, what should she do?",
+  "answer": "c",
+  "explanation": "The answer is 'Mix in more grass cuttings and fruit scraps': air and moisture are already right, and a heap that 'barely warms up' has too many browns, so it needs greens. Straw and leaves are browns, which would make it worse.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Turn it more often with a garden fork"
+   },
+   {
+    "id": "b",
+    "text": "Water it until it is completely soaked"
+   },
+   {
+    "id": "c",
+    "text": "Mix in more grass cuttings and fruit scraps"
+   },
+   {
+    "id": "d",
+    "text": "Add more straw and dry leaves to it"
+   },
+   {
+    "id": "e",
+    "text": "Cover it with a glass frame to trap heat"
+   }
+  ],
+  "passage": "eng_passage_041"
+ },
+ {
+  "id": "eng_q_448",
+  "subject": "english",
+  "text": "What would most likely happen to a heap made almost entirely of straw and cardboard?",
+  "answer": "b",
+  "explanation": "Straw and cardboard are both browns, and the passage says too many browns make a heap that hardly heats. Slimy and smelly is the result of too many greens.",
+  "options": [
+   {
+    "id": "a",
+    "text": "It would become slimy and smelly"
+   },
+   {
+    "id": "b",
+    "text": "It would barely warm up"
+   },
+   {
+    "id": "c",
+    "text": "It would quickly reach 70 degrees Celsius"
+   },
+   {
+    "id": "d",
+    "text": "It would destroy all the weed seeds at once"
+   },
+   {
+    "id": "e",
+    "text": "It would turn into a hotbed for melons"
+   }
+  ],
+  "passage": "eng_passage_041"
+ },
+ {
+  "id": "eng_q_450",
+  "subject": "english",
+  "text": "Why did Victorian hotbeds need fresh manure rather than the dark, crumbly compost of an old heap?",
+  "answer": "e",
+  "explanation": "The answer is 'Its microbes would already have broken most of it down': heat comes from microbes feeding, and the last paragraph says dark, crumbly compost is what is left once that heat fades. The carbon option borrows the 'browns' rule, which is about a heap's mixture, not about old compost.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Its straw and leaves hold too much carbon to warm up"
+   },
+   {
+    "id": "b",
+    "text": "Its texture is too slimy and smelly to sit under glass"
+   },
+   {
+    "id": "c",
+    "text": "Its centre would grow hot enough to scorch young plants"
+   },
+   {
+    "id": "d",
+    "text": "Its packed crumbs would let too little air reach roots"
+   },
+   {
+    "id": "e",
+    "text": "Its microbes would already have broken most of it down"
+   }
+  ],
+  "passage": "eng_passage_041"
+ },
+ {
+  "id": "maths_g28_046",
+  "subject": "maths",
+  "text": "Which of these is the largest? 3/5  0.58  4/5  0.68  13/20",
+  "answer": "d",
+  "explanation": "As decimals: 3/5 = 0.60, 0.58 = 0.58, 4/5 = 0.80, 0.68 = 0.68, 13/20 = 0.65. The largest is 4/5.",
+  "options": [
+   {
+    "id": "a",
+    "text": "3/5"
+   },
+   {
+    "id": "b",
+    "text": "0.58"
+   },
+   {
+    "id": "c",
+    "text": "0.68"
+   },
+   {
+    "id": "d",
+    "text": "4/5"
+   },
+   {
+    "id": "e",
+    "text": "13/20"
+   }
+  ]
+ },
+ {
+  "id": "maths_g28_032",
+  "subject": "maths",
+  "text": "It takes 4 craftspeople 6 days to make 4 birdhouses (one each). How many days would it take 8 craftspeople to make 16 birdhouses? Assume everyone works at the same speed.",
+  "answer": "b",
+  "explanation": "One person makes one birdhouse in 6 days, so 16 birdhouses need 16 × 6 = 96 person-days. 96 ÷ 8 craftspeople = 12 days.",
+  "options": [
+   {
+    "id": "a",
+    "text": "18 days"
+   },
+   {
+    "id": "b",
+    "text": "12 days"
+   },
+   {
+    "id": "c",
+    "text": "6 days"
+   },
+   {
+    "id": "d",
+    "text": "24 days"
+   },
+   {
+    "id": "e",
+    "text": "14 days"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_118",
+  "subject": "maths",
+  "text": "5 identical keyrings cost £2.25 altogether. How much does one cost?",
+  "answer": "a",
+  "explanation": "£2.25 is 225p. 225p ÷ 5 = 45p each.",
+  "options": [
+   {
+    "id": "a",
+    "text": "45p"
+   },
+   {
+    "id": "b",
+    "text": "40p"
+   },
+   {
+    "id": "c",
+    "text": "55p"
+   },
+   {
+    "id": "d",
+    "text": "46p"
+   },
+   {
+    "id": "e",
+    "text": "50p"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_192",
+  "subject": "maths",
+  "text": "Which of these fractions is the largest?",
+  "answer": "a",
+  "explanation": "As decimals: 5/6 = 0.83, 3/8 = 0.38, 3/5 = 0.60, 7/10 = 0.70, 3/4 = 0.75. The largest is 5/6.",
+  "options": [
+   {
+    "id": "a",
+    "text": "5/6"
+   },
+   {
+    "id": "b",
+    "text": "3/8"
+   },
+   {
+    "id": "c",
+    "text": "3/5"
+   },
+   {
+    "id": "d",
+    "text": "7/10"
+   },
+   {
+    "id": "e",
+    "text": "3/4"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_267",
+  "subject": "maths",
+  "text": "What is the next number in the sequence? 4, 8, 16, 32, ?",
+  "answer": "b",
+  "explanation": "The rule is: multiply by 2 each time. So the next number is 64.",
+  "options": [
+   {
+    "id": "a",
+    "text": "65"
+   },
+   {
+    "id": "b",
+    "text": "64"
+   },
+   {
+    "id": "c",
+    "text": "68"
+   },
+   {
+    "id": "d",
+    "text": "32"
+   },
+   {
+    "id": "e",
+    "text": "63"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_298",
+  "subject": "maths",
+  "text": "What number goes in the box? 209 + □ = 565 − 119",
+  "answer": "e",
+  "explanation": "Work out the right-hand side first: 565 − 119 = 446. So 209 + □ = 446, and □ = 446 − 209 = 237.",
+  "options": [
+   {
+    "id": "a",
+    "text": "197"
+   },
+   {
+    "id": "b",
+    "text": "207"
+   },
+   {
+    "id": "c",
+    "text": "177"
+   },
+   {
+    "id": "d",
+    "text": "227"
+   },
+   {
+    "id": "e",
+    "text": "237"
+   }
+  ]
+ },
+ {
+  "id": "maths_g28_073",
+  "subject": "maths",
+  "text": "A sleeper train leaves at 19:10 and arrives at 04:04 the next morning. How long is the journey?",
+  "answer": "d",
+  "explanation": "From 19:10 to midnight, then on to 04:04: a timeline gives 8 hours 54 minutes.",
+  "options": [
+   {
+    "id": "a",
+    "text": "9 hours 54 minutes"
+   },
+   {
+    "id": "b",
+    "text": "9 hours 4 minutes"
+   },
+   {
+    "id": "c",
+    "text": "10 hours 54 minutes"
+   },
+   {
+    "id": "d",
+    "text": "8 hours 54 minutes"
+   },
+   {
+    "id": "e",
+    "text": "10 hours"
+   }
+  ]
+ },
+ {
+  "id": "nvr_w6_096",
+  "subject": "nvr",
+  "text": "Which option is missing from the series?",
+  "answer": "b",
+  "explanation": "The small black circle moves one corner clockwise each time; the number of squares underneath goes up by 1 each time. Only one option has every change right.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_096-a.png",
+    "w": 187,
+    "h": 187
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_096-b.png",
+    "w": 187,
+    "h": 187
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_096-c.png",
+    "w": 187,
+    "h": 187
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_096-d.png",
+    "w": 187,
+    "h": 187
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_096-e.png",
+    "w": 187,
+    "h": 187
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_096.png",
+  "stem_w": 633,
+  "stem_h": 166
+ },
+ {
+  "id": "nvr_w6_1095",
+  "subject": "nvr",
+  "text": "Which option completes the grid?",
+  "answer": "e",
+  "explanation": "In each row the third square shows the dots that are in only ONE of the first two squares; dots in both cancel out. Check the full rows first to find the rule, then apply it to the row with the gap.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_1095-a.png",
+    "w": 166,
+    "h": 166
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_1095-b.png",
+    "w": 166,
+    "h": 166
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_1095-c.png",
+    "w": 166,
+    "h": 166
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_1095-d.png",
+    "w": 166,
+    "h": 166
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_1095-e.png",
+    "w": 166,
+    "h": 166
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_1095.png",
+  "stem_w": 552,
+  "stem_h": 551
+ },
+ {
+  "id": "nvr_t31_117",
+  "subject": "nvr",
+  "text": "The dashed line is a horizontal line of symmetry. Which option shows the missing half of the pattern?",
+  "answer": "a",
+  "explanation": "Each dot is reflected across the horizontal line, staying the same distance from it on the opposite side.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_t31_117-a.png",
+    "w": 200,
+    "h": 200
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_t31_117-b.png",
+    "w": 200,
+    "h": 200
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_t31_117-c.png",
+    "w": 200,
+    "h": 200
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_t31_117-d.png",
+    "w": 200,
+    "h": 200
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_t31_117-e.png",
+    "w": 200,
+    "h": 200
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_t31_117.png",
+  "stem_w": 488,
+  "stem_h": 359
+ },
+ {
+  "id": "nvr_w6_428",
+  "subject": "nvr",
+  "text": "Which option shows the figure rotated 45° clockwise?",
+  "answer": "c",
+  "explanation": "Rotate the figure 45° clockwise.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_428-a.png",
+    "w": 111,
+    "h": 111
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_428-b.png",
+    "w": 111,
+    "h": 111
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_428-c.png",
+    "w": 111,
+    "h": 111
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_428-d.png",
+    "w": 111,
+    "h": 111
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_428-e.png",
+    "w": 111,
+    "h": 111
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_428.png",
+  "stem_w": 212,
+  "stem_h": 126
+ },
+ {
+  "id": "nvr_w6_279",
+  "subject": "nvr",
+  "text": "Which option is missing from the series?",
+  "answer": "b",
+  "explanation": "The figure turns 45 degrees clockwise, then flips over left to right, and keeps alternating between the two. Only one option has every change right; a mirror image is a trap, because no turn can make it.",
+  "options": [
+   {
+    "id": "a",
+    "image": "/assets/samples/nvr_w6_279-a.png",
+    "w": 94,
+    "h": 94
+   },
+   {
+    "id": "b",
+    "image": "/assets/samples/nvr_w6_279-b.png",
+    "w": 94,
+    "h": 94
+   },
+   {
+    "id": "c",
+    "image": "/assets/samples/nvr_w6_279-c.png",
+    "w": 94,
+    "h": 94
+   },
+   {
+    "id": "d",
+    "image": "/assets/samples/nvr_w6_279-d.png",
+    "w": 94,
+    "h": 94
+   },
+   {
+    "id": "e",
+    "image": "/assets/samples/nvr_w6_279-e.png",
+    "w": 94,
+    "h": 94
+   }
+  ],
+  "stem_image": "/assets/samples/nvr_w6_279.png",
+  "stem_w": 548,
+  "stem_h": 128
+ },
+ {
+  "id": "eng_hp_303",
+  "subject": "english",
+  "text": "Who is the 'I' speaking in the poem?",
+  "answer": "d",
+  "explanation": "The speaker comes 'from haunts of coot and hern', flows 'To join the brimming river' and babbles 'on the pebbles'. Only flowing water can do all of these. Philip is named, but only as the owner of a farm the speaker flows past.",
+  "options": [
+   {
+    "id": "a",
+    "text": "A traveller walking down the valley"
+   },
+   {
+    "id": "b",
+    "text": "Philip, the farmer"
+   },
+   {
+    "id": "c",
+    "text": "A fisherman beside the water"
+   },
+   {
+    "id": "d",
+    "text": "The stream itself"
+   },
+   {
+    "id": "e",
+    "text": "A trout swimming downstream"
+   }
+  ],
+  "passage": "eng_passage_hp_07"
+ },
+ {
+  "id": "eng_hp_304",
+  "subject": "english",
+  "text": "Where does the brook finally end up?",
+  "answer": "d",
+  "explanation": "The repeated verse says the brook flows 'To join the brimming river'. It passes Philip's farm on the way ('by Philip's farm I flow'), but it does not stop there.",
+  "options": [
+   {
+    "id": "a",
+    "text": "It flows out into the sea"
+   },
+   {
+    "id": "b",
+    "text": "It sinks into the golden gravel"
+   },
+   {
+    "id": "c",
+    "text": "It stops at Philip's farm"
+   },
+   {
+    "id": "d",
+    "text": "It joins a large river"
+   },
+   {
+    "id": "e",
+    "text": "It spreads out into a lake"
+   }
+  ],
+  "passage": "eng_passage_hp_07"
+ },
+ {
+  "id": "eng_hp_305",
+  "subject": "english",
+  "text": "In the second verse, about how many bridges does the brook flow under?",
+  "answer": "b",
+  "explanation": "The brook passes 'half a hundred bridges', and half of a hundred is fifty. Thirty is the number of hills and twenty is the number of villages ('thorps').",
+  "options": [
+   {
+    "id": "a",
+    "text": "Thirty"
+   },
+   {
+    "id": "b",
+    "text": "About fifty"
+   },
+   {
+    "id": "c",
+    "text": "Half a dozen"
+   },
+   {
+    "id": "d",
+    "text": "Twenty"
+   },
+   {
+    "id": "e",
+    "text": "About a hundred"
+   }
+  ],
+  "passage": "eng_passage_hp_07"
+ },
+ {
+  "id": "eng_hp_306",
+  "subject": "english",
+  "text": "In 'To bicker down a valley', what does 'bicker' mean?",
+  "answer": "e",
+  "explanation": "A brook cannot argue, but it can make a busy, chattering noise as it rushes downhill, and later the brook says 'I chatter' and 'I babble'. 'Argue about small things' is the everyday meaning, which does not fit water.",
+  "options": [
+   {
+    "id": "a",
+    "text": "to split into two streams"
+   },
+   {
+    "id": "b",
+    "text": "to flow slowly and silently"
+   },
+   {
+    "id": "c",
+    "text": "to argue about small things"
+   },
+   {
+    "id": "d",
+    "text": "to freeze and then stop"
+   },
+   {
+    "id": "e",
+    "text": "to flow quickly and noisily"
+   }
+  ],
+  "passage": "eng_passage_hp_07"
+ },
+ {
+  "id": "eng_hp_309",
+  "subject": "english",
+  "text": "Which technique is used most strongly in 'I slip, I slide, I gloom, I glance'?",
+  "answer": "b",
+  "explanation": "The line repeats the same opening sounds: 'slip', 'slide' and 'gloom', 'glance'. There is no 'like' or 'as', so it is not a simile, and none of the words in the middle of the line rhyme.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Rhyme in the middle of the line"
+   },
+   {
+    "id": "b",
+    "text": "Alliteration"
+   },
+   {
+    "id": "c",
+    "text": "A simile"
+   },
+   {
+    "id": "d",
+    "text": "Hyperbole"
+   },
+   {
+    "id": "e",
+    "text": "A rhetorical question"
+   }
+  ],
+  "passage": "eng_passage_hp_07"
+ },
+ {
+  "id": "eng_hp_310",
+  "subject": "english",
+  "text": "What do the repeated lines 'For men may come and men may go, / But I go on for ever' suggest?",
+  "answer": "a",
+  "explanation": "People 'come' and 'go', meaning they are born and die, while the brook says 'I go on for ever'. The contrast is between short human lives and the long life of nature. The brook never sounds lonely: it is busy and lively all through the poem.",
+  "options": [
+   {
+    "id": "a",
+    "text": "People's lives are short, but the brook lasts far longer"
+   },
+   {
+    "id": "b",
+    "text": "The brook will soon dry up and disappear"
+   },
+   {
+    "id": "c",
+    "text": "Men keep trying to stop the brook from flowing"
+   },
+   {
+    "id": "d",
+    "text": "The brook is lonely because people leave it"
+   },
+   {
+    "id": "e",
+    "text": "People only visit the brook in the summer"
+   }
+  ],
+  "passage": "eng_passage_hp_07"
+ },
+ {
+  "id": "eng_w4_210",
+  "subject": "english",
+  "text": "Which of these words is spelt INCORRECTLY?",
+  "answer": "a",
+  "explanation": "The correct spelling is 'xylophone'. The other options are all spelt correctly.",
+  "options": [
+   {
+    "id": "a",
+    "text": "zylophone"
+   },
+   {
+    "id": "b",
+    "text": "zoom"
+   },
+   {
+    "id": "c",
+    "text": "zigzag"
+   },
+   {
+    "id": "d",
+    "text": "zone"
+   },
+   {
+    "id": "e",
+    "text": "zebra"
+   }
+  ]
+ },
+ {
+  "id": "eng_t31_149",
+  "subject": "english",
+  "text": "Which sentence uses a dash correctly?",
+  "answer": "d",
+  "explanation": "The answer is 'He forgot one thing — his ticket.': the dash comes after the complete clause and leads to the surprise: what he forgot. A dash in the middle of a phrase splits words that belong together.",
+  "options": [
+   {
+    "id": "a",
+    "text": "He forgot — one thing: his ticket."
+   },
+   {
+    "id": "b",
+    "text": "He forgot one thing his — ticket."
+   },
+   {
+    "id": "c",
+    "text": "He — forgot one thing, his ticket."
+   },
+   {
+    "id": "d",
+    "text": "He forgot one thing — his ticket."
+   },
+   {
+    "id": "e",
+    "text": "He forgot one thing — his — ticket."
+   }
+  ]
+ },
+ {
+  "id": "eng_exp_grammar_179",
+  "subject": "english",
+  "text": "Which sentence is grammatically correct?",
+  "answer": "b",
+  "explanation": "The answer is 'Each of the players has a new shirt.' 'Each' is singular, so it takes 'has', and 'of the' must be followed by a plural noun.",
+  "options": [
+   {
+    "id": "a",
+    "text": "Each of the players have a new shirt."
+   },
+   {
+    "id": "b",
+    "text": "Each of the players has a new shirt."
+   },
+   {
+    "id": "c",
+    "text": "Each of the players are having a new shirt."
+   },
+   {
+    "id": "d",
+    "text": "Each of the player has a new shirt."
+   },
+   {
+    "id": "e",
+    "text": "Each of the players were having a new shirt."
+   }
+  ]
+ },
+ {
+  "id": "eng_exp_grammar_026",
+  "subject": "english",
+  "text": "Which sentence contains a tense error?",
+  "answer": "e",
+  "explanation": "\"Tom ran to the bus stop, but the bus has already gone.\" is wrong: in a past story it should be 'had already gone'. The other sentences mix tenses correctly.",
+  "options": [
+   {
+    "id": "a",
+    "text": "She was reading when the phone rang."
+   },
+   {
+    "id": "b",
+    "text": "We have lived here since I was born."
+   },
+   {
+    "id": "c",
+    "text": "If you heat ice, it melts."
+   },
+   {
+    "id": "d",
+    "text": "They will leave as soon as the taxi arrives."
+   },
+   {
+    "id": "e",
+    "text": "Tom ran to the bus stop, but the bus has already gone."
+   }
+  ]
+ },
+ {
+  "id": "eng_g26_104",
+  "subject": "english",
+  "text": "Which word is closest in meaning to 'rectify'?",
+  "answer": "a",
+  "explanation": "'rectify' means to put right a mistake or fault, so 'correct' is closest. 'replace' is the trap: you can rectify a fault without swapping anything.",
+  "options": [
+   {
+    "id": "a",
+    "text": "correct"
+   },
+   {
+    "id": "b",
+    "text": "recover"
+   },
+   {
+    "id": "c",
+    "text": "replace"
+   },
+   {
+    "id": "d",
+    "text": "reject"
+   },
+   {
+    "id": "e",
+    "text": "record"
+   }
+  ]
+ },
+ {
+  "id": "eng_exp_grammar_047",
+  "subject": "english",
+  "text": "Choose the clause that best completes the sentence: The museum, ___, is closed on Mondays.",
+  "answer": "a",
+  "explanation": "The answer is 'which opened last year'. The commas show extra information, which cannot begin with 'that'; 'who' is for people.",
+  "options": [
+   {
+    "id": "a",
+    "text": "which opened last year"
+   },
+   {
+    "id": "b",
+    "text": "that opened last year"
+   },
+   {
+    "id": "c",
+    "text": "who opened last year"
+   },
+   {
+    "id": "d",
+    "text": "what opened last year"
+   },
+   {
+    "id": "e",
+    "text": "whose opened last year"
+   }
+  ]
+ },
+ {
+  "id": "eng_exp_grammar_002",
+  "subject": "english",
+  "text": "Which sentence uses 'fewer' or 'less' correctly?",
+  "answer": "d",
+  "explanation": "'Fewer pupils walked to school because of the rain.' is right: pupils can be counted, so we say 'fewer'. The trap is using 'less' with countable nouns such as people, chairs and mistakes, or 'fewer' with milk, which cannot be counted.",
+  "options": [
+   {
+    "id": "a",
+    "text": "There is fewer milk in the jug than yesterday."
+   },
+   {
+    "id": "b",
+    "text": "Less people came to the fair this year."
+   },
+   {
+    "id": "c",
+    "text": "We need less chairs for the assembly."
+   },
+   {
+    "id": "d",
+    "text": "Fewer pupils walked to school because of the rain."
+   },
+   {
+    "id": "e",
+    "text": "There were less mistakes in Sam's work today."
+   }
+  ]
+ },
+ {
+  "id": "eng_exp_grammar_322",
+  "subject": "english",
+  "text": "Choose the word that completes the sentence: Please keep this secret between you and ___.",
+  "answer": "d",
+  "explanation": "'me' is correct because it follows the preposition 'between', which needs the object form. The trap is 'I', which many people use because it sounds polite.",
+  "options": [
+   {
+    "id": "a",
+    "text": "I"
+   },
+   {
+    "id": "b",
+    "text": "myself"
+   },
+   {
+    "id": "c",
+    "text": "mine"
+   },
+   {
+    "id": "d",
+    "text": "me"
+   },
+   {
+    "id": "e",
+    "text": "my"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_342",
+  "subject": "maths",
+  "text": "What number goes in the box? 407 + □ = 730 − 224",
+  "answer": "c",
+  "explanation": "Work out the right-hand side first: 730 − 224 = 506. So 407 + □ = 506, and □ = 506 − 407 = 99.",
+  "options": [
+   {
+    "id": "a",
+    "text": "89"
+   },
+   {
+    "id": "b",
+    "text": "913"
+   },
+   {
+    "id": "c",
+    "text": "99"
+   },
+   {
+    "id": "d",
+    "text": "79"
+   },
+   {
+    "id": "e",
+    "text": "119"
+   }
+  ]
+ },
+ {
+  "id": "maths_g28_045",
+  "subject": "maths",
+  "text": "Which of these is the smallest? 3/5  44%  0.58  78%  30%",
+  "answer": "d",
+  "explanation": "As decimals: 3/5 = 0.60, 44% = 0.44, 0.58 = 0.58, 78% = 0.78, 30% = 0.30. The smallest is 30%.",
+  "options": [
+   {
+    "id": "a",
+    "text": "3/5"
+   },
+   {
+    "id": "b",
+    "text": "44%"
+   },
+   {
+    "id": "c",
+    "text": "0.58"
+   },
+   {
+    "id": "d",
+    "text": "30%"
+   },
+   {
+    "id": "e",
+    "text": "78%"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_081",
+  "subject": "maths",
+  "text": "A swimming club had 300 members last year. This year membership grew by 25%. How many members are there now?",
+  "answer": "b",
+  "explanation": "25% of 300 is 75. 300 + 75 = 375.",
+  "options": [
+   {
+    "id": "a",
+    "text": "75"
+   },
+   {
+    "id": "b",
+    "text": "375"
+   },
+   {
+    "id": "c",
+    "text": "450"
+   },
+   {
+    "id": "d",
+    "text": "380"
+   },
+   {
+    "id": "e",
+    "text": "365"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_119",
+  "subject": "maths",
+  "text": "4 identical pens cost £3.60 altogether. How much does one cost?",
+  "answer": "b",
+  "explanation": "£3.60 is 360p. 360p ÷ 4 = 90p each.",
+  "options": [
+   {
+    "id": "a",
+    "text": "95p"
+   },
+   {
+    "id": "b",
+    "text": "90p"
+   },
+   {
+    "id": "c",
+    "text": "100p"
+   },
+   {
+    "id": "d",
+    "text": "91p"
+   },
+   {
+    "id": "e",
+    "text": "85p"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_379",
+  "subject": "maths",
+  "text": "Hassan buys 5 rulers at 46p each and pays with a £5 note. How much change should Hassan get?",
+  "answer": "d",
+  "explanation": "5 × 46p = £2.30. Change: £5.00 − £2.30 = £2.70.",
+  "options": [
+   {
+    "id": "a",
+    "text": "£2.89"
+   },
+   {
+    "id": "b",
+    "text": "£3.16"
+   },
+   {
+    "id": "c",
+    "text": "£3.00"
+   },
+   {
+    "id": "d",
+    "text": "£2.70"
+   },
+   {
+    "id": "e",
+    "text": "£2.29"
+   }
+  ]
+ },
+ {
+  "id": "maths_g29_161",
+  "subject": "maths",
+  "text": "A film starts at 19:45 and lasts 40 minutes. When does it finish?",
+  "answer": "a",
+  "explanation": "19:45 plus 40 minutes is 20:25.",
+  "options": [
+   {
+    "id": "a",
+    "text": "20:25"
+   },
+   {
+    "id": "b",
+    "text": "20:30"
+   },
+   {
+    "id": "c",
+    "text": "20:55"
+   },
+   {
+    "id": "d",
+    "text": "21:25"
+   },
+   {
+    "id": "e",
+    "text": "20:35"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_200",
+  "subject": "maths",
+  "text": "A ribbon is 6.5 m long. Max cuts off 3 pieces, each 40 cm long, and one piece 1.25 m long. How many centimetres of ribbon are left?",
+  "answer": "c",
+  "explanation": "6.5 m = 650 cm. Cut off: 3 × 40 = 120 cm, plus 125 cm, making 245 cm. Left: 650 − 245 = 405 cm.",
+  "options": [
+   {
+    "id": "a",
+    "text": "455 cm"
+   },
+   {
+    "id": "b",
+    "text": "685 cm"
+   },
+   {
+    "id": "c",
+    "text": "405 cm"
+   },
+   {
+    "id": "d",
+    "text": "485 cm"
+   },
+   {
+    "id": "e",
+    "text": "505 cm"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_391",
+  "subject": "maths",
+  "text": "A rectangle has an area of 24 cm². Its length is 6 cm. What is its perimeter?",
+  "answer": "c",
+  "explanation": "Width = 24 ÷ 6 = 4 cm. Perimeter = 2 × (6 + 4) = 20 cm.",
+  "options": [
+   {
+    "id": "a",
+    "text": "5 cm"
+   },
+   {
+    "id": "b",
+    "text": "9 cm"
+   },
+   {
+    "id": "c",
+    "text": "20 cm"
+   },
+   {
+    "id": "d",
+    "text": "10 cm"
+   },
+   {
+    "id": "e",
+    "text": "12 cm"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_042",
+  "subject": "maths",
+  "text": "The angles in a triangle add to 180°. Two angles are 80° and 65°. What is the third angle?",
+  "answer": "e",
+  "explanation": "180° − 80° − 65° = 35°.",
+  "options": [
+   {
+    "id": "a",
+    "text": "50°"
+   },
+   {
+    "id": "b",
+    "text": "25°"
+   },
+   {
+    "id": "c",
+    "text": "30°"
+   },
+   {
+    "id": "d",
+    "text": "80°"
+   },
+   {
+    "id": "e",
+    "text": "35°"
+   }
+  ]
+ },
+ {
+  "id": "maths_g28_025",
+  "subject": "maths",
+  "text": "Ben has 5 scores with a mean of 39. The first 4 scores are 41, 41, 36, 39. What is the last score?",
+  "answer": "d",
+  "explanation": "The total must be 39 × 5 = 195. Subtracting the known scores (157) leaves 38.",
+  "options": [
+   {
+    "id": "a",
+    "text": "43"
+   },
+   {
+    "id": "b",
+    "text": "39"
+   },
+   {
+    "id": "c",
+    "text": "37"
+   },
+   {
+    "id": "d",
+    "text": "38"
+   },
+   {
+    "id": "e",
+    "text": "33"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_292",
+  "subject": "maths",
+  "text": "Poppy had £30, then spent 1/6 of it on a game and £1 on a snack. How much money is left?",
+  "answer": "e",
+  "explanation": "1/6 of £30: £30 ÷ 6 × 1 = £5. Spent altogether: £5 + £1 = £6. Left: £30 − £6 = £24.",
+  "options": [
+   {
+    "id": "a",
+    "text": "£4"
+   },
+   {
+    "id": "b",
+    "text": "£12"
+   },
+   {
+    "id": "c",
+    "text": "£6"
+   },
+   {
+    "id": "d",
+    "text": "£16"
+   },
+   {
+    "id": "e",
+    "text": "£24"
+   }
+  ]
+ },
+ {
+  "id": "maths_g28_005",
+  "subject": "maths",
+  "text": "Here are 6 daily temperatures: 25°C, 25°C, 22°C, 21°C, 19°C, 12°C. What is the range?",
+  "answer": "a",
+  "explanation": "Range = biggest − smallest = 25°C − 12°C = 13°C.",
+  "options": [
+   {
+    "id": "a",
+    "text": "13°C"
+   },
+   {
+    "id": "b",
+    "text": "14°C"
+   },
+   {
+    "id": "c",
+    "text": "12°C"
+   },
+   {
+    "id": "d",
+    "text": "15°C"
+   },
+   {
+    "id": "e",
+    "text": "25°C"
+   }
+  ]
+ },
+ {
+  "id": "maths_g28_061",
+  "subject": "maths",
+  "text": "What fraction of the whole numbers from 1 to 20 are even numbers? Give your answer in its simplest form.",
+  "answer": "b",
+  "explanation": "There are 10 even numbers from 1 to 20, so the fraction is 10/20 = 1/2.",
+  "options": [
+   {
+    "id": "a",
+    "text": "11/20"
+   },
+   {
+    "id": "b",
+    "text": "1/2"
+   },
+   {
+    "id": "c",
+    "text": "3/5"
+   },
+   {
+    "id": "d",
+    "text": "2/5"
+   },
+   {
+    "id": "e",
+    "text": "9/20"
+   }
+  ]
+ },
+ {
+  "id": "maths_g26_219",
+  "subject": "maths",
+  "text": "Two numbers add up to 1,131. Their difference is 417. What is the smaller number?",
+  "answer": "c",
+  "explanation": "Take the difference away from the total: 1,131 − 417 = 714. That is two lots of the smaller number. Halve it: 714 ÷ 2 = 357, the smaller number. The larger number is 357 + 417 = 774. The smaller number is 357.",
+  "options": [
+   {
+    "id": "a",
+    "text": "287"
+   },
+   {
+    "id": "b",
+    "text": "457"
+   },
+   {
+    "id": "c",
+    "text": "357"
+   },
+   {
+    "id": "d",
+    "text": "417"
+   },
+   {
+    "id": "e",
+    "text": "337"
+   }
+  ]
+ }
+]

@@ -311,6 +311,8 @@ def page(shell, *, title, description, path, body, jsonld):
 <meta name="description" content="{esc(description)}">
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="/assets/favicon-96.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#F7FAFF">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
@@ -318,7 +320,7 @@ def page(shell, *, title, description, path, body, jsonld):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/assets/og-card.png">
+<meta property="og:image" content="{SITE}/assets/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="11+ Test Coach: a lesson screen and the child's home screen next to the headline They learn it first, then they practise">
@@ -531,6 +533,22 @@ def app_box(route, short=False):
     return html_ + "      </div>"
 
 
+# Free sample papers written in a test's style (tools/build_samples.py).
+SAMPLE_PAPER = {
+    "kent-test": ("kent-test-style", "Kent Test-style practice paper"),
+    "buckinghamshire-secondary-transfer-test": ("bucks-style", "Bucks-style sample paper"),
+    "seag-entrance-assessment": ("seag-style", "SEAG-style practice paper"),
+}
+
+
+def paper_line(route):
+    paper = SAMPLE_PAPER.get(route["id"]) or (("gl-style", "GL-style sample paper") if val(route["exam_type"]) == "gl" else None)
+    if not paper:
+        return ""
+    return (f'<p>Try our free <a href="/11-plus-sample-papers/{paper[0]}/">{paper[1]}</a>: our own questions in the style '
+            "of this test, marked on screen with an explanation for every answer.</p>")
+
+
 def prepare_section(route, src):
     exam_type = val(route["exam_type"])
     familiar = src.use("Familiarisation materials", route["familiarisation_url"])
@@ -538,6 +556,16 @@ def prepare_section(route, src):
     if familiar:
         prep.append(f'The official familiarisation materials are <a href="{esc(familiar)}" rel="noopener">here</a>. '
                     "Go through them with your child so the format holds no surprises.")
+    paper = SAMPLE_PAPER.get(route["id"])
+    if paper:
+        prep.append(f'Try our free <a href="/11-plus-sample-papers/{paper[0]}/">{paper[1]}</a>: our own questions in the style '
+                    "of this test, marked on screen with an explanation for every answer, or printed with the answers.")
+    elif exam_type == "gl":
+        prep.append('Try our free <a href="/11-plus-sample-papers/gl-style/">GL-style sample paper</a>: our own questions in '
+                    "GL Assessment's multiple-choice style, marked on screen with an explanation for every answer.")
+    else:
+        prep.append('For general practice in the four 11+ subjects, try our free <a href="/11-plus-sample-papers/">sample papers</a>. '
+                    "This school's own test may look different, so use them for the skills rather than the format.")
     paras = "\n".join(f"      <p>{x}</p>" for x in prep)
     general = "".join(f"<li>{esc(x)}</li>" for x in PREP_GENERAL)
     return f"""    <section class="sch-sec" id="prepare">
@@ -783,6 +811,7 @@ def build_school(s, route, ctx, shell, today):
         out.append(f"""    <section class="sch-sec" id="prepare">
       <h2>Getting ready</h2>
       <p>{esc(' '.join(PREP_COPY.get(val(route['exam_type']), [])[:1]))}</p>
+      {paper_line(route)}
 {app_box(route, short=True)}
     </section>""")
         faq += [x for x in date_faqs(route, f"the 11+ test for {name}", today) if x[0].startswith("When is the")]
@@ -855,23 +884,37 @@ def build_school(s, route, ctx, shell, today):
     out.append(sources_section(src, f"{name}, the test provider or {route.get('authority', 'the local council')}"))
 
     # ---- meta
-    title = next(c for c in (f"{name} 11+ exam: places, dates and entry scores | 11+ Test Coach",
-                             f"{name} 11+ exam: places and test dates | 11+ Test Coach",
-                             f"{name} 11+ exam: places and test dates",
-                             f"{name} 11+ exam guide", f"{name} 11+")
-                 if len(c) <= 65 or c == f"{name} 11+")
-    bits = [f"{name} 11+ guide"]
-    if places and places.isdigit():
-        bits.append(f"{places} {yg} places")
+    # Promise only what the page shows: "test dates" only when there is a dates list.
+    has_dates = any('class="sch-dates"' in (x or "") for x in out)
+    if has_dates and stats:
+        options = (f"{name} 11+: places, test dates and admissions figures", f"{name} 11+: places and test dates")
+    elif has_dates:
+        options = (f"{name} 11+: places, test dates and who gets in", f"{name} 11+: places and test dates")
+    elif stats:
+        options = (f"{name} 11+: places, admissions figures and who gets in", f"{name} 11+: places and admissions figures")
+    else:
+        options = (f"{name} 11+: places and who gets in",)
+    title = next((c + " | 11+ Test Coach" for c in options if len(c) <= 52),
+                 next((c for c in options + (f"{name} 11+ guide",) if len(c) <= 65), f"{name} 11+"))
+    # The school's own numbers lead the description, so no two read alike.
+    lead = []
+    apps = None
     if stats:
-        bits.append("recent admissions figures")
+        latest = max(f["entry_year"] for f in stats)
+        apps = next((f for f in stats if f["entry_year"] == latest and re.match(r"applications", f["label"], re.I)), None)
+    if places and places.isdigit() and apps and re.fullmatch(r"[\d,]+", str(apps["value"])):
+        lead.append(f"{apps['value']} applications for {places} {yg} places (September {apps['entry_year']} entry)")
+    elif places and places.isdigit():
+        lead.append(f"{places} {yg} places")
     if test_name:
-        bits.append(f"the {test_name} and its dates")
-    bits.append("who gets a place")
-    description = bits[0] + ": " + ", ".join(bits[1:]) + ", and how to prepare."
-    while len(description) > 158 and len(bits) > 2:
-        bits.pop(1)
-        description = bits[0] + ": " + ", ".join(bits[1:]) + ", and how to prepare."
+        lead.append(f"the {test_name}")
+    lead.append("who gets a place")
+    if has_dates:
+        lead.append("key dates")
+    description = f"{name} 11+ guide: " + ", ".join(lead[:-1]) + (" and " if len(lead) > 1 else "") + lead[-1] + "."
+    while len(description) > 158 and len(lead) > 1:
+        lead.pop(1 if len(lead) > 2 else 0)
+        description = f"{name} 11+ guide: " + ", ".join(lead[:-1]) + (" and " if len(lead) > 1 else "") + lead[-1] + "."
 
     school_ld = {"@type": "School", "name": name, "url": admissions,
                  "address": {"@type": "PostalAddress", "addressCountry": "GB",
@@ -885,8 +928,12 @@ def build_school(s, route, ctx, shell, today):
          "isPartOf": {"@type": "WebSite", "name": "11+ Test Coach", "url": SITE + "/"},
          "about": school_ld},
         crumb_ld, faq_ld(faq)]
-    return page(shell, title=title, description=description, path=f"/schools/{s['slug']}/",
-                body=body + "\n" + COUNTDOWN_JS, jsonld=jsonld), src.latest()
+    text = page(shell, title=title, description=description, path=f"/schools/{s['slug']}/",
+                body=body + "\n" + COUNTDOWN_JS, jsonld=jsonld)
+    # Each school gets its own App Store campaign token (max 40 characters), so App Store
+    # Connect shows which school pages lead to downloads.
+    ct = ("sch-" + s["slug"].removesuffix("-11-plus"))[:40].rstrip("-")
+    return text.replace(esc(APP_STORE), esc(APP_STORE.replace("ct=web-schools", f"ct={ct}"))), src.latest()
 
 
 # ---------------------------------------------------------------- test page
@@ -1020,6 +1067,9 @@ def build_tests_index(test_routes, shell):
     </section>""",
            f'    <section class="sch-sec">\n      <div class="sch-cards">{cards}</div>\n'
            '      <p class="sch-small"><a href="/schools/">Find your school</a></p>\n    </section>',
+           '    <section class="sch-sec">\n      <h2>Free sample papers</h2>\n'
+           '      <p>Practise in the style of the main tests with our free papers: sit them on screen with instant marking, '
+           'or print them with the answers. <a href="/11-plus-sample-papers/">See all free sample papers</a>.</p>\n    </section>',
            cta_block("Practise for the 11+ with Taco",
                      "Short lessons that teach each topic, then exam-style practice and timed mocks in "
                      "maths, English, verbal and non-verbal reasoning. <b>7-day free trial.</b>")]
@@ -1183,6 +1233,12 @@ def build_region(region, councils, hubs, others, routes, shell):
 GENERATED = ("/schools/", f"/{TESTS_DIR}/")
 
 
+def sitemap_order(entries):
+    """One fixed order, whichever builder wrote last: the home page first, then by address."""
+    loc = lambda e: re.search(r"<loc>(.*?)</loc>", e).group(1)
+    return sorted(entries, key=lambda e: (loc(e).rstrip("/") != SITE, loc(e)))
+
+
 def sitemap(existing, urls):
     """Keep every entry this script doesn't own; replace the ones it does."""
     keep = [m.group(0) for m in re.finditer(r"  <url>.*?</url>", existing, re.S)
@@ -1191,7 +1247,7 @@ def sitemap(existing, urls):
            for path, lastmod in urls]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-            + "\n".join(keep + new) + "\n</urlset>\n")
+            + "\n".join(sitemap_order(keep + new)) + "\n</urlset>\n")
 
 
 # ---------------------------------------------------------------- main
