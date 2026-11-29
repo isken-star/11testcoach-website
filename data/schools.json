@@ -8059,7 +8059,7 @@
   {
     "slug": "aylesbury-grammar-school-11-plus",
     "app_id": "eng-buckinghamshire-aylesbury-grammar-school-aylesbury",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8068,9 +8068,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "Aylesbury Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.ags.bucks.sch.uk/wp-content/uploads/2026/06/Admissions-Policy-2027-Determined-on-5-December-2025.pdf",
+      "checked": "2026-11-29",
+      "quote": "Aylesbury Grammar School (an Academy Trust School since 1 July 2011) is designated as a grammar school with a sixth form for boys only."
     },
     "town": {
       "value": "Aylesbury",
@@ -8080,9 +8080,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8092,32 +8092,94 @@
     },
     "gender": {
       "value": "boys",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.ags.bucks.sch.uk/wp-content/uploads/2026/06/Admissions-Policy-2027-Determined-on-5-December-2025.pdf",
+      "checked": "2026-11-29",
+      "quote": "Boys are eligible to be considered for admission to Aylesbury Grammar School in Year 7 if they meet the required qualifying score of 121"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "186",
+      "source": "https://www.ags.bucks.sch.uk/wp-content/uploads/2026/06/Admissions-Policy-2027-Determined-on-5-December-2025.pdf",
+      "checked": "2026-11-29",
+      "quote": "The planned admission numbers for Aylesbury Grammar School are: Year 7 186",
+      "note": "Up to 6 places go to looked-after boys, or Pupil Premium boys in the catchment area, who score 115 to 120."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys qualify with a score of 121 or more, or if a Selection Review deems them qualified. Up to 6 places go to looked-after boys living anywhere, or Pupil Premium boys in the catchment area, who score 115 to 120. If oversubscribed, the order is: looked-after boys; those 6 places; Pupil Premium boys in catchment; brothers of current pupils; brothers of girls at Aylesbury High School; brothers of former pupils; children of staff; exceptional medical or social need; boys in catchment; then everyone else. Ties are settled by straight-line distance to the main gate on Walton Road, then random selection.",
+      "source": "https://www.ags.bucks.sch.uk/wp-content/uploads/2026/06/Admissions-Policy-2027-Determined-on-5-December-2025.pdf",
+      "checked": "2026-11-29",
+      "quote": "Boys are eligible to be considered for admission to Aylesbury Grammar School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "Boys are eligible to be considered for admission to Aylesbury Grammar School in Year 7 if they meet the required qualifying score of 121",
+        "whose standardised score in the Secondary Transfer Test is 115 to 120 inclusive",
+        "Siblings5 of girls who will be on roll of Aylesbury High School at the date of the applicant boy's entry to Year 7 in September.",
+        "Boys living in the catchment area of the school as at and continuously from 1 September of the year preceding entry to Year 7 in September.",
+        "the middle of the school's main entrance gate on Walton Road in a straight line, with those living closest receiving higher priority.",
+        "determined by random selection supervised by a person independent of the school."
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.ags.bucks.sch.uk/admissions/policy/",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "13.18 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury Grammar School | All applicants offered under rule 2 (Free School Meals scoring 115-120), rule 3 (Free School Meals), rule 4 (siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 8 (catchment) and some allocated under rule 9 (distance) to 13.184 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Free School Meals scoring 115-120), rule 3 (Free School Meals), rule 4 (siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 8 (catchment) and some allocated under rule 9 (distance) to 13.184 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury Grammar School | All applicants offered under rule 2 (Free School Meals scoring 115-120), rule 3 (Free School Meals), rule 4 (siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 8 (catchment) and some allocated under rule 9 (distance) to 13.184 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "11.10 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury Grammar School | All applicants offered under rule 2 (Pupil Premium scoring 115-120), rule 3 (Pupil Premium), rule 4 (siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 7 (children of staff), rule 8 (catchment) and some allocated under rule 9 (distance) to 11.103 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Pupil Premium scoring 115-120), rule 3 (Pupil Premium), rule 4 (siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 7 (children of staff), rule 8 (catchment) and some allocated under rule 9 (distance) to 11.103 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury Grammar School | All applicants offered under rule 2 (Pupil Premium scoring 115-120), rule 3 (Pupil Premium), rule 4 (siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 7 (children of staff), rule 8 (catchment) and some allocated under rule 9 (distance) to 11.103 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "9.79 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury Grammar School | All applicants offered under rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Linked Siblings), rule 6 (Former Siblings), rule 7 (Children of Staff), rule 9 (Catchment) and some allocated under rule 10 (Dist"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Linked Siblings), rule 6 (Former Siblings), rule 7 (Children of Staff), rule 9 (Catchment) and some allocated under rule 10 (Distance) to 9.788 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury Grammar School | All applicants offered under rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Linked Siblings), rule 6 (Former Siblings), rule 7 (Children of Staff), rule 9 (Catchment) and some allocated under rule 10 (Dist",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "aylesbury-high-school-11-plus",
     "app_id": "eng-buckinghamshire-aylesbury-high-school-aylesbury",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8126,9 +8188,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "Aylesbury High School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.ahs.bucks.sch.uk/attachments/download.asp?file=138&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "Aylesbury High School (an Academy Trust school since 1 July 2011) is designated as a grammar school for girls."
     },
     "town": {
       "value": "Aylesbury",
@@ -8138,9 +8200,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8150,32 +8212,92 @@
     },
     "gender": {
       "value": "girls",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.ahs.bucks.sch.uk/attachments/download.asp?file=138&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "Aylesbury High School (an Academy Trust school since 1 July 2011) is designated as a grammar school for girls."
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "189",
+      "source": "https://www.ahs.bucks.sch.uk/attachments/download.asp?file=138&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The Published Admission Number (PAN) of students for Aylesbury High School are: Year 7 189",
+      "note": "Within the 189, 6 places are for catchment girls on Pupil Premium or in care who score 115 to 120."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Girls qualify with a score of 121 or more, or if a Selection Review Panel deems them qualified. Up to 6 places go to catchment girls on Pupil Premium or in care who score 115 to 120. If oversubscribed, the order is: looked-after girls living in catchment; Pupil Premium girls in catchment; those 6 places; sisters of Aylesbury High School girls or of Aylesbury Grammar School boys; children of staff; girls in catchment; then all other girls. Ties are settled by straight-line distance to the main gate on Walton Road, then random selection.",
+      "source": "https://www.ahs.bucks.sch.uk/attachments/download.asp?file=138&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "Girls are eligible to be considered for admission to Aylesbury High School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "Girls are eligible to be considered for admission to Aylesbury High School in Year 7 if they meet the required qualifying score of 121",
+        "who have achieved a standardised score of 115-120 in the admissions test and have not been deemed qualified following Selection Review",
+        "Sisters of students who will be on the roll of Aylesbury High School or sisters of boys who will be on the roll of Aylesbury Grammar School",
+        "middle of the school's main entrance gate on Walton Road in a straight line, with those living closest receiving higher priority."
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.ahs.bucks.sch.uk/page/?title=Admissions&pid=10",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "15.07 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury High School | All applicants offered under rule 3 (catchment Free School Meals), rule 4 (current siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 9 (catchment), and some allocated under rule 10 (distance) to 15.072 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 3 (catchment Free School Meals), rule 4 (current siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 9 (catchment), and some allocated under rule 10 (distance) to 15.072 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury High School | All applicants offered under rule 3 (catchment Free School Meals), rule 4 (current siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 9 (catchment), and some allocated under rule 10 (distance) to 15.072 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "13.51 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury High School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring 115-120), rule 4 (current siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 7 (children of staff), rule 10 (catchment), and some allocated under rule 11 (d"
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring 115-120), rule 4 (current siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 7 (children of staff), rule 10 (catchment), and some allocated under rule 11 (distance) to 13.507 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury High School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring 115-120), rule 4 (current siblings), rule 5 (linked siblings), rule 6 (former siblings), rule 7 (children of staff), rule 10 (catchment), and some allocated under rule 11 (d"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "12.74 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury High School | All applicants offered under Rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 115-120), rule 4 (Siblings & Linked Siblings), rule 6 (Catchment) and some allocated under rule 7 (Distance) to 12.739 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under Rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 115-120), rule 4 (Siblings & Linked Siblings), rule 6 (Catchment) and some allocated under rule 7 (Distance) to 12.739 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Aylesbury High School | All applicants offered under Rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 115-120), rule 4 (Siblings & Linked Siblings), rule 6 (Catchment) and some allocated under rule 7 (Distance) to 12.739 miles.",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "beaconsfield-high-school-11-plus",
     "app_id": "eng-buckinghamshire-beaconsfield-high-school-beaconsfield",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8184,9 +8306,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "Beaconsfield High School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.beaconsfieldhigh.school/attachments/download.asp?file=615&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "This Admissions Policy for Beaconsfield High School reflects the Co-ordinated Admission Scheme for secondary schools provided by Buckinghamshire Council"
     },
     "town": {
       "value": "Beaconsfield",
@@ -8196,9 +8318,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8208,32 +8330,93 @@
     },
     "gender": {
       "value": "girls",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.beaconsfieldhigh.school/attachments/download.asp?file=615&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "Girls are eligible to be considered for admission to Beaconsfield High School in Year 7"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "186",
+      "source": "https://www.beaconsfieldhigh.school/attachments/download.asp?file=615&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The published admission number (PAN) for each year of entry from September 2027 is: Year 7 186 girls",
+      "note": "Up to 10 of the 186 places are for catchment girls on Pupil Premium or service premium who score at least 115."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Girls qualify with a score of 121 or more, or if a Selection Review Panel deems them qualified. Up to 10 places go to catchment girls on Pupil Premium or service premium who score at least 115. If oversubscribed, the order is: looked-after girls; qualified Pupil Premium girls in catchment; those 10 places; sisters living in catchment; daughters of staff; girls in catchment by distance; exceptional medical or social need; sisters living outside catchment; then other girls by distance. Ties are settled by straight-line distance to the main entrance on Wattleton Road, then random allocation.",
+      "source": "https://www.beaconsfieldhigh.school/attachments/download.asp?file=615&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "Girls are eligible to be considered for admission to Beaconsfield High School in Year 7 if they meet the required qualifying score of 121 in the Buckinghamshire Secondary Transfer Tests",
+      "quotes": [
+        "Girls are eligible to be considered for admission to Beaconsfield High School in Year 7 if they meet the required qualifying score of 121 in the Buckinghamshire Secondary Transfer Tests",
+        "Such girls must have achieved a standardised transfer test score (in the 11+ Admissions Tests) of at least 115.",
+        "Qualified girls who are living within catchment and have an entitlement to pupil premium/service premium at the time of application",
+        "Girls living in the catchment area of the school in order of straight-line distance from the school",
+        "straight line distance between the family’s normal home address (see definition at Appendix 1) and the main entrance to the school on Wattleton Road."
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.beaconsfieldhigh.bucks.sch.uk/Admissions/",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "6.18 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Beaconsfield High School | All applicants offered under rule 2 (catchment Free School Meals), rule 3 (catchment Pupil Premium scoring 115 and above), rule 4 (catchment siblings), rule 6 (catchment), rule 8 (out of catchment siblings) and some allocated under rule 9 (distance) to 6.178 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Free School Meals), rule 3 (catchment Pupil Premium scoring 115 and above), rule 4 (catchment siblings), rule 6 (catchment), rule 8 (out of catchment siblings) and some allocated under rule 9 (distance) to 6.178 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Beaconsfield High School | All applicants offered under rule 2 (catchment Free School Meals), rule 3 (catchment Pupil Premium scoring 115 and above), rule 4 (catchment siblings), rule 6 (catchment), rule 8 (out of catchment siblings) and some allocated under rule 9 (distance) to 6.178 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "8.00 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Beaconsfield High School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring 115 and above), rule 4 (catchment siblings), and some under rule 6 (catchment) to a distance of 7.995 miles"
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring 115 and above), rule 4 (catchment siblings), and some under rule 6 (catchment) to a distance of 7.995 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Beaconsfield High School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring 115 and above), rule 4 (catchment siblings), and some under rule 6 (catchment) to a distance of 7.995 miles"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "5.08 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Beaconsfield High School | All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 115-120), rule 4 (Catchment Siblings), rule 5 (Children of Staff), rule 6 (Catchment), rule 8 (Non-catchment Siblings), and some allocated under rule 9 (Distance) to "
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 115-120), rule 4 (Catchment Siblings), rule 5 (Children of Staff), rule 6 (Catchment), rule 8 (Non-catchment Siblings), and some allocated under rule 9 (Distance) to 5.085 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Beaconsfield High School | All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 115-120), rule 4 (Catchment Siblings), rule 5 (Children of Staff), rule 6 (Catchment), rule 8 (Non-catchment Siblings), and some allocated under rule 9 (Distance) to ",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "burnham-grammar-school-11-plus",
     "app_id": "eng-buckinghamshire-burnham-grammar-school-burnham",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8242,9 +8425,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "Burnham Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://burnhamgrammar.reactfiles.co.uk/uploads/key_information/Admissions-Policy-2027-v0.01-Final.pdf",
+      "checked": "2026-11-29",
+      "quote": "Students are eligible to be considered for admission to Burnham Grammar School in Year 7 if they meet the required qualifying score of 121"
     },
     "town": {
       "value": "Burnham",
@@ -8254,9 +8437,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8271,27 +8454,88 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://burnhamgrammar.reactfiles.co.uk/uploads/key_information/Admissions-Policy-2027-v0.01-Final.pdf",
+      "checked": "2026-11-29",
+      "quote": "The planned admission numbers for Burnham Grammar School are: Year 7 180",
+      "note": "Up to 6 places go to looked-after children, or Pupil Premium children in the catchment area, who score 115 to 120."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children qualify with a score of 121 or more, or if a Selection Review deems them qualified. Up to 6 places go to looked-after children living anywhere, or Pupil Premium children in the catchment area, who score 115 to 120. If oversubscribed, the order is: looked-after children; those 6 places; Pupil Premium children in catchment; siblings of current pupils; siblings of former pupils; exceptional medical or social need; children of staff; children in catchment; then everyone else. Ties are settled by straight-line distance to the nearest school gate, then random selection. Parents must email the school to be considered under the Pupil Premium rules.",
+      "source": "https://burnhamgrammar.reactfiles.co.uk/uploads/key_information/Admissions-Policy-2027-v0.01-Final.pdf",
+      "checked": "2026-11-29",
+      "quote": "Students are eligible to be considered for admission to Burnham Grammar School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "Students are eligible to be considered for admission to Burnham Grammar School in Year 7 if they meet the required qualifying score of 121",
+        "whose standardised score in the Secondary Transfer Test is 115 to 120 inclusive (i.e. up to 6 marks below the threshold required for other applicants of 121)",
+        "Siblings4 of children who will be on the roll of Burnham Grammar School at the date of the applicant children's entry to Year 7 in September.",
+        "Children living in the catchment area of the school as at and continuously from 1st September of the year preceding entry to Year 7 in September.",
+        "Distances are calculated in a straight line from the student’s home address (as defined by this policy) to the nearest school gate, offering to the closest first"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.burnhamgrammar.org.uk/228/admissions",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "2.06 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Burnham Grammar School | All applicants offered under rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (former siblings), rule 8 (catchment), rule 9 (Pupil Premium) and some allocated under rule 10 (distance) to 2.061 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (former siblings), rule 8 (catchment), rule 9 (Pupil Premium) and some allocated under rule 10 (distance) to 2.061 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Burnham Grammar School | All applicants offered under rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (former siblings), rule 8 (catchment), rule 9 (Pupil Premium) and some allocated under rule 10 (distance) to 2.061 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "3.45 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Burnham Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring 115-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (former siblings), rule 8 (catchment), rule 9 (Pupil Premium) and some allocated under rule 10 (distance) to 3.449 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium scoring 115-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (former siblings), rule 8 (catchment), rule 9 (Pupil Premium) and some allocated under rule 10 (distance) to 3.449 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Burnham Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring 115-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (former siblings), rule 8 (catchment), rule 9 (Pupil Premium) and some allocated under rule 10 (distance) to 3.449 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "2.69 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Burnham Grammar School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Former Siblings), rule 8 (Catchment) and some allocated under rule 9 (Distance) to 2.688 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Former Siblings), rule 8 (Catchment) and some allocated under rule 9 (Distance) to 2.688 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Burnham Grammar School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Former Siblings), rule 8 (Catchment) and some allocated under rule 9 (Distance) to 2.688 miles.",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "chesham-grammar-school-11-plus",
     "app_id": "eng-buckinghamshire-chesham-grammar-school-chesham",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8300,9 +8544,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "Chesham Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://0e58658be539ee7325a0-220f04f871df648cf4a4d93a111e3366.ssl.cf3.rackcdn.com/chesham/uploads/document/Admissions-Policy-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Admissions Policy for Chesham Grammar School (‘CGS’ or ‘the school’) follows The Coordinated Admission Scheme"
     },
     "town": {
       "value": "Chesham",
@@ -8312,9 +8556,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8329,27 +8573,88 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "186",
+      "source": "https://0e58658be539ee7325a0-220f04f871df648cf4a4d93a111e3366.ssl.cf3.rackcdn.com/chesham/uploads/document/Admissions-Policy-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "The planned admission numbers are: Years 7 186 Year 12 at least 30 places for external students",
+      "note": "Up to 6 Year 7 places are kept for Pupil Premium children in the catchment area who score 110 to 120."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children qualify with a score of 121 or by being deemed qualified at a Selection Review. Up to 6 places go to Pupil Premium children in the catchment area who score 110 to 120. If there are more applicants than places, the order is: looked-after and previously looked-after children, then those Pupil Premium places, then other Pupil Premium children in the catchment area, then siblings, then children of staff, then children in the catchment area, then exceptional medical or social needs, then everyone else by distance. Ties go to whoever lives closest in a straight line to the main entrance on White Hill, then to random allocation.",
+      "source": "https://0e58658be539ee7325a0-220f04f871df648cf4a4d93a111e3366.ssl.cf3.rackcdn.com/chesham/uploads/document/Admissions-Policy-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Children are eligible to be considered for admission to Chesham Grammar School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "Children are eligible to be considered for admission to Chesham Grammar School in Year 7 if they meet the required qualifying score of 121",
+        "qualify for and are in receipt of Pupil Premium2 at the time of application, whose standardised score in the Secondary Transfer Test is between 110 and 120 inclusive",
+        "Siblings5 of children in Years 7 to 12 who are on the roll of the school at the time allocations are made",
+        "Children living in the catchment area of the school as at and continuously from 1st September of the year preceding entry to Year 7.",
+        "places will be allocated in distance order using straight line distance between the family’s normal home address and the main entrance to the school on White Hill."
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.cheshamgrammar.org/3739/admissions-virtual-open-event",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "9.69 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chesham Grammar School | All applicants offered under rule 2 (catchment free school meals), rule 3 (siblings), rule 5 (catchment), rule 6 (exceptional medical/social) and some allocated under rule 7 (distance) to 9.688 miles. 1 places allocated over PAN (Published Admission Number) to children in re"
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment free school meals), rule 3 (siblings), rule 5 (catchment), rule 6 (exceptional medical/social) and some allocated under rule 7 (distance) to 9.688 miles. 1 places allocated over PAN (Published Admission Number) to children in receipt of free school meals, in catchment and scoring 110-120.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chesham Grammar School | All applicants offered under rule 2 (catchment free school meals), rule 3 (siblings), rule 5 (catchment), rule 6 (exceptional medical/social) and some allocated under rule 7 (distance) to 9.688 miles. 1 places allocated over PAN (Published Admission Number) to children in re"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "3.50 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chesham Grammar School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (siblings), rule 4 (children of staff), rule 5 (catchment) and some allocated under rule 7 (distance) to 3.5 miles. 1 place allocated over PAN (Published Admission Number) to children in receipt of free sc"
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (siblings), rule 4 (children of staff), rule 5 (catchment) and some allocated under rule 7 (distance) to 3.5 miles. 1 place allocated over PAN (Published Admission Number) to children in receipt of free school meals, in catchment and scoring 110-120.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chesham Grammar School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (siblings), rule 4 (children of staff), rule 5 (catchment) and some allocated under rule 7 (distance) to 3.5 miles. 1 place allocated over PAN (Published Admission Number) to children in receipt of free sc"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "3.72 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chesham Grammar School | All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Siblings), rule 4 (Children of Staff), rule 5 (Catchment), rule 6 (Exceptional Medical/Social Needs), and some allocated under rule 7 (Distance) to 3.72 miles. 2 places allocated over PAN (Published Adm"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Siblings), rule 4 (Children of Staff), rule 5 (Catchment), rule 6 (Exceptional Medical/Social Needs), and some allocated under rule 7 (Distance) to 3.72 miles. 2 places allocated over PAN (Published Admission Number) to children in receipt of free school meals, in catchment and scoring 110-120.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chesham Grammar School | All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Siblings), rule 4 (Children of Staff), rule 5 (Catchment), rule 6 (Exceptional Medical/Social Needs), and some allocated under rule 7 (Distance) to 3.72 miles. 2 places allocated over PAN (Published Adm",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "dr-challoners-grammar-school-11-plus",
     "app_id": "eng-buckinghamshire-dr-challoner-s-grammar-school-amersham",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8357,10 +8662,10 @@
     },
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
-      "value": "Dr Challoner's Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Dr Challoner’s Grammar School",
+      "source": "https://www.challoners.com/docs/Key_Information/Admissions/Admissions_Policy_2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "The admissions policy for Dr Challoner’s Grammar School follows The Co-ordinated Admission Scheme for Secondary Schools"
     },
     "town": {
       "value": "Amersham",
@@ -8370,9 +8675,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8382,32 +8687,94 @@
     },
     "gender": {
       "value": "boys",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.challoners.com/docs/Key_Information/Admissions/Admissions_Policy_2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Boys are eligible to be considered for admission to Dr Challoner’s Grammar School in Year 7 if they meet the required qualifying score of 121"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://www.challoners.com/docs/Key_Information/Admissions/Admissions_Policy_2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Within the existing 180 Admission Number, in Year 7 up to 12 places to boys, resident in the catchment area,",
+      "note": "Up to 12 places are kept for boys in the catchment area on Pupil Premium or in care who score at least 115; if not all are filled, up to 6 can go to those scoring 110 to 114."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys qualify with a score of 121 or through a Selection Review. Some places in the catchment area are kept for boys on Pupil Premium or in care who score at least 115 (or 110 to 114 if places are left). If there are more applicants than places, the order is: looked-after boys, then boys on Pupil Premium in the catchment area, then siblings in the catchment area, then those kept places, then sons of staff, then boys in the catchment area by distance, then siblings outside it by distance, then everyone else by distance. Within each group, exceptional medical or social needs come first.",
+      "source": "https://www.challoners.com/docs/Key_Information/Admissions/Admissions_Policy_2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Boys are eligible to be considered for admission to Dr Challoner’s Grammar School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "Boys are eligible to be considered for admission to Dr Challoner’s Grammar School in Year 7 if they meet the required qualifying score of 121",
+        "Boys living3 in the catchment area4 of the school and who are in receipt of Pupil Premium at the time of application.",
+        "Siblings5 of students in Years 7 to 12 living in the catchment area of the school.6",
+        "Boys living3 in the catchment area of the school in order of straight line distance from the school.7",
+        "Siblings of students in Years 7 to 12 living outside the catchment area of the school in order of straight line distance from the school.7",
+        "Boys who have exceptional medical or social needs which can only be met at Dr Challoner’s Grammar School supported by evidence from an independent professional person will be given priority"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.challoners.com/Admissions/",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "5.76 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's Grammar School | All applicants offered under rule 2 (catchment Free School Meals), rule 3 (catchment siblings), rule 4 (catchment Pupil Premium scoring 110-114) and some allocated under rule 6 (catchment) to 5.76 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Free School Meals), rule 3 (catchment siblings), rule 4 (catchment Pupil Premium scoring 110-114) and some allocated under rule 6 (catchment) to 5.76 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's Grammar School | All applicants offered under rule 2 (catchment Free School Meals), rule 3 (catchment siblings), rule 4 (catchment Pupil Premium scoring 110-114) and some allocated under rule 6 (catchment) to 5.76 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "5.34 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's Grammar School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment siblings), rule 4 (catchment Pupil Premium scoring 110-120), rule 5 (children of staff) and some allocated under rule 6 (catchment) to 5.34 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment siblings), rule 4 (catchment Pupil Premium scoring 110-120), rule 5 (children of staff) and some allocated under rule 6 (catchment) to 5.34 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's Grammar School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment siblings), rule 4 (catchment Pupil Premium scoring 110-120), rule 5 (children of staff) and some allocated under rule 6 (catchment) to 5.34 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "10.01 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's Grammar School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium), rule 3 (Catchment Siblings), rule 4 (Catchment & Pupil Premium scoring 110-120), rule 6 (Catchment), rule 7 (Non-catchment Siblings), and some allocated under rule 8 (Dist"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium), rule 3 (Catchment Siblings), rule 4 (Catchment & Pupil Premium scoring 110-120), rule 6 (Catchment), rule 7 (Non-catchment Siblings), and some allocated under rule 8 (Distance) to 10.011 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's Grammar School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium), rule 3 (Catchment Siblings), rule 4 (Catchment & Pupil Premium scoring 110-120), rule 6 (Catchment), rule 7 (Non-catchment Siblings), and some allocated under rule 8 (Dist",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "dr-challoners-high-school-11-plus",
     "app_id": "eng-buckinghamshire-dr-challoner-s-high-school-little-chalfont",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8415,22 +8782,22 @@
     },
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
-      "value": "Dr Challoner's High School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Dr Challoner’s High School",
+      "source": "https://www.challonershigh.com/userfiles/dchsmvc/Policies/Dr%20Challoner's%20High%20School%202027%20Admissions%20Policy.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Admissions Policy for Dr Challoner’s High School (Challoner’s High) follows “The Coordinated Admission Scheme, for Primary and Secondary Schools,"
     },
     "town": {
       "value": "Little Chalfont",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.challonershigh.com/userfiles/dchsmvc/Policies/Dr%20Challoner's%20High%20School%202027%20Admissions%20Policy.pdf",
+      "checked": "2026-11-29",
+      "quote": "Admissions Office, Dr Challoner’s High School, Cokes Lane, Little Chalfont, Bucks, HP7 9QB"
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8440,32 +8807,93 @@
     },
     "gender": {
       "value": "girls",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.challonershigh.com/userfiles/dchsmvc/Policies/Dr%20Challoner's%20High%20School%202027%20Admissions%20Policy.pdf",
+      "checked": "2026-11-29",
+      "quote": "Girls are eligible to be considered for admission to Dr Challoner’s High School in Year 7 if they meet the required qualifying score of 121"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://www.challonershigh.com/userfiles/dchsmvc/Policies/Dr%20Challoner's%20High%20School%202027%20Admissions%20Policy.pdf",
+      "checked": "2026-11-29",
+      "quote": "Within the existing PAN of 180, in Year 7 up to 12 places to girls, resident in the Catchment",
+      "note": "Up to 12 places are kept for girls in the catchment area on Pupil Premium or in care who score at least 115; if not all are filled, up to 6 can go to those scoring 110 to 114."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Girls qualify with a score of 121 or through a Selection Review. Some places in the catchment area are kept for girls on Pupil Premium or in care who score at least 115 (or 110 to 114 if places are left). If there are more applicants than places, the order is: looked-after and adopted girls, then girls on Pupil Premium in the catchment area, then those kept places, then daughters of staff, then girls in the catchment area, then sisters, then exceptional medical or social needs, then everyone else by distance. Ties go to whoever lives closest in a straight line to the main entrance on Cokes Lane, then to a ballot.",
+      "source": "https://www.challonershigh.com/userfiles/dchsmvc/Policies/Dr%20Challoner's%20High%20School%202027%20Admissions%20Policy.pdf",
+      "checked": "2026-11-29",
+      "quote": "Girls are eligible to be considered for admission to Dr Challoner’s High School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "Girls are eligible to be considered for admission to Dr Challoner’s High School in Year 7 if they meet the required qualifying score of 121",
+        "Girls in receipt of Pupil Premium, including Service Pupil Premium who qualify and live in the Catchment Area of the school on or before 1st April",
+        "Daughters of staff who work at the school (teaching and support) where the member of staff has been employed at the school for two or more years",
+        "Sisters of girls who are on the roll of the school at the time allocations are made and who will be on the roll",
+        "the child living closest to the school (using straight line distance between the family’s Normal Home Address21 and the main entrance to the school on Cokes Lane)"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.challonershigh.com/admissions/admissions-process",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "7.14 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's High School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium with standardised score of at least 115), rule 4 (daughters of staff), rule 5 (catchment ) and some allocated under rule 6 (siblings) to 7.141 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium with standardised score of at least 115), rule 4 (daughters of staff), rule 5 (catchment ) and some allocated under rule 6 (siblings) to 7.141 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's High School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium with standardised score of at least 115), rule 4 (daughters of staff), rule 5 (catchment ) and some allocated under rule 6 (siblings) to 7.141 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "4.77 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's High School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium with standardised score of at least 115), rule 4 (daughters of staff), rule 5 (catchment ), rule 6 (siblings) and some allocated under rule 7 (distance) to 4.767 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium with standardised score of at least 115), rule 4 (daughters of staff), rule 5 (catchment ), rule 6 (siblings) and some allocated under rule 7 (distance) to 4.767 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's High School | All applicants offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium with standardised score of at least 115), rule 4 (daughters of staff), rule 5 (catchment ), rule 6 (siblings) and some allocated under rule 7 (distance) to 4.767 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "3.39 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's High School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 110-120), rule 4 (Children of Staff), rule 5 (Catchment), and some allocated under rule 6 (Non-catchment Siblings) to 3.387 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 110-120), rule 4 (Children of Staff), rule 5 (Catchment), and some allocated under rule 6 (Non-catchment Siblings) to 3.387 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Dr Challoner's High School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 110-120), rule 4 (Children of Staff), rule 5 (Catchment), and some allocated under rule 6 (Non-catchment Siblings) to 3.387 miles.",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "john-hampden-grammar-school-11-plus",
     "app_id": "eng-buckinghamshire-john-hampden-grammar-school-high-wycombe",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8474,9 +8902,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "John Hampden Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://johnhampden.reactfiles.co.uk/uploads/document/Admissions-Policy-2027.docx-2.pdf",
+      "checked": "2026-11-29",
+      "quote": "The admissions policy for John Hampden Grammar School (“the School”) follows The Coordinated Admission Scheme for Secondary Schools"
     },
     "town": {
       "value": "High Wycombe",
@@ -8486,9 +8914,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8498,27 +8926,88 @@
     },
     "gender": {
       "value": "boys",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://johnhampden.reactfiles.co.uk/uploads/document/Admissions-Policy-2027.docx-2.pdf",
+      "checked": "2026-11-29",
+      "quote": "The School is a single sex school and this is not altered by the admission of a small number of girls"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://johnhampden.reactfiles.co.uk/uploads/document/Admissions-Policy-2027.docx-2.pdf",
+      "checked": "2026-11-29",
+      "quote": "The published admissions number (PAN) of pupils for Year 7 = 180.",
+      "note": "12 places are kept for boys in the catchment area who are in care or on Pupil Premium or Service Premium and score 113 to 120."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys qualify with a score of 121 or through a Selection Review. 12 places are kept for boys in the catchment area who are in care or on Pupil Premium or Service Premium and score 113 to 120. If there are more applicants than places, the order is: looked-after boys, then those 12 places, then other Pupil Premium or Service Premium boys in the catchment area who score 121, then brothers in the catchment area, then boys with a sister at Wycombe High School, then sons of staff, then Priority Area A, then Priority Area B, then exceptional medical or social needs, then everyone else by distance. Within each group the closest boys come first.",
+      "source": "https://johnhampden.reactfiles.co.uk/uploads/document/Admissions-Policy-2027.docx-2.pdf",
+      "checked": "2026-11-29",
+      "quote": "boys are eligible to be considered for admission to John Hampden Grammar School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "boys are eligible to be considered for admission to John Hampden Grammar School in Year 7 if they meet the required qualifying score of 121",
+        "or eligible for Pupil Premium (P.P.) or Service Premium (S.P.) who have scored a mark of 113-120 in the Admissions Test and who reside in the Catchment Area.",
+        "Other boys eligible for P.P. or for S.P. who have achieved the qualifying mark of 121 or more in the Admissions Test and who reside in the Catchment Area.",
+        "Boys with a sibling (sister) who is on the roll of Wycombe High School at the time allocations are made",
+        "Tie Breaker: Priority within each criterion is conferred in distance order using the methodology set out in the County Scheme with those living closest to the School given priority."
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.jhgs.bucks.sch.uk/596/2023-admissions",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "7.53 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "John Hampden Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring between 113 and 120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 7 (Priority Area A), and some allocated under rule 8 (Priority Area B) to a distance of 7.533 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium scoring between 113 and 120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 7 (Priority Area A), and some allocated under rule 8 (Priority Area B) to a distance of 7.533 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "John Hampden Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring between 113 and 120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 7 (Priority Area A), and some allocated under rule 8 (Priority Area B) to a distance of 7.533 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "15.86 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "John Hampden Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring 113-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 6 (children of staff), rule 7 (Priority Area A), rule 8 (Priority Area B) and some allocated under rule 9 (distance) to 15.859 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium scoring 113-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 6 (children of staff), rule 7 (Priority Area A), rule 8 (Priority Area B) and some allocated under rule 9 (distance) to 15.859 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "John Hampden Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring 113-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 6 (children of staff), rule 7 (Priority Area A), rule 8 (Priority Area B) and some allocated under rule 9 (distance) to 15.859 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "11.49 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "John Hampden Grammar School | All applicants offered under rule 2 (Catchment & Pupil Premium scoring 113-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Linked Siblings), rule 7 (Priority Area A) and some allocated under rule 8 (Priority Area B) to 11.494 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Catchment & Pupil Premium scoring 113-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Linked Siblings), rule 7 (Priority Area A) and some allocated under rule 8 (Priority Area B) to 11.494 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "John Hampden Grammar School | All applicants offered under rule 2 (Catchment & Pupil Premium scoring 113-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Linked Siblings), rule 7 (Priority Area A) and some allocated under rule 8 (Priority Area B) to 11.494 miles.",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "royal-grammar-school-high-wycombe-11-plus",
@@ -8581,7 +9070,57 @@
     },
     "notes": "",
     "short_name": "RGS High Wycombe",
-    "stats": [],
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "11.59 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Grammar School | All applications offered under rule 2 (catchment Free School Meals), rule 3 (siblings), rule 4 (catchment), and some allocated under rule 6 (distance) to 11.59 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applications offered under rule 2 (catchment Free School Meals), rule 3 (siblings), rule 4 (catchment), and some allocated under rule 6 (distance) to 11.59 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Grammar School | All applications offered under rule 2 (catchment Free School Meals), rule 3 (siblings), rule 4 (catchment), and some allocated under rule 6 (distance) to 11.59 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "3.83 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Grammar School | All applications offered under rule 2 (catchment Pupil Premium scoring 115-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (catchment), and some allocated under rule 7 (distance) to 3.828 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applications offered under rule 2 (catchment Pupil Premium scoring 115-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (catchment), and some allocated under rule 7 (distance) to 3.828 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Grammar School | All applications offered under rule 2 (catchment Pupil Premium scoring 115-120), rule 3 (catchment Pupil Premium), rule 4 (siblings), rule 5 (catchment), and some allocated under rule 7 (distance) to 3.828 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "13.52 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Grammar School | All applicants offered under rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Catchment) and some allocated under rule 7 (Distance) to 13.52 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Catchment) and some allocated under rule 7 (Distance) to 13.52 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Grammar School | All applicants offered under rule 2 (Catchment & Pupil Premium scoring 115-120), rule 3 (Catchment & Pupil Premium), rule 4 (Siblings), rule 5 (Catchment) and some allocated under rule 7 (Distance) to 13.52 miles.",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ],
     "open_events": [
       {
         "event": "open_day",
@@ -8605,7 +9144,7 @@
   {
     "slug": "royal-latin-school-11-plus",
     "app_id": "eng-buckinghamshire-royal-latin-school-buckingham",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8614,9 +9153,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "Royal Latin School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://drive.google.com/file/d/10Fpj7YRFrYm3XExNTHxrlWXktvsQI8jw/view",
+      "checked": "2026-11-29",
+      "quote": "The admissions policy for the Royal Latin School follows The Coordinated Admissions Scheme for Secondary Schools in the Area of Buckinghamshire Council Local Authority"
     },
     "town": {
       "value": "Buckingham",
@@ -8626,9 +9165,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8643,27 +9182,89 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://drive.google.com/file/d/10Fpj7YRFrYm3XExNTHxrlWXktvsQI8jw/view",
+      "checked": "2026-11-29",
+      "quote": "The planned admissions number of students for each year group is as follows: Year 7-11​ 180",
+      "note": "Up to 12 places may go to looked-after children, or catchment children on Pupil Premium, who scored 115 to 120."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children qualify with a score of 121 or more, or if a Selection Review panel deems them qualified. Up to 12 places can go to looked-after children, or catchment children on Pupil Premium, who scored 115 to 120. If oversubscribed, places go first to looked-after and previously looked-after children, then catchment children on Pupil Premium, then the 115 to 120 places, then children of staff, then children living in catchment, then siblings, then exceptional medical or social needs. Remaining places go by straight-line distance, closest first, with random allocation as the tie-break.",
+      "source": "https://drive.google.com/file/d/10Fpj7YRFrYm3XExNTHxrlWXktvsQI8jw/view",
+      "checked": "2026-11-29",
+      "quote": "Children are eligible to be considered for admission to the Royal Latin School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "Children are eligible to be considered for admission to the Royal Latin School in Year 7 if they meet the required qualifying score of 121",
+        "Pupil Premium2 (catchment): Children living in the catchment area of the school who qualify for Pupil Premium at the application deadline.",
+        "looked after (CLA) or previously looked after children (CPLA) (living anywhere), or",
+        "Children living in the catchment area of the school who must have been resident at their home address continuously since 1st September in the offer year",
+        "any further places will be offered in distance order, using the straight-line distance between the family’s normal home address (from their front door) and the school’s nearest entrance gate",
+        "Random allocation will be used as a tie-break to decide who has highest priority for admission if the distance between two students’ homes and the school is the same."
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.royallatin.org/admissions/",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "6.99 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Latin School | All applications offered under rule 2 (catchment), rule 3 (siblings), rule 4 (children of staff), rule 6 (Pupil Premium), rule 8 (former siblings), and some allocated under rule 9 (distance) to 6.993 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applications offered under rule 2 (catchment), rule 3 (siblings), rule 4 (children of staff), rule 6 (Pupil Premium), rule 8 (former siblings), and some allocated under rule 9 (distance) to 6.993 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Latin School | All applications offered under rule 2 (catchment), rule 3 (siblings), rule 4 (children of staff), rule 6 (Pupil Premium), rule 8 (former siblings), and some allocated under rule 9 (distance) to 6.993 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "7.46 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Latin School | All applications offered under rule 2 (catchment) and some allocated under rule 3 (siblings) to a distance of 7.459 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applications offered under rule 2 (catchment) and some allocated under rule 3 (siblings) to a distance of 7.459 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Latin School | All applications offered under rule 2 (catchment) and some allocated under rule 3 (siblings) to a distance of 7.459 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "6.99 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Latin School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment), rule 3 (Siblings), rule 4 (Children of Staff), rule 6 (Pupil Premium), rule 7 (Pupil Premium scoring 110-120), rule 8 (Former Siblings), and some allocated under rule 9 (Distance) to 6.993 miles"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment), rule 3 (Siblings), rule 4 (Children of Staff), rule 6 (Pupil Premium), rule 7 (Pupil Premium scoring 110-120), rule 8 (Former Siblings), and some allocated under rule 9 (Distance) to 6.993 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "The Royal Latin School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment), rule 3 (Siblings), rule 4 (Children of Staff), rule 6 (Pupil Premium), rule 7 (Pupil Premium scoring 110-120), rule 8 (Former Siblings), and some allocated under rule 9 (Distance) to 6.993 miles",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "sir-henry-floyd-grammar-school-11-plus",
     "app_id": "eng-buckinghamshire-sir-henry-floyd-grammar-school-aylesbury",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8672,9 +9273,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "Sir Henry Floyd Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.sirhenryfloyd.co.uk/docs/Policies/Admissions_and_Accessibility/Approved_2027_Admissions_policy_/SHFGS_Admissions-Policy-September-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Insignis Academy Trust (IAT) is the admissions authority for Sir Henry Floyd Grammar School."
     },
     "town": {
       "value": "Aylesbury",
@@ -8684,9 +9285,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8701,27 +9302,89 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://www.sirhenryfloyd.co.uk/docs/Policies/Admissions_and_Accessibility/Approved_2027_Admissions_policy_/SHFGS_Admissions-Policy-September-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "The published admissions number (PAN) of students for each year group is as follows: Year 7 180",
+      "note": "Up to six extra places above the admission number go to children on Free School Meals or Pupil Premium who scored at least 110."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children qualify with a score of 121 or more, or if a Selection Review deems them qualified. Up to six extra places go to children on Free School Meals or Pupil Premium who scored 110 to 120, closest first. If oversubscribed, places go first to looked-after and previously looked-after children, then catchment children on Pupil Premium, then siblings, then children of Insignis Academy Trust staff. Remaining places go by straight-line distance to the school, with a random draw if two homes are the same distance.",
+      "source": "https://www.sirhenryfloyd.co.uk/docs/Policies/Admissions_and_Accessibility/Approved_2027_Admissions_policy_/SHFGS_Admissions-Policy-September-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Children are eligible to be considered for admission to Sir Henry Floyd Grammar School in Year 7, if they meet the required qualifying score of 121",
+      "quotes": [
+        "Children are eligible to be considered for admission to Sir Henry Floyd Grammar School in Year 7, if they meet the required qualifying score of 121",
+        "Such candidates must have achieved a standardised test score of at least 110 in the STT.",
+        "Students living in the catchment area of the school as at and continuously from 1st September of the year preceding entry in Year 7 in September, who are eligible",
+        "For the main point of admission, siblings of students at the school who are on roll and will be on roll at the time of the proposed admission.",
+        "any further places will be offered in distance order, using the distance between the family’s normal home address, from their front door, and the school",
+        "In the event of two students living at exactly the same distance, for instance with addresses in the same block of flats, a random draw will be made."
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.sirhenryfloyd.co.uk/Policies/",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "13.22 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir Henry Floyd Grammar School | All applicants offered under rule 2 (Pupil Premium), rule 3 (siblings), rule 5 (catchment) and rule 6 (distance) to 13.216 miles. Six places allocated over PAN (Published Admission Number) to children who qualify for Free School Meals or Pupil Premium who scored at l"
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Pupil Premium), rule 3 (siblings), rule 5 (catchment) and rule 6 (distance) to 13.216 miles. Six places allocated over PAN (Published Admission Number) to children who qualify for Free School Meals or Pupil Premium who scored at least 110, to 1.421 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir Henry Floyd Grammar School | All applicants offered under rule 2 (Pupil Premium), rule 3 (siblings), rule 5 (catchment) and rule 6 (distance) to 13.216 miles. Six places allocated over PAN (Published Admission Number) to children who qualify for Free School Meals or Pupil Premium who scored at l"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "14.16 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir Henry Floyd Grammar School | All applicants offered under rule 2 (Pupil Premium), rule 3 (siblings), rule 4 (children of staff), rule 5 (catchment) and rule 6 (distance) to 14.163 miles. Six places allocated over PAN (Published Admission Number) to children who qualify for Free School Meals or P"
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Pupil Premium), rule 3 (siblings), rule 4 (children of staff), rule 5 (catchment) and rule 6 (distance) to 14.163 miles. Six places allocated over PAN (Published Admission Number) to children who qualify for Free School Meals or Pupil Premium who scored 110-120, to 1.297 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir Henry Floyd Grammar School | All applicants offered under rule 2 (Pupil Premium), rule 3 (siblings), rule 4 (children of staff), rule 5 (catchment) and rule 6 (distance) to 14.163 miles. Six places allocated over PAN (Published Admission Number) to children who qualify for Free School Meals or P"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "13.82 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir Henry Floyd Grammar School | All applicants offered under rule 1 (Looked After Children), rule 2 (Pupil Premium), rule 3 (Siblings), rule 4 (Children of Staff), rule 5 (Catchment), and some allocated under rule 6 (Distance) to 13.82 miles. Six places allocated over PAN (Published Admission Numbe"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 1 (Looked After Children), rule 2 (Pupil Premium), rule 3 (Siblings), rule 4 (Children of Staff), rule 5 (Catchment), and some allocated under rule 6 (Distance) to 13.82 miles. Six places allocated over PAN (Published Admission Number) to children who qualify for Free School Meals or Pupil Premium who scored 110-120, to 1.528 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir Henry Floyd Grammar School | All applicants offered under rule 1 (Looked After Children), rule 2 (Pupil Premium), rule 3 (Siblings), rule 4 (Children of Staff), rule 5 (Catchment), and some allocated under rule 6 (Distance) to 13.82 miles. Six places allocated over PAN (Published Admission Numbe",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "sir-william-borlases-grammar-school-11-plus",
     "app_id": "eng-buckinghamshire-sir-william-borlase-s-grammar-school-marlow",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8729,10 +9392,10 @@
     },
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
-      "value": "Sir William Borlase's Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Sir William Borlase’s Grammar School",
+      "source": "https://www.swbgs.com/attachments/download.asp?file=311&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The admissions policy for Sir William Borlase’s Grammar School follows the Coordinated Admission Scheme for Secondary Schools in the area of Buckinghamshire Council Local Authority"
     },
     "town": {
       "value": "Marlow",
@@ -8742,9 +9405,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8759,27 +9422,89 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "150",
+      "source": "https://www.swbgs.com/attachments/download.asp?file=311&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The planned admissions number (PAN) of students for each year group is as follows: Year 7: 150",
+      "note": "20 of the 150 places are prioritised for catchment children on Pupil Premium who scored 110 to 120, and up to 15 places go to children in the Priority Admissions Area."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children qualify with a score of 121 or more, or if a Selection Review panel deems them qualified. Catchment children on Pupil Premium can get one of 20 places with a score of 110 to 120. If oversubscribed, places go first to looked-after and previously looked-after children, then the 20 Pupil Premium places, then catchment children on Pupil Premium scoring 121 or more, then up to 15 places for the Priority Admissions Area. After that come children of staff, children living in catchment, siblings and exceptional medical or social needs, and then distance, with random selection if two homes are the same distance.",
+      "source": "https://www.swbgs.com/attachments/download.asp?file=311&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "Students are eligible to be considered for admission to Sir William Borlase’s Grammar School in Year 7 if they meet the required qualifying score of 121",
+      "quotes": [
+        "Students are eligible to be considered for admission to Sir William Borlase’s Grammar School in Year 7 if they meet the required qualifying score of 121",
+        "Up to a maximum of 20 places for children eligible for pupil premium, living in catchment, who have achieved a score of between 110 and 120 in the Admissions Test.",
+        "Children eligible for pupil premium living within the catchment, with a score of 121 or more in the Standardised Transfer Test",
+        "Up to a maximum of 15 places for children who live in the school’s Priority Admissions area on 1 September 2026",
+        "Once the rules have been applied, any further places will be offered in distance order.",
+        "Where two applicants live exactly the same distance from the school, the order in which place will be allocated will be determined by random selection"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.swbgs.com/admissions",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "3.74 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir William Borlase's Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring between 110 and 120), rule 3 (catchment Free School Meals), rule 4 (priority area - 15 places), rule 5 (children of staff), rule 6 {7} (catchment siblings), and some allocated under rule 6 (ca"
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium scoring between 110 and 120), rule 3 (catchment Free School Meals), rule 4 (priority area - 15 places), rule 5 (children of staff), rule 6 {7} (catchment siblings), and some allocated under rule 6 (catchment) to 3.743 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir William Borlase's Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring between 110 and 120), rule 3 (catchment Free School Meals), rule 4 (priority area - 15 places), rule 5 (children of staff), rule 6 {7} (catchment siblings), and some allocated under rule 6 (ca"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "3.33 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir William Borlase's Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring between 110 and 120), rule 3 (catchment Free School Meals), rule 4 (priority area - 15 places), rule 5 (children of staff), rule 6 (catchment), rule 7 (siblings) and some allocated under rule "
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (catchment Pupil Premium scoring between 110 and 120), rule 3 (catchment Free School Meals), rule 4 (priority area - 15 places), rule 5 (children of staff), rule 6 (catchment), rule 7 (siblings) and some allocated under rule 9 (distance) to 3.327 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir William Borlase's Grammar School | All applicants offered under rule 2 (catchment Pupil Premium scoring between 110 and 120), rule 3 (catchment Free School Meals), rule 4 (priority area - 15 places), rule 5 (children of staff), rule 6 (catchment), rule 7 (siblings) and some allocated under rule "
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "3.12 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir William Borlase's Grammar School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium scoring 110-120) and rule 3 (Catchment & Free School Meals). Full quota of applicants offered under rule 4 (Priority Area), all applicants offered under rule 5 (Child"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium scoring 110-120) and rule 3 (Catchment & Free School Meals). Full quota of applicants offered under rule 4 (Priority Area), all applicants offered under rule 5 (Children of Staff), rule 6{7} (Catchment Siblings) and some allocated under rule 6 (Catchment) to 3.121 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Sir William Borlase's Grammar School | All applicants offered under rule 1 (Looked After Children), rule 2 (Catchment & Pupil Premium scoring 110-120) and rule 3 (Catchment & Free School Meals). Full quota of applicants offered under rule 4 (Priority Area), all applicants offered under rule 5 (Child",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "wycombe-high-school-11-plus",
     "app_id": "eng-buckinghamshire-wycombe-high-school-high-wycombe",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Buckinghamshire",
@@ -8788,9 +9513,9 @@
     "exam_route": "buckinghamshire-secondary-transfer-test",
     "name": {
       "value": "Wycombe High School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.whs.bucks.sch.uk/wp-content/uploads/2026/02/Determined-Admissions-Policy-from-September-2027-1.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Admissions Policy for Wycombe High School (“the School”) follows the Co-ordinated Admission Scheme for Secondary Schools in the Area of Buckinghamshire Council"
     },
     "town": {
       "value": "High Wycombe",
@@ -8800,9 +9525,9 @@
     },
     "local_authority": {
       "value": "Buckinghamshire",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies."
     },
     "school_type": {
       "value": "grammar",
@@ -8812,27 +9537,88 @@
     },
     "gender": {
       "value": "girls",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.whs.bucks.sch.uk/wp-content/uploads/2026/02/Determined-Admissions-Policy-from-September-2027-1.pdf",
+      "checked": "2026-11-29",
+      "quote": "Girls are eligible to be considered for admission to Wycombe High School in Year 7 if they meet the required qualifying score of 121"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "192",
+      "source": "https://www.whs.bucks.sch.uk/wp-content/uploads/2026/02/Determined-Admissions-Policy-from-September-2027-1.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Published Admission Number (PAN) for Students in Year 7 is 192.",
+      "note": "12 places are ring-fenced for girls on Pupil Premium who scored 113 to 120."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Girls qualify with a score of 121 or more, or if a Selection Review panel deems them qualified. Up to 12 places go to disadvantaged catchment girls who scored 113 to 120. If oversubscribed, places go first to looked-after and previously looked-after girls, then qualified catchment girls on Pupil Premium, then the 12 places for 113 to 120, then sisters of current pupils, then sisters of John Hampden Grammar School boys. After that come daughters of staff, exceptional medical or social needs, girls in Catchment Area A, girls in Catchment Area B, and then distance. Within each rule, closer girls come first, and lots are drawn if two live the same distance away.",
+      "source": "https://www.whs.bucks.sch.uk/wp-content/uploads/2026/02/Determined-Admissions-Policy-from-September-2027-1.pdf",
+      "checked": "2026-11-29",
+      "quote": "achieved 113-120 in the Secondary transfer Test (STT); and",
+      "quotes": [
+        "achieved 113-120 in the Secondary transfer Test (STT); and",
+        "Girls in receipt of Pupil Premium, who qualify and live in the Catchment Area of the School.",
+        "Sisters of boys who are on the roll of John Hampden Grammar School at the time allocations are made",
+        "Tie-Breaker: Priority within each criterion is conferred in distance order.",
+        "If there are two or more Students in any criterion who are equidistant, places will be allocated by the drawing of lots"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-admissions/school-admissions-guides-policies-and-statistics/guide-to-grammar-schools-and-the-secondary-school-transfer-test-11-plus/secondary-transfer-testing-process/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.whs.bucks.sch.uk/admissions/",
+      "source": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-admissions-policies/voluntary-aided-foundation-schools-and-academies-admission-policies-september-2025-entry/",
+      "checked": "2026-11-29",
+      "quote": "Voluntary aided, Foundation schools and Academies determine their own admissions policies. View the policies for these schools"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "11.73 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Wycombe High School | All applications offered under rule 2 (qualified disadvantaged girls), rule 3 (catchment), and some allocated under rule 9 (distance) to 11.73 miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "How places were offered (council's wording)",
+        "value": "All applications offered under rule 2 (qualified disadvantaged girls), rule 3 (catchment), and some allocated under rule 9 (distance) to 11.73 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/33847/Allocation_Profile_2024_-_FINAL_rrgfYhf.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Wycombe High School | All applications offered under rule 2 (qualified disadvantaged girls), rule 3 (catchment), and some allocated under rule 9 (distance) to 11.73 miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "12.28 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Wycombe High School | All applications offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring between 113 and 120), rule 6 (siblings), rule 7 (catchment area A), rule 8 (catchment area B) and some allocated under rule 9 (distance) to 12.279 miles"
+      },
+      {
+        "entry_year": 2025,
+        "label": "How places were offered (council's wording)",
+        "value": "All applications offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring between 113 and 120), rule 6 (siblings), rule 7 (catchment area A), rule 8 (catchment area B) and some allocated under rule 9 (distance) to 12.279 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/36157/Allocation_Profile_2025_-_FINAL.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Wycombe High School | All applications offered under rule 2 (catchment Pupil Premium), rule 3 (catchment Pupil Premium scoring between 113 and 120), rule 6 (siblings), rule 7 (catchment area A), rule 8 (catchment area B) and some allocated under rule 9 (distance) to 12.279 miles"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Furthest distance offered (last rule used)",
+        "value": "8.05 miles",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Wycombe High School | All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 113-120), rule 4 (Catchment siblings), rule 5 (Catchment Linked Siblings), rule 8 (Priority Area A), and some allocated under rule 9 (Priority Area B) to 8.051 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "How places were offered (council's wording)",
+        "value": "All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 113-120), rule 4 (Catchment siblings), rule 5 (Catchment Linked Siblings), rule 8 (Priority Area A), and some allocated under rule 9 (Priority Area B) to 8.051 miles.",
+        "source": "https://www.buckinghamshire.gov.uk/documents/40617/Allocation_Profile_2026_-_FINAL_V2.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Wycombe High School | All applicants offered under rule 2 (Catchment & Pupil Premium), rule 3 (Catchment & Pupil Premium scoring 113-120), rule 4 (Catchment siblings), rule 5 (Catchment Linked Siblings), rule 8 (Priority Area A), and some allocated under rule 9 (Priority Area B) to 8.051 miles.",
+        "note": "Buckinghamshire Council's allocation profile for national offer day, qualified applicants only. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "barton-court-grammar-school-11-plus",

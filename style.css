@@ -1504,7 +1504,7 @@ footer {
 .sch-app h3 { margin-top: 0; }
 .sch-app ul { padding-left: 1.2rem; margin-bottom: 6px; }
 .sch-app li { margin-bottom: 6px; }
-.sch-official .btn { white-space: normal; text-align: center; }
+.sch-official .btn { white-space: normal; text-align: center; overflow-wrap: anywhere; max-width: 100%; }
 .sch-cta { padding: 26px 0; }
 .sch-cta .cta { padding: 40px 22px; }
 .sch-cta-small { margin: 16px 0 0 !important; font-size: 0.85rem; }
