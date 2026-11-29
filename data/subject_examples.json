@@ -1,0 +1,2398 @@
+{
+ "maths": {
+  "questions": 5445,
+  "lessons": [
+   "Rounding numbers",
+   "Rounding: the biggest and smallest it could be",
+   "What each digit is worth",
+   "Negative numbers",
+   "Missing numbers",
+   "Column addition and subtraction",
+   "Remainders in real life",
+   "Factors, multiples and primes",
+   "Common factors and multiples in stories",
+   "Counting all the ways",
+   "Multiplying bigger numbers",
+   "Square numbers",
+   "Fractions of amounts",
+   "Equivalent fractions and simplifying",
+   "Comparing and ordering fractions",
+   "Mixed numbers and improper fractions",
+   "Percentages of amounts",
+   "Reverse and repeated percentages",
+   "Decimal place value and ordering",
+   "Fractions, decimals and percentages",
+   "Finding change",
+   "Best buys and unit prices",
+   "How long does it take?",
+   "Reading timetables",
+   "Converting units",
+   "Speed, distance and time",
+   "Volume and capacity",
+   "Perimeter and area",
+   "Angles",
+   "Angles in polygons and on clocks",
+   "Coordinates and moving shapes",
+   "2D and 3D shapes",
+   "Finding the mean",
+   "Range, median and mode",
+   "Working back from a mean",
+   "Probability",
+   "Venn and Carroll diagrams",
+   "Finding the rule",
+   "Any term in a sequence",
+   "Working backwards",
+   "Two-step problems",
+   "Ratio: sharing and differences"
+  ],
+  "types": {
+   "place-value": {
+    "questions": 350,
+    "example": {
+     "id": "maths_w4_047",
+     "subject": "maths",
+     "text": "Which of these numbers rounds to 13,600 when it is rounded to the nearest hundred?",
+     "answer": "c",
+     "explanation": "Numbers that round to 13,600 go from 13,550 up to 13,649. Halfway numbers round up, so 13,650 rounds to 13,700, not 13,600. Only 13,594 is in that range.",
+     "options": [
+      {
+       "id": "a",
+       "text": "13,525"
+      },
+      {
+       "id": "b",
+       "text": "13,484"
+      },
+      {
+       "id": "c",
+       "text": "13,594"
+      },
+      {
+       "id": "d",
+       "text": "13,700"
+      },
+      {
+       "id": "e",
+       "text": "13,707"
+      }
+     ]
+    }
+   },
+   "missing-numbers": {
+    "questions": 178,
+    "example": {
+     "id": "maths_g26_061",
+     "subject": "maths",
+     "text": "What number goes in the box? 748 + □ = 1109 − 98",
+     "answer": "c",
+     "explanation": "Work out the right-hand side first: 1109 − 98 = 1011. So 748 + □ = 1011, and □ = 1011 − 748 = 263.",
+     "options": [
+      {
+       "id": "a",
+       "text": "203"
+      },
+      {
+       "id": "b",
+       "text": "253"
+      },
+      {
+       "id": "c",
+       "text": "263"
+      },
+      {
+       "id": "d",
+       "text": "1759"
+      },
+      {
+       "id": "e",
+       "text": "459"
+      }
+     ]
+    }
+   },
+   "remainders": {
+    "questions": 98,
+    "example": {
+     "id": "maths_w8_0326",
+     "subject": "maths",
+     "text": "You need 15 apples to make one of the pies. How many pies can be made with 137 apples?",
+     "answer": "b",
+     "explanation": "137 ÷ 15 = 9 remainder 2. Only full pies count, so 9 can be made and 2 apples are left over.",
+     "options": [
+      {
+       "id": "a",
+       "text": "15"
+      },
+      {
+       "id": "b",
+       "text": "9"
+      },
+      {
+       "id": "c",
+       "text": "8"
+      },
+      {
+       "id": "d",
+       "text": "2"
+      },
+      {
+       "id": "e",
+       "text": "10"
+      }
+     ]
+    }
+   },
+   "factors": {
+    "questions": 134,
+    "example": {
+     "id": "maths_w8_0446",
+     "subject": "maths",
+     "text": "One light flashes every 8 seconds and another every 20 seconds. They flash together. After how many seconds will they next flash together?",
+     "answer": "b",
+     "explanation": "The lowest common multiple of 8 and 20 is 40, so they flash together again after 40 seconds.",
+     "options": [
+      {
+       "id": "a",
+       "text": "48"
+      },
+      {
+       "id": "b",
+       "text": "40"
+      },
+      {
+       "id": "c",
+       "text": "28"
+      },
+      {
+       "id": "d",
+       "text": "20"
+      },
+      {
+       "id": "e",
+       "text": "160"
+      }
+     ]
+    }
+   },
+   "fractions": {
+    "questions": 213,
+    "example": {
+     "id": "maths_g26_169",
+     "subject": "maths",
+     "text": "Which of these fractions is NOT equivalent to 1/8?",
+     "answer": "e",
+     "explanation": "Each equivalent fraction multiplies the top and bottom of 1/8 by the same number: 9/72 (× 9), 4/32 (× 4), 6/48 (× 6), 5/40 (× 5). 7/16 is 1 × 7 over 8 × 2: the top and bottom were multiplied by different numbers. So 7/16 is not equivalent to 1/8.",
+     "options": [
+      {
+       "id": "a",
+       "text": "5/40"
+      },
+      {
+       "id": "b",
+       "text": "4/32"
+      },
+      {
+       "id": "c",
+       "text": "6/48"
+      },
+      {
+       "id": "d",
+       "text": "9/72"
+      },
+      {
+       "id": "e",
+       "text": "7/16"
+      }
+     ]
+    }
+   },
+   "percentages": {
+    "questions": 214,
+    "example": {
+     "id": "maths_w4_111",
+     "subject": "maths",
+     "text": "A coat costs £40. In a sale it is 50% off, and Oliver also uses a £5 voucher on the sale price. How much is paid?",
+     "answer": "b",
+     "explanation": "50% of £40 is £20. Sale price: £40 − £20 = £20. After the voucher: £20 − £5 = £15.",
+     "options": [
+      {
+       "id": "a",
+       "text": "£20"
+      },
+      {
+       "id": "b",
+       "text": "£15"
+      },
+      {
+       "id": "c",
+       "text": "£35"
+      },
+      {
+       "id": "d",
+       "text": "£40"
+      },
+      {
+       "id": "e",
+       "text": "£50"
+      }
+     ]
+    }
+   },
+   "money": {
+    "questions": 178,
+    "example": {
+     "id": "maths_q_761",
+     "subject": "maths",
+     "text": "Nina buys 5 pens at 71p each and a comic for £3.63. Nina pays with a £10 note. How much change should Nina get?",
+     "answer": "c",
+     "explanation": "5 × 71p = £3.55. Add the comic: £3.55 + £3.63 = £7.18. Change: £10.00 − £7.18 = £2.82.",
+     "options": [
+      {
+       "id": "a",
+       "text": "£3.82"
+      },
+      {
+       "id": "b",
+       "text": "£2.17"
+      },
+      {
+       "id": "c",
+       "text": "£2.82"
+      },
+      {
+       "id": "d",
+       "text": "£7.16"
+      },
+      {
+       "id": "e",
+       "text": "£3.52"
+      }
+     ]
+    }
+   },
+   "time": {
+    "questions": 293,
+    "example": {
+     "id": "maths_exp_time_056",
+     "subject": "maths",
+     "text": "Four lessons of 55 minutes run one after another, with a 15-minute break between lessons. The first lesson starts at 09:40. What time does the last lesson finish?",
+     "answer": "a",
+     "explanation": "Lesson time: 4 × 55 = 220 minutes. There are 3 breaks BETWEEN 4 lessons: 3 × 15 = 45 minutes. 265 minutes after 09:40 is 14:05.",
+     "options": [
+      {
+       "id": "a",
+       "text": "14:05"
+      },
+      {
+       "id": "b",
+       "text": "14:15"
+      },
+      {
+       "id": "c",
+       "text": "14:20"
+      },
+      {
+       "id": "d",
+       "text": "15:00"
+      },
+      {
+       "id": "e",
+       "text": "14:35"
+      }
+     ]
+    }
+   },
+   "measures": {
+    "questions": 269,
+    "example": {
+     "id": "maths_w4_187",
+     "subject": "maths",
+     "text": "A ribbon is 4 m long. Holly cuts off 2 pieces, each 25 cm long, and one piece 1.25 m long. How many centimetres of ribbon are left?",
+     "answer": "e",
+     "explanation": "4 m = 400 cm. Cut off: 2 × 25 = 50 cm, plus 125 cm, making 175 cm. Left: 400 − 175 = 225 cm.",
+     "options": [
+      {
+       "id": "a",
+       "text": "350 cm"
+      },
+      {
+       "id": "b",
+       "text": "250 cm"
+      },
+      {
+       "id": "c",
+       "text": "275 cm"
+      },
+      {
+       "id": "d",
+       "text": "255 cm"
+      },
+      {
+       "id": "e",
+       "text": "225 cm"
+      }
+     ]
+    }
+   },
+   "shape": {
+    "questions": 215,
+    "example": {
+     "id": "maths_w8_1460",
+     "subject": "maths",
+     "text": "I am a shape with 4 right angles and 2 pairs of equal sides of different lengths. What am I?",
+     "answer": "b",
+     "explanation": "Those clues describe a rectangle: 4 right angles and 2 pairs of equal sides of different lengths.",
+     "options": [
+      {
+       "id": "a",
+       "text": "rhombus"
+      },
+      {
+       "id": "b",
+       "text": "rectangle"
+      },
+      {
+       "id": "c",
+       "text": "parallelogram"
+      },
+      {
+       "id": "d",
+       "text": "kite"
+      },
+      {
+       "id": "e",
+       "text": "square"
+      }
+     ]
+    }
+   },
+   "area": {
+    "questions": 196,
+    "example": {
+     "id": "maths_g26_145",
+     "subject": "maths",
+     "text": "A rectangle has a perimeter of 34 cm. Its length is 10 cm. What is its area?",
+     "answer": "d",
+     "explanation": "Length + width = 34 ÷ 2 = 17 cm. Width = 17 − 10 = 7 cm. Area = 10 × 7 = 70 cm².",
+     "options": [
+      {
+       "id": "a",
+       "text": "14 cm²"
+      },
+      {
+       "id": "b",
+       "text": "21 cm²"
+      },
+      {
+       "id": "c",
+       "text": "15 cm²"
+      },
+      {
+       "id": "d",
+       "text": "70 cm²"
+      },
+      {
+       "id": "e",
+       "text": "240 cm²"
+      }
+     ]
+    }
+   },
+   "sequences": {
+    "questions": 231,
+    "example": {
+     "id": "maths_exp_number_sequences_028",
+     "subject": "maths",
+     "text": "The sequence 383, 376, 369, 362, … continues in the same way. Which term is the first one that is less than 50?",
+     "answer": "b",
+     "explanation": "The sequence goes down by 7 each time, starting at 383. 383 − 50 = 333, and 333 ÷ 7 = 47 remainder 4. After 47 steps the term is 54, which is not below 50; one more step gives 47. 47 is 48 steps after the 1st term, so it is the 49th term.",
+     "options": [
+      {
+       "id": "a",
+       "text": "the 45th term"
+      },
+      {
+       "id": "b",
+       "text": "the 49th term"
+      },
+      {
+       "id": "c",
+       "text": "the 48th term"
+      },
+      {
+       "id": "d",
+       "text": "the 44th term"
+      },
+      {
+       "id": "e",
+       "text": "the 46th term"
+      }
+     ]
+    }
+   },
+   "averages": {
+    "questions": 214,
+    "example": {
+     "id": "maths_q_1212",
+     "subject": "maths",
+     "text": "The numbers of books read over four weeks were 8, 10, 8 and 5. What is the mean of the three lowest values?",
+     "answer": "d",
+     "explanation": "In order: 5, 8, 8, 10. The three lowest are 5, 8, 8. Their total: 5 + 8 + 8 = 21. Mean: 21 ÷ 3 = 7.",
+     "options": [
+      {
+       "id": "a",
+       "text": "6"
+      },
+      {
+       "id": "b",
+       "text": "5"
+      },
+      {
+       "id": "c",
+       "text": "2"
+      },
+      {
+       "id": "d",
+       "text": "7"
+      },
+      {
+       "id": "e",
+       "text": "3"
+      }
+     ]
+    }
+   },
+   "word-problems": {
+    "questions": 442,
+    "example": {
+     "id": "maths_g26_159",
+     "subject": "maths",
+     "text": "Two numbers add up to 1,316. Their difference is 96. What is the larger number?",
+     "answer": "d",
+     "explanation": "Take the difference away from the total: 1,316 − 96 = 1,220. That is two lots of the smaller number. Halve it: 1,220 ÷ 2 = 610, the smaller number. The larger number is 610 + 96 = 706. The larger number is 706.",
+     "options": [
+      {
+       "id": "a",
+       "text": "698"
+      },
+      {
+       "id": "b",
+       "text": "658"
+      },
+      {
+       "id": "c",
+       "text": "610"
+      },
+      {
+       "id": "d",
+       "text": "706"
+      },
+      {
+       "id": "e",
+       "text": "96"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "english": {
+  "questions": 3109,
+  "lessons": [
+   "Finding the evidence",
+   "Main idea and the writer's purpose",
+   "Fact or opinion?",
+   "Tackling a long passage",
+   "Tone, mood and persuasion",
+   "Context clues",
+   "Reading older texts",
+   "Synonyms and antonyms",
+   "Alphabetical order",
+   "Spotting the misspelt word",
+   "Error lines: find the mistake",
+   "Making verbs agree",
+   "Homophones: which one fits?",
+   "Keeping tenses consistent",
+   "I or me, who or whom",
+   "Word classes",
+   "Relative clauses",
+   "Capital letters",
+   "Using commas",
+   "Apostrophes",
+   "Speech marks",
+   "Completing sentences",
+   "Odd one out",
+   "Similes, metaphors and personification",
+   "Reading a poem",
+   "Reading between the lines",
+   "Putting events in order",
+   "Filling the gaps"
+  ],
+  "types": {
+   "comprehension": {
+    "questions": 578,
+    "example": null
+   },
+   "inference": {
+    "questions": 130,
+    "example": {
+     "id": "eng_q_113",
+     "subject": "english",
+     "text": "'Well, that's a first,' said Mr Reed drily, as Tom handed in his homework on time. What does Mr Reed's remark suggest?",
+     "answer": "b",
+     "explanation": "'Tom rarely hands his homework in on time' is right: 'drily' shows the remark is sarcastic, so 'a first' means this hardly ever happens. 'The first pupil to hand it in' reads 'first' literally, and 'delighted' is too warm for a dry remark.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tom was the first pupil to hand it in"
+      },
+      {
+       "id": "b",
+       "text": "Tom rarely hands his homework in on time"
+      },
+      {
+       "id": "c",
+       "text": "This was the first homework Tom was set"
+      },
+      {
+       "id": "d",
+       "text": "Mr Reed is delighted by Tom's new attitude"
+      },
+      {
+       "id": "e",
+       "text": "Tom has never done any homework before"
+      }
+     ]
+    }
+   },
+   "vocabulary": {
+    "questions": 119,
+    "example": {
+     "id": "eng_q_739",
+     "subject": "english",
+     "text": "The ___ shopkeeper refused to lower the price by even a penny.",
+     "answer": "a",
+     "explanation": "'Obstinate' (stubbornly refusing to change) fits a shopkeeper who would not move on price. 'Obliging', 'generous' and 'flexible' would all suggest he gave way.",
+     "options": [
+      {
+       "id": "a",
+       "text": "obstinate"
+      },
+      {
+       "id": "b",
+       "text": "obliging"
+      },
+      {
+       "id": "c",
+       "text": "courteous"
+      },
+      {
+       "id": "d",
+       "text": "generous"
+      },
+      {
+       "id": "e",
+       "text": "flexible"
+      }
+     ]
+    }
+   },
+   "synonyms": {
+    "questions": 376,
+    "example": {
+     "id": "eng_exp_synonyms_antonyms_002",
+     "subject": "english",
+     "text": "Which word is most similar in meaning to 'candid'?",
+     "answer": "d",
+     "explanation": "'candid' means saying honestly what you think, even when it is awkward, so 'frank' is closest. 'tactful' is the trap: a tactful person softens the truth, which is almost the opposite.",
+     "options": [
+      {
+       "id": "a",
+       "text": "tactful"
+      },
+      {
+       "id": "b",
+       "text": "guarded"
+      },
+      {
+       "id": "c",
+       "text": "careless"
+      },
+      {
+       "id": "d",
+       "text": "frank"
+      },
+      {
+       "id": "e",
+       "text": "humble"
+      }
+     ]
+    }
+   },
+   "spelling": {
+    "questions": 185,
+    "example": {
+     "id": "eng_g29_089",
+     "subject": "english",
+     "text": "Which sentence contains a spelling mistake?",
+     "answer": "b",
+     "explanation": "'We walked passed the old church.' has the mistake: it should be 'past', meaning beyond. 'Passed' is a verb, as in 'she passed the ball'.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Their coats are hanging by the door."
+      },
+      {
+       "id": "b",
+       "text": "We walked passed the old church."
+      },
+      {
+       "id": "c",
+       "text": "There are two apples left in the bowl."
+      },
+      {
+       "id": "d",
+       "text": "I would like to go there too."
+      },
+      {
+       "id": "e",
+       "text": "They're going to the park later."
+      }
+     ]
+    }
+   },
+   "error-lines": {
+    "questions": 220,
+    "example": {
+     "id": "eng_hp_147",
+     "subject": "english",
+     "text": "Find the section with a punctuation or capital letter mistake. If there is no mistake, choose N.",
+     "answer": "a",
+     "explanation": "'cant' is short for 'cannot', so it needs an apostrophe where the letters are missing: can't. The comma before 'so' in section B is correct.",
+     "options": [
+      {
+       "id": "a",
+       "text": "I cant find my"
+      },
+      {
+       "id": "b",
+       "text": "reading book anywhere,"
+      },
+      {
+       "id": "c",
+       "text": "so I will look"
+      },
+      {
+       "id": "d",
+       "text": "under my bed."
+      },
+      {
+       "id": "e",
+       "text": "N — no mistake"
+      }
+     ]
+    }
+   },
+   "punctuation": {
+    "questions": 87,
+    "example": {
+     "id": "eng_t31_138",
+     "subject": "english",
+     "text": "Which sentence is punctuated correctly?",
+     "answer": "b",
+     "explanation": "Exclamation inside the quotation, lower-case reporting clause, new sentence capitalised.",
+     "options": [
+      {
+       "id": "a",
+       "text": "\"Careful\"! shouted Dad. \"That step is loose\"."
+      },
+      {
+       "id": "b",
+       "text": "\"Careful!\" shouted Dad. \"That step is loose.\""
+      },
+      {
+       "id": "c",
+       "text": "\"Careful!\" Shouted Dad, \"that step is loose.\""
+      },
+      {
+       "id": "d",
+       "text": "\"Careful!\", shouted Dad, \"That step is loose.\""
+      },
+      {
+       "id": "e",
+       "text": "Careful! \"shouted Dad that step is loose.\""
+      }
+     ]
+    }
+   },
+   "grammar": {
+    "questions": 235,
+    "example": {
+     "id": "eng_exp_grammar_349",
+     "subject": "english",
+     "text": "Which sentence is grammatically correct?",
+     "answer": "a",
+     "explanation": "'One of the mice has escaped from its cage.' is correct: the subject is 'one', so 'has' and 'its' are singular, and 'mice' is the correct plural. The trap is 'have', which matches 'mice'.",
+     "options": [
+      {
+       "id": "a",
+       "text": "One of the mice has escaped from its cage."
+      },
+      {
+       "id": "b",
+       "text": "One of the mice have escaped from their cage."
+      },
+      {
+       "id": "c",
+       "text": "One of the mouses has escaped from its cage."
+      },
+      {
+       "id": "d",
+       "text": "One of the mice have escaped from its cage."
+      },
+      {
+       "id": "e",
+       "text": "One of the mices has escaped from its cage."
+      }
+     ]
+    }
+   },
+   "word-classes": {
+    "questions": 85,
+    "example": {
+     "id": "eng_exp_grammar_125",
+     "subject": "english",
+     "text": "In 'The baby was asleep in her cot', what word class is 'asleep'?",
+     "answer": "c",
+     "explanation": "'asleep' is an adjective because it describes the baby after the verb 'was'. It is not an action, and it does not tell us how something was done.",
+     "options": [
+      {
+       "id": "a",
+       "text": "noun"
+      },
+      {
+       "id": "b",
+       "text": "verb"
+      },
+      {
+       "id": "c",
+       "text": "adjective"
+      },
+      {
+       "id": "d",
+       "text": "adverb"
+      },
+      {
+       "id": "e",
+       "text": "preposition"
+      }
+     ]
+    }
+   },
+   "homophones": {
+    "questions": 75,
+    "example": {
+     "id": "eng_w4_239",
+     "subject": "english",
+     "text": "Choose the word that completes the sentence correctly: Amira has a real ___ for writing poetry.",
+     "answer": "a",
+     "explanation": "The answer is 'flair', a natural talent. The trap is 'flare', a sudden bright light or flame.",
+     "options": [
+      {
+       "id": "a",
+       "text": "flair"
+      },
+      {
+       "id": "b",
+       "text": "flare"
+      },
+      {
+       "id": "c",
+       "text": "flares"
+      },
+      {
+       "id": "d",
+       "text": "flared"
+      },
+      {
+       "id": "e",
+       "text": "flairs"
+      }
+     ]
+    }
+   },
+   "sentence-completion": {
+    "questions": 114,
+    "example": {
+     "id": "eng_exp_sentence_completion_022",
+     "subject": "english",
+     "text": "Choose the word that best completes the sentence: \"The two friends had a ___ disagreement, but were laughing again by lunchtime.\"",
+     "answer": "b",
+     "explanation": "'Trivial' means small and unimportant, which fits them laughing again by lunchtime; 'serious', 'bitter' and 'fierce' would not blow over so quickly.",
+     "options": [
+      {
+       "id": "a",
+       "text": "serious"
+      },
+      {
+       "id": "b",
+       "text": "trivial"
+      },
+      {
+       "id": "c",
+       "text": "bitter"
+      },
+      {
+       "id": "d",
+       "text": "lengthy"
+      },
+      {
+       "id": "e",
+       "text": "fierce"
+      }
+     ]
+    }
+   },
+   "figurative": {
+    "questions": 98,
+    "example": {
+     "id": "eng_t31_099",
+     "subject": "english",
+     "text": "Which of these questions is rhetorical?",
+     "answer": "c",
+     "explanation": "The answer is 'Who would want a world without birdsong?': it makes a point and expects no reply. The others really want an answer, a decision or an action, even the polite request.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Shall we begin the meeting now?"
+      },
+      {
+       "id": "b",
+       "text": "Who left the lid off the paint?"
+      },
+      {
+       "id": "c",
+       "text": "Who would want a world without birdsong?"
+      },
+      {
+       "id": "d",
+       "text": "How many of you finished the reading?"
+      },
+      {
+       "id": "e",
+       "text": "Could you close the window, please?"
+      }
+     ]
+    }
+   },
+   "summary": {
+    "questions": 87,
+    "example": {
+     "id": "eng_t31_064",
+     "subject": "english",
+     "text": "Put these in the order they happened. (1) That was why, on race day, Ada set off slowly. (2) Her coach had warned her the hill came in the final mile. (3) As others tired, she passed them on the climb.",
+     "answer": "d",
+     "explanation": "The answer is '2, 1, 3': 'that was why' points back to the coach's warning, so the warning came first; the slow start came next, and passing on the climb came last.",
+     "options": [
+      {
+       "id": "a",
+       "text": "1, 2, 3"
+      },
+      {
+       "id": "b",
+       "text": "1, 3, 2"
+      },
+      {
+       "id": "c",
+       "text": "2, 3, 1"
+      },
+      {
+       "id": "d",
+       "text": "2, 1, 3"
+      },
+      {
+       "id": "e",
+       "text": "3, 2, 1"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "verbal_reasoning": {
+  "questions": 2765,
+  "lessons": [
+   "Letter sequences",
+   "Letter analogies",
+   "Word analogies",
+   "Odd one out",
+   "Two odd ones out",
+   "Closest in meaning",
+   "Opposites",
+   "Hidden words",
+   "Make a word",
+   "Compound words",
+   "Related words",
+   "Alphabet codes",
+   "Number and letter codes",
+   "Four words, three codes",
+   "Missing letters",
+   "Insert a letter",
+   "Sentence logic",
+   "Putting things in order",
+   "Related numbers",
+   "Complete the sum",
+   "Words with more than one meaning"
+  ],
+  "types": {
+   "letter-sequences": {
+    "questions": 334,
+    "example": {
+     "id": "vr_exp_letter_sequences_165",
+     "subject": "verbal_reasoning",
+     "text": "Find the pair of letters that continues the sequence: JW, NX, RY, VZ, ( ? )",
+     "answer": "a",
+     "explanation": "The first letter moves forward 4 each step and the second moves forward 1, giving ZA.",
+     "options": [
+      {
+       "id": "a",
+       "text": "ZA"
+      },
+      {
+       "id": "b",
+       "text": "AB"
+      },
+      {
+       "id": "c",
+       "text": "DB"
+      },
+      {
+       "id": "d",
+       "text": "ZB"
+      },
+      {
+       "id": "e",
+       "text": "YZ"
+      }
+     ]
+    }
+   },
+   "letter-analogies": {
+    "questions": 352,
+    "example": {
+     "id": "vr_w4_011",
+     "subject": "verbal_reasoning",
+     "text": "XG is to SL as JC is to ( ? )",
+     "answer": "d",
+     "explanation": "From XG to SL: X moves back 5 places and G moves forward 5 places. Do the same to JC: EH.",
+     "options": [
+      {
+       "id": "a",
+       "text": "OX"
+      },
+      {
+       "id": "b",
+       "text": "DH"
+      },
+      {
+       "id": "c",
+       "text": "OH"
+      },
+      {
+       "id": "d",
+       "text": "EH"
+      },
+      {
+       "id": "e",
+       "text": "EX"
+      }
+     ]
+    }
+   },
+   "letter-codes": {
+    "questions": 319,
+    "example": {
+     "id": "vr_w4_301",
+     "subject": "verbal_reasoning",
+     "text": "In a code, LEAF is written as MGDJ. Using the same code, how is KNOT written?",
+     "answer": "d",
+     "explanation": "In this code the first letter moves forward 1, the next 2, then 3, and so on. LEAF becomes MGDJ, so KNOT becomes LPRX.",
+     "options": [
+      {
+       "id": "a",
+       "text": "JLLP"
+      },
+      {
+       "id": "b",
+       "text": "KOQW"
+      },
+      {
+       "id": "c",
+       "text": "OQQU"
+      },
+      {
+       "id": "d",
+       "text": "LPRX"
+      },
+      {
+       "id": "e",
+       "text": "LOPU"
+      }
+     ]
+    }
+   },
+   "number-codes": {
+    "questions": 170,
+    "example": {
+     "id": "vr_q_195",
+     "subject": "verbal_reasoning",
+     "text": "If MOON is 13-15-15-14, what is STAR?",
+     "answer": "c",
+     "explanation": "Each letter becomes its alphabet position: S = 19, T = 20, A = 1, R = 18, so STAR is 19-20-1-18.",
+     "options": [
+      {
+       "id": "a",
+       "text": "18-20-1-19"
+      },
+      {
+       "id": "b",
+       "text": "19-21-1-18"
+      },
+      {
+       "id": "c",
+       "text": "19-20-1-18"
+      },
+      {
+       "id": "d",
+       "text": "19-20-1-17"
+      },
+      {
+       "id": "e",
+       "text": "20-19-1-18"
+      }
+     ]
+    }
+   },
+   "word-codes": {
+    "questions": 40,
+    "example": {
+     "id": "vr_hp_108",
+     "subject": "verbal_reasoning",
+     "text": "Here are four words and three codes. The codes are not in the same order as the words, and one code is missing.\nTOLD SILT NOSE EATS\n2978 4372 1624\nWhat does the code 6749 stand for?",
+     "answer": "c",
+     "explanation": "Match the codes by looking for a pattern, such as a repeated or shared letter in the same place. The full set is: TOLD = 2978, SILT = 4372, NOSE = 5941, EATS = 1624. So 6749 spells ALSO.",
+     "options": [
+      {
+       "id": "a",
+       "text": "LAST"
+      },
+      {
+       "id": "b",
+       "text": "INTO"
+      },
+      {
+       "id": "c",
+       "text": "ALSO"
+      },
+      {
+       "id": "d",
+       "text": "NOSE"
+      },
+      {
+       "id": "e",
+       "text": "EAST"
+      }
+     ]
+    }
+   },
+   "hidden-words": {
+    "questions": 99,
+    "example": {
+     "id": "vr_w3_140",
+     "subject": "verbal_reasoning",
+     "text": "A four-letter word is hidden at the end of one word and the start of the next. Find it: \"Before bed, she ate an apple.\"",
+     "answer": "c",
+     "explanation": "HEAT is hidden across 'she ate' (HE + AT). HATE uses some of the same letters, but they never appear in a row in this sentence.",
+     "options": [
+      {
+       "id": "a",
+       "text": "HATE"
+      },
+      {
+       "id": "b",
+       "text": "HEAP"
+      },
+      {
+       "id": "c",
+       "text": "HEAT"
+      },
+      {
+       "id": "d",
+       "text": "BEAT"
+      },
+      {
+       "id": "e",
+       "text": "SHED"
+      }
+     ]
+    }
+   },
+   "make-a-word": {
+    "questions": 40,
+    "example": {
+     "id": "vr_hp_147",
+     "subject": "verbal_reasoning",
+     "text": "The middle word in each group is made from letters of the two outside words, in the same way each time. Find the missing word.\n( read [tear] left )\n( lead [seal] news )\n( eddy [ ? ] sour )",
+     "answer": "c",
+     "explanation": "In each group the middle word takes letter 4 of the second word, then letter 2 of the second word, then letter 3 of the first word, then letter 1 of the first word. Check the second group: lead and news make seal. So eddy and sour make rode.",
+     "options": [
+      {
+       "id": "a",
+       "text": "used"
+      },
+      {
+       "id": "b",
+       "text": "rude"
+      },
+      {
+       "id": "c",
+       "text": "rode"
+      },
+      {
+       "id": "d",
+       "text": "sure"
+      },
+      {
+       "id": "e",
+       "text": "your"
+      }
+     ]
+    }
+   },
+   "compound-words": {
+    "questions": 98,
+    "example": {
+     "id": "vr_q_406",
+     "subject": "verbal_reasoning",
+     "text": "Which one word can go in front of each of these to make three new words: SCAPE, LORD, SLIDE?",
+     "answer": "e",
+     "explanation": "LAND makes landscape, landlord and landslide. SEA makes seascape, but not sealord or seaslide.",
+     "options": [
+      {
+       "id": "a",
+       "text": "SEA"
+      },
+      {
+       "id": "b",
+       "text": "WAR"
+      },
+      {
+       "id": "c",
+       "text": "OVER"
+      },
+      {
+       "id": "d",
+       "text": "TOWN"
+      },
+      {
+       "id": "e",
+       "text": "LAND"
+      }
+     ]
+    }
+   },
+   "missing-letters": {
+    "questions": 94,
+    "example": {
+     "id": "vr_hp_226",
+     "subject": "verbal_reasoning",
+     "text": "Find the ONE letter that will complete the word in front of the brackets AND begin the word after the brackets. The same letter must fit both pairs.\nove ( ? ) od\nai ( ? ) ate",
+     "answer": "d",
+     "explanation": "The letter is r: ove + r = over and r + od = rod; ai + r = air and r + ate = rate. It is the only option that makes all four words. Option d works for the second pair (aid, date), but 'oved' is not a word; option m works for the second pair (aim, mate), but 'ovem' is not a word.",
+     "options": [
+      {
+       "id": "a",
+       "text": "n"
+      },
+      {
+       "id": "b",
+       "text": "d"
+      },
+      {
+       "id": "c",
+       "text": "m"
+      },
+      {
+       "id": "d",
+       "text": "r"
+      },
+      {
+       "id": "e",
+       "text": "g"
+      }
+     ]
+    }
+   },
+   "synonyms": {
+    "questions": 179,
+    "example": {
+     "id": "vr_exp_synonyms_003",
+     "subject": "verbal_reasoning",
+     "text": "Which word means the same, or nearly the same, as 'frugal'?",
+     "answer": "a",
+     "explanation": "'Frugal' means careful not to waste money or things, so 'thrifty' is the closest match. 'Poor' is wrong because it is about having little money, while a frugal person may have plenty and simply spends carefully.",
+     "options": [
+      {
+       "id": "a",
+       "text": "thrifty"
+      },
+      {
+       "id": "b",
+       "text": "fragile"
+      },
+      {
+       "id": "c",
+       "text": "greedy"
+      },
+      {
+       "id": "d",
+       "text": "wasteful"
+      },
+      {
+       "id": "e",
+       "text": "poor"
+      }
+     ]
+    }
+   },
+   "antonyms": {
+    "questions": 181,
+    "example": {
+     "id": "vr_q_107",
+     "subject": "verbal_reasoning",
+     "text": "Which word is most opposite in meaning to 'construct'?",
+     "answer": "b",
+     "explanation": "'Demolish' is the opposite of 'construct', which means put together or build. 'Build' is a trap because it means nearly the same as 'construct'.",
+     "options": [
+      {
+       "id": "a",
+       "text": "build"
+      },
+      {
+       "id": "b",
+       "text": "demolish"
+      },
+      {
+       "id": "c",
+       "text": "design"
+      },
+      {
+       "id": "d",
+       "text": "repair"
+      },
+      {
+       "id": "e",
+       "text": "inspect"
+      }
+     ]
+    }
+   },
+   "odd-ones-out": {
+    "questions": 40,
+    "example": {
+     "id": "vr_hp_193",
+     "subject": "verbal_reasoning",
+     "text": "Three of these words are related in some way. Which TWO words do not belong with the other three?\ntrudge, tiptoe, plod, skip, tramp",
+     "answer": "e",
+     "explanation": "Trudge, plod and tramp all mean to walk slowly with heavy steps. Tiptoe means to walk quietly on your toes and skip means to move with light hops, so both are light. Tramp is tempting to remove because it is also a noun, but as a verb it means to walk heavily.",
+     "options": [
+      {
+       "id": "a",
+       "text": "trudge and tiptoe"
+      },
+      {
+       "id": "b",
+       "text": "tiptoe and tramp"
+      },
+      {
+       "id": "c",
+       "text": "plod and skip"
+      },
+      {
+       "id": "d",
+       "text": "trudge and plod"
+      },
+      {
+       "id": "e",
+       "text": "tiptoe and skip"
+      }
+     ]
+    }
+   },
+   "word-analogies": {
+    "questions": 83,
+    "example": {
+     "id": "vr_exp_word_analogies_003",
+     "subject": "verbal_reasoning",
+     "text": "Surgeon is to scalpel as sculptor is to ?",
+     "answer": "e",
+     "explanation": "A surgeon cuts with a scalpel and a sculptor carves with a chisel. 'Marble' is the trap: it is the material a sculptor works on, not the tool.",
+     "options": [
+      {
+       "id": "a",
+       "text": "brush"
+      },
+      {
+       "id": "b",
+       "text": "canvas"
+      },
+      {
+       "id": "c",
+       "text": "marble"
+      },
+      {
+       "id": "d",
+       "text": "easel"
+      },
+      {
+       "id": "e",
+       "text": "chisel"
+      }
+     ]
+    }
+   },
+   "multiple-meanings": {
+    "questions": 25,
+    "example": {
+     "id": "vr_w3_254",
+     "subject": "verbal_reasoning",
+     "text": "Which word fits BOTH meanings: (an animal that flies at night) and (used to hit a ball in cricket)?",
+     "answer": "a",
+     "explanation": "'Bat' means both: an animal that flies at night, and used to hit a ball in cricket.",
+     "options": [
+      {
+       "id": "a",
+       "text": "BAT"
+      },
+      {
+       "id": "b",
+       "text": "GLOVE"
+      },
+      {
+       "id": "c",
+       "text": "CLUB"
+      },
+      {
+       "id": "d",
+       "text": "MOTH"
+      },
+      {
+       "id": "e",
+       "text": "OWL"
+      }
+     ]
+    }
+   },
+   "complete-the-sum": {
+    "questions": 40,
+    "example": {
+     "id": "vr_hp_020",
+     "subject": "verbal_reasoning",
+     "text": "Find the missing number that makes both sides equal.\n7 + 6 = 29 − ?",
+     "answer": "b",
+     "explanation": "Work out the left side first: 7 + 6 = 13. Then make the right side equal 13: 29 − 16 = 13.",
+     "options": [
+      {
+       "id": "a",
+       "text": "13"
+      },
+      {
+       "id": "b",
+       "text": "16"
+      },
+      {
+       "id": "c",
+       "text": "15"
+      },
+      {
+       "id": "d",
+       "text": "42"
+      },
+      {
+       "id": "e",
+       "text": "17"
+      }
+     ]
+    }
+   },
+   "related-numbers": {
+    "questions": 40,
+    "example": {
+     "id": "vr_hp_077",
+     "subject": "verbal_reasoning",
+     "text": "The numbers in each group are related in the same way. Find the missing number.\n( 8 [16] 4 )\n( 12 [42] 7 )\n( 8 [ ? ] 5 )",
+     "answer": "e",
+     "explanation": "The rule is: multiply the outside numbers, then halve. Check: 8 and 4 give 16, 12 and 7 give 42. So 8 and 5 give 20. A rule that only works for the first group is the trap.",
+     "options": [
+      {
+       "id": "a",
+       "text": "40"
+      },
+      {
+       "id": "b",
+       "text": "18"
+      },
+      {
+       "id": "c",
+       "text": "21"
+      },
+      {
+       "id": "d",
+       "text": "13"
+      },
+      {
+       "id": "e",
+       "text": "20"
+      }
+     ]
+    }
+   },
+   "number-series": {
+    "questions": 85,
+    "example": {
+     "id": "vr_w4_272",
+     "subject": "verbal_reasoning",
+     "text": "What number comes next? 4, 2, 6, 8, ?",
+     "answer": "d",
+     "explanation": "The rule is: each number is the sum of the two before it. The next number is 14.",
+     "options": [
+      {
+       "id": "a",
+       "text": "16"
+      },
+      {
+       "id": "b",
+       "text": "15"
+      },
+      {
+       "id": "c",
+       "text": "13"
+      },
+      {
+       "id": "d",
+       "text": "14"
+      },
+      {
+       "id": "e",
+       "text": "12"
+      }
+     ]
+    }
+   },
+   "logic": {
+    "questions": 42,
+    "example": {
+     "id": "vr_q_254",
+     "subject": "verbal_reasoning",
+     "text": "In a spelling test, Jay scored more than Eva but less than Sam. Tom scored less than Eva. Mia scored more than Sam. Nobody tied. Who came third?",
+     "answer": "c",
+     "explanation": "From the top the order is Mia, Sam, Jay, Eva, Tom, so Jay came third. Sam is the trap: Mia beat Sam, which pushes Sam to second.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sam"
+      },
+      {
+       "id": "b",
+       "text": "Eva"
+      },
+      {
+       "id": "c",
+       "text": "Jay"
+      },
+      {
+       "id": "d",
+       "text": "Tom"
+      },
+      {
+       "id": "e",
+       "text": "Mia"
+      }
+     ]
+    }
+   },
+   "sentence-logic": {
+    "questions": 94,
+    "example": {
+     "id": "vr_g28_040",
+     "subject": "verbal_reasoning",
+     "text": "Read the statements: \"All the paintings in the hall were made by pupils. No pupil used oil paint. The largest painting hangs in the hall.\" Which option is definitely true?",
+     "answer": "c",
+     "explanation": "A pupil made every painting in the hall and no pupil used oil paint, so the largest painting was not done in oil paint. 'Every painting by a pupil hangs in the hall' is the trap: the first statement does not work in reverse.",
+     "options": [
+      {
+       "id": "a",
+       "text": "The largest painting won a prize."
+      },
+      {
+       "id": "b",
+       "text": "Every painting by a pupil hangs in the hall."
+      },
+      {
+       "id": "c",
+       "text": "The largest painting was not done in oil paint."
+      },
+      {
+       "id": "d",
+       "text": "Some paintings in the hall used oil paint."
+      },
+      {
+       "id": "e",
+       "text": "The largest painting was made by a teacher."
+      }
+     ]
+    }
+   }
+  }
+ },
+ "nvr": {
+  "questions": 2387,
+  "lessons": [
+   "Shape sequences",
+   "Odd one out",
+   "Most like",
+   "Shape analogies",
+   "Turning shapes",
+   "Mirror images",
+   "Lines of symmetry",
+   "Matrices",
+   "Missing shapes",
+   "Putting grids together",
+   "Silhouettes",
+   "Nets of cubes",
+   "Where things are",
+   "Cracking shape codes",
+   "Folding and unfolding",
+   "Punched holes",
+   "Two folds and diagonal folds",
+   "Counting shapes",
+   "Hidden shapes",
+   "Finding well-hidden shapes",
+   "Views of block stacks",
+   "Counting cubes",
+   "Turning block shapes"
+  ],
+  "types": {
+   "odd-one-out": {
+    "questions": 211,
+    "example": {
+     "id": "nvr_w5_058",
+     "subject": "nvr",
+     "text": "Which option is the odd one out?",
+     "answer": "a",
+     "explanation": "In the other four figures there are exactly as many black shapes as striped shapes. The odd one breaks this.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w5_058-a.png",
+       "w": 104,
+       "h": 104
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w5_058-b.png",
+       "w": 104,
+       "h": 104
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w5_058-c.png",
+       "w": 104,
+       "h": 104
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w5_058-d.png",
+       "w": 104,
+       "h": 104
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w5_058-e.png",
+       "w": 104,
+       "h": 104
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w5_058.png",
+     "stem_w": 616,
+     "stem_h": 102
+    }
+   },
+   "most-like": {
+    "questions": 50,
+    "example": {
+     "id": "nvr_hp_169",
+     "subject": "nvr",
+     "text": "Look at the pictures in the boxes. They are alike in some way. Which option is most like them?",
+     "answer": "e",
+     "explanation": "In every box, there is one more line than the shape has corners, and the shape is striped. Only one option has both of these. Each of the other options gets just one of them right.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_hp_169-a.png",
+       "w": 165,
+       "h": 165
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_hp_169-b.png",
+       "w": 165,
+       "h": 165
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_hp_169-c.png",
+       "w": 165,
+       "h": 165
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_hp_169-d.png",
+       "w": 165,
+       "h": 165
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_hp_169-e.png",
+       "w": 165,
+       "h": 165
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_hp_169.png",
+     "stem_w": 500,
+     "stem_h": 256
+    }
+   },
+   "sequences": {
+    "questions": 506,
+    "example": {
+     "id": "nvr_w6_194",
+     "subject": "nvr",
+     "text": "Which option is missing from the series?",
+     "answer": "b",
+     "explanation": "The figure turns 45 degrees clockwise each time; the shading goes white, striped, black, then repeats. Only one option has every change right.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w6_194-a.png",
+       "w": 94,
+       "h": 94
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w6_194-b.png",
+       "w": 94,
+       "h": 94
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w6_194-c.png",
+       "w": 94,
+       "h": 94
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w6_194-d.png",
+       "w": 94,
+       "h": 94
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w6_194-e.png",
+       "w": 94,
+       "h": 94
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w6_194.png",
+     "stem_w": 602,
+     "stem_h": 125
+    }
+   },
+   "analogies": {
+    "questions": 90,
+    "example": {
+     "id": "nvr_w5_105",
+     "subject": "nvr",
+     "text": "Which option completes the analogy?",
+     "answer": "e",
+     "explanation": "In the first pair the outer shape goes from white to striped and the inner shape goes from black to white. Make exactly the same changes to the third figure to get the answer.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w5_105-a.png",
+       "w": 122,
+       "h": 122
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w5_105-b.png",
+       "w": 122,
+       "h": 122
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w5_105-c.png",
+       "w": 122,
+       "h": 122
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w5_105-d.png",
+       "w": 122,
+       "h": 122
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w5_105-e.png",
+       "w": 122,
+       "h": 122
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w5_105.png",
+     "stem_w": 584,
+     "stem_h": 167
+    }
+   },
+   "matrices": {
+    "questions": 222,
+    "example": {
+     "id": "nvr_g29_038",
+     "subject": "nvr",
+     "text": "Which option completes the grid?",
+     "answer": "a",
+     "explanation": "Every row and every column has one of each outer shape; the number of dots goes up by one along each row, and each row starts one higher than the row above. Work out each feature for the missing square from its row and its column, then find the option that has them all.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_g29_038-a.png",
+       "w": 171,
+       "h": 171
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_g29_038-b.png",
+       "w": 171,
+       "h": 171
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_g29_038-c.png",
+       "w": 171,
+       "h": 171
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_g29_038-d.png",
+       "w": 171,
+       "h": 171
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_g29_038-e.png",
+       "w": 171,
+       "h": 171
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_g29_038.png",
+     "stem_w": 511,
+     "stem_h": 529
+    }
+   },
+   "codes": {
+    "questions": 141,
+    "example": {
+     "id": "nvr_w5_288",
+     "subject": "nvr",
+     "text": "Each figure has a three-letter code. Which code belongs to the last figure?",
+     "answer": "b",
+     "explanation": "Each letter codes one feature: the first letter codes the shading; the second letter codes the shape; the third letter codes the number of dots. Find figures that share a feature and see which letter they share.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w5_288-a.png",
+       "w": 154,
+       "h": 154
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w5_288-b.png",
+       "w": 154,
+       "h": 154
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w5_288-c.png",
+       "w": 154,
+       "h": 154
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w5_288-d.png",
+       "w": 154,
+       "h": 154
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w5_288-e.png",
+       "w": 154,
+       "h": 154
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w5_288.png",
+     "stem_w": 638,
+     "stem_h": 257
+    }
+   },
+   "rotations": {
+    "questions": 136,
+    "example": {
+     "id": "nvr_w6_436",
+     "subject": "nvr",
+     "text": "Which option shows the picture after a half turn?",
+     "answer": "e",
+     "explanation": "Turning the picture a half turn moves every shape round together. The flipped options swap left and right, which no turn can do.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w6_436-a.png",
+       "w": 174,
+       "h": 174
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w6_436-b.png",
+       "w": 174,
+       "h": 174
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w6_436-c.png",
+       "w": 174,
+       "h": 174
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w6_436-d.png",
+       "w": 174,
+       "h": 174
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w6_436-e.png",
+       "w": 174,
+       "h": 174
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w6_436.png",
+     "stem_w": 283,
+     "stem_h": 412
+    }
+   },
+   "reflections": {
+    "questions": 120,
+    "example": {
+     "id": "nvr_w6_490",
+     "subject": "nvr",
+     "text": "Which option shows the figure reflected in the vertical mirror line?",
+     "answer": "e",
+     "explanation": "Reflect the whole figure in the vertical mirror line: every part flips, and the parts swap sides. A half turn or a flip the other way looks similar, but some part ends up wrong.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w6_490-a.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w6_490-b.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w6_490-c.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w6_490-d.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w6_490-e.png",
+       "w": 132,
+       "h": 132
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w6_490.png",
+     "stem_w": 315,
+     "stem_h": 390
+    }
+   },
+   "symmetry": {
+    "questions": 100,
+    "example": {
+     "id": "nvr_w6_795",
+     "subject": "nvr",
+     "text": "Which figure has a line of symmetry?",
+     "answer": "c",
+     "explanation": "Only one figure has a line of symmetry (the square together with its marks). Test each figure: imagine folding it along each possible line, including the diagonals.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w6_795-a.png",
+       "w": 152,
+       "h": 152
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w6_795-b.png",
+       "w": 152,
+       "h": 152
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w6_795-c.png",
+       "w": 152,
+       "h": 152
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w6_795-d.png",
+       "w": 152,
+       "h": 152
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w6_795-e.png",
+       "w": 152,
+       "h": 152
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w6_795.png",
+     "stem_w": 634,
+     "stem_h": 122
+    }
+   },
+   "nets": {
+    "questions": 50,
+    "example": {
+     "id": "nvr_q_521",
+     "subject": "nvr",
+     "text": "Which net folds to make the cube shown?",
+     "answer": "d",
+     "explanation": "Faces that are opposite on the cube can never be seen together, and a net that puts the three faces round the corner the other way makes the mirror-image cube.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_q_521-a.png",
+       "w": 236,
+       "h": 236
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_q_521-b.png",
+       "w": 236,
+       "h": 236
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_q_521-c.png",
+       "w": 236,
+       "h": 236
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_q_521-d.png",
+       "w": 236,
+       "h": 236
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_q_521-e.png",
+       "w": 236,
+       "h": 236
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_q_521.png",
+     "stem_w": 296,
+     "stem_h": 296
+    }
+   },
+   "folding": {
+    "questions": 201,
+    "example": {
+     "id": "nvr_t31_024",
+     "subject": "nvr",
+     "text": "The paper is folded along the dashed line, the way the arrow shows. Holes are punched through both layers. Which option shows the paper opened out flat?",
+     "answer": "d",
+     "explanation": "Opening the paper along the dashed line on its right mirrors every hole across the fold, so each hole gets a twin, and pointing holes turn round as they flip. A twin is a mirror image, not a copy slid across.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_t31_024-a.png",
+       "w": 166,
+       "h": 166
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_t31_024-b.png",
+       "w": 166,
+       "h": 166
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_t31_024-c.png",
+       "w": 166,
+       "h": 166
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_t31_024-d.png",
+       "w": 166,
+       "h": 166
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_t31_024-e.png",
+       "w": 166,
+       "h": 166
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_t31_024.png",
+     "stem_w": 340,
+     "stem_h": 206
+    }
+   },
+   "hidden-shapes": {
+    "questions": 80,
+    "example": {
+     "id": "nvr_w6_1014",
+     "subject": "nvr",
+     "text": "Which shape is hidden in the picture, exactly the same way round? (It may be drawn at a different size.)",
+     "answer": "d",
+     "explanation": "Trace the outline that the other shapes cross. Only one option matches it the same way round; a flipped or turned copy is not the same.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w6_1014-a.png",
+       "w": 174,
+       "h": 174
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w6_1014-b.png",
+       "w": 174,
+       "h": 174
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w6_1014-c.png",
+       "w": 174,
+       "h": 174
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w6_1014-d.png",
+       "w": 174,
+       "h": 174
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w6_1014-e.png",
+       "w": 174,
+       "h": 174
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w6_1014.png",
+     "stem_w": 397,
+     "stem_h": 402
+    }
+   },
+   "combining": {
+    "questions": 60,
+    "example": {
+     "id": "nvr_w6_924",
+     "subject": "nvr",
+     "text": "Which option shows the two grids laid on top of each other, where two shaded squares cancel out and leave white?",
+     "answer": "c",
+     "explanation": "The two grids are laid on top of each other, where two shaded squares cancel out and leave white. Check square by square: only one option matches all of them.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w6_924-a.png",
+       "w": 172,
+       "h": 172
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w6_924-b.png",
+       "w": 172,
+       "h": 172
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w6_924-c.png",
+       "w": 172,
+       "h": 172
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w6_924-d.png",
+       "w": 172,
+       "h": 172
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w6_924-e.png",
+       "w": 172,
+       "h": 172
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w6_924.png",
+     "stem_w": 474,
+     "stem_h": 180
+    }
+   },
+   "silhouettes": {
+    "questions": 40,
+    "example": {
+     "id": "nvr_hp_049",
+     "subject": "nvr",
+     "text": "This picture of a mushroom is made from 3 overlapping shapes. Which option shows its silhouette, the solid black shape you get when every part is filled in?",
+     "answer": "b",
+     "explanation": "Fill every part in black and the lines inside vanish. Only one option keeps every part in the same place, the same size and facing the same way. The others show the whole picture mirrored; the stalk moved left; the small mushroom missing; the cap turned round.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_hp_049-a.png",
+       "w": 156,
+       "h": 156
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_hp_049-b.png",
+       "w": 156,
+       "h": 156
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_hp_049-c.png",
+       "w": 156,
+       "h": 156
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_hp_049-d.png",
+       "w": 156,
+       "h": 156
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_hp_049-e.png",
+       "w": 156,
+       "h": 156
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_hp_049.png",
+     "stem_w": 372,
+     "stem_h": 339
+    }
+   },
+   "block-views": {
+    "questions": 56,
+    "example": {
+     "id": "nvr_w7_219",
+     "subject": "nvr",
+     "text": "Each dot is one cube stacked on that square; the front is the bottom of the plan. Which option shows the stacks seen from the front?",
+     "answer": "d",
+     "explanation": "Looking from the front, you see the tallest stack in each line of squares — not the total, and not the view from the other side.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w7_219-a.png",
+       "w": 154,
+       "h": 154
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w7_219-b.png",
+       "w": 154,
+       "h": 154
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w7_219-c.png",
+       "w": 154,
+       "h": 154
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w7_219-d.png",
+       "w": 154,
+       "h": 154
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w7_219-e.png",
+       "w": 154,
+       "h": 154
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w7_219.png",
+     "stem_w": 392,
+     "stem_h": 300
+    }
+   },
+   "counting-cubes": {
+    "questions": 40,
+    "example": {
+     "id": "nvr_hp_024",
+     "subject": "nvr",
+     "text": "How many cubes are needed to build this stack, counting the hidden ones that hold up the others? Which option needs exactly the same number of cubes?",
+     "answer": "c",
+     "explanation": "The stack needs 7 cubes: you can see 6, and 1 more are hidden underneath, holding up the cubes on top. The answer also needs 7 cubes. The stack with 6 cubes is the trap for anyone who counts only the cubes they can see.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_hp_024-a.png",
+       "w": 234,
+       "h": 234
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_hp_024-b.png",
+       "w": 234,
+       "h": 234
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_hp_024-c.png",
+       "w": 234,
+       "h": 234
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_hp_024-d.png",
+       "w": 234,
+       "h": 234
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_hp_024-e.png",
+       "w": 234,
+       "h": 234
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_hp_024.png",
+     "stem_w": 435,
+     "stem_h": 404
+    }
+   },
+   "turning-blocks": {
+    "questions": 41,
+    "example": {
+     "id": "nvr_w7_164",
+     "subject": "nvr",
+     "text": "Which option shows the block shape rotated 90° clockwise?",
+     "answer": "c",
+     "explanation": "Turned a quarter turn clockwise, every square keeps its place in the shape; check one end square first, then the rest. Track the white and dotted squares too.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w7_164-a.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w7_164-b.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w7_164-c.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w7_164-d.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w7_164-e.png",
+       "w": 132,
+       "h": 132
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w7_164.png",
+     "stem_w": 210,
+     "stem_h": 210
+    }
+   },
+   "counting-shapes": {
+    "questions": 40,
+    "example": {
+     "id": "nvr_w6_992",
+     "subject": "nvr",
+     "text": "How many striped shapes in the picture have more than four sides?",
+     "answer": "b",
+     "explanation": "Count the striped pentagons and hexagons only; circles have no sides, triangles have three and squares have exactly four. There are 6.",
+     "options": [
+      {
+       "id": "a",
+       "image": "/assets/subject-examples/nvr_w6_992-a.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "b",
+       "image": "/assets/subject-examples/nvr_w6_992-b.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "c",
+       "image": "/assets/subject-examples/nvr_w6_992-c.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "d",
+       "image": "/assets/subject-examples/nvr_w6_992-d.png",
+       "w": 132,
+       "h": 132
+      },
+      {
+       "id": "e",
+       "image": "/assets/subject-examples/nvr_w6_992-e.png",
+       "w": 132,
+       "h": 132
+      }
+     ],
+     "stem_image": "/assets/subject-examples/nvr_w6_992.png",
+     "stem_w": 617,
+     "stem_h": 490
+    }
+   }
+  }
+ }
+}

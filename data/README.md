@@ -132,3 +132,13 @@ footer in subjects/index.html, which every generated page copies.
 ## The 11+ guide (`guide_facts.json`)
 
 `/what-is-the-11-plus/` is built by `tools/build_guide.py`. Facts about a named test (who sets it, subjects, pass standard, dates) come from `exam_routes.json`; general facts (application deadline, offer day, appeals, standardised scores, FSCE and GL notes) live in `guide_facts.json`, each with `value`, `source`, `checked` and `quote`. Run `python3 tools/build_guide.py --verify` to re-fetch every source and confirm each quote is still there, then rebuild. The school and test counts on the page are computed from `schools.json`.
+
+## Subject pages (`subject_pages.json`, `subject_facts.json`, `subject_examples.json`)
+
+`/11-plus-maths/`, `/11-plus-english/`, `/11-plus-verbal-reasoning/` and `/11-plus-non-verbal-reasoning/` are built by `tools/build_subjects.py`.
+
+- `subject_pages.json` is ours: the question types for each subject, what each asks, our tip, the Learn it lessons that teach it (the build fails on a title the app doesn't have), and which item in each test's sourced subject list is this subject.
+- `subject_facts.json` holds GL Assessment's own descriptions (FAQ page and familiarisation booklets), each with `value`, `source`, `checked` and `quote`. Anything shown in quote marks uses the `quote` text. `python3 tools/build_subjects.py --verify` re-checks every quote.
+- `subject_examples.json` is written by `python3 tools/pick_subject_examples.py` (needs the app repo next door): one approved question per type, never one already in a sample paper, plus question and lesson counts. NVR diagrams go to `assets/subject-examples/`. Look at every NVR picture after re-picking; set `hide_stem` on a type whose app stem just repeats the options.
+
+Rebuild with `python3 tools/build_subjects.py`; `--check` fails if a page is stale.

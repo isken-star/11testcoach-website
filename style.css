@@ -1708,3 +1708,27 @@ footer {
   .sch-table.g-stack td { display: grid; grid-template-columns: 7.5rem 1fr; gap: 10px; padding: 4px 0; white-space: normal; }
   .g-stack td::before { content: attr(data-label); font-weight: 700; color: var(--text-2); font-size: 0.88rem; }
 }
+
+/* ---------------------------------------------------------------- 11+ subject pages (/11-plus-maths/ etc) */
+.sj-index { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 4px 0 18px; }
+.sj-index a { font-size: 0.88rem; font-weight: 700; padding: 5px 11px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--navy); text-decoration: none; }
+.sj-index a:hover { border-color: var(--royal); color: var(--royal); }
+.sj-type { border-top: 1px solid var(--border); padding: 22px 0 6px; scroll-margin-top: 90px; }
+.sj-type h3 { font-size: 1.2rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+.sj-type > p { margin-bottom: 10px; }
+.sj-ex { margin: 4px 0 12px; }
+.sj-try { display: inline-block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: #fff; background: var(--royal); border-radius: 999px; padding: 3px 9px; margin-right: 6px; vertical-align: 2px; }
+.sj-lines { clear: both; display: flex; flex-direction: column; gap: 2px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.95rem; background: var(--bg); border-radius: 10px; padding: 10px 14px; margin: 0 0 12px; white-space: pre-wrap; }
+.sj-answer { margin-top: 12px; }
+.sj-answer summary { cursor: pointer; font-weight: 800; color: var(--royal); }
+.sj-answer p { margin: 8px 0 0; padding: 10px 14px; border-radius: 12px; background: #F3F7FE; }
+.sj-ex.is-right .sj-answer summary { color: var(--green); }
+.sj-ex.is-wrong .sj-answer summary { color: #B26A00; }
+.sj-ex.is-wrong .sp-opt:has(input:checked) { border-color: #E5A23A; background: #FFF6E8; }
+.sj-ex.is-wrong .sp-opt:has(input:checked) b { background: #E5A23A; border-color: #E5A23A; }
+.sj-tip { background: #FFFBEF; border-left: 4px solid #F2B84B; border-radius: 0 12px 12px 0; padding: 10px 14px; }
+.sj-app { font-size: 0.92rem; color: var(--text-2); }
+.sj-noex { background: var(--bg); border-radius: 12px; padding: 12px 14px; }
+.sj-others a { font-weight: 700; }
+.sj-tests td:nth-child(2) { min-width: 6rem; }
+.subj-more-link { font-weight: 800; margin-top: 10px; }

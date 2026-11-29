@@ -1,0 +1,97 @@
+{
+  "updated": "2026-11-29",
+  "note": "Facts used by the four subject pages (/11-plus-maths/ etc) that are not already in exam_routes.json or guide_facts.json. Each quote must appear on its source; check with: python3 tools/build_subjects.py --verify",
+  "facts": {
+    "gl_subjects_vary": {
+      "value": "Local authorities or individual schools decide which subjects to test, and the balance of question types.",
+      "source": "https://11plus.gl-assessment.co.uk/pages/faqs",
+      "label": "GL Assessment 11+ FAQs",
+      "checked": "2026-11-29",
+      "quote": "Tests will vary because local authorities or individual schools decide which subjects to test, as well as the balance of question types within the tests."
+    },
+    "gl_vr_definition": {
+      "value": "A verbal reasoning test identifies the ability to think logically about written information and then use this skill to solve problems.",
+      "source": "https://11plus.gl-assessment.co.uk/pages/faqs",
+      "label": "GL Assessment 11+ FAQs",
+      "checked": "2026-11-29",
+      "quote": "A verbal reasoning test identifies the ability to think logically about written information and then use this skill to solve problems."
+    },
+    "gl_nvr_definition": {
+      "value": "A non-verbal reasoning test tests problem-solving using pictures and shapes.",
+      "source": "https://11plus.gl-assessment.co.uk/pages/faqs",
+      "label": "GL Assessment 11+ FAQs",
+      "checked": "2026-11-29",
+      "quote": "non-verbal reasoning test which tests problem-solving using pictures and shapes"
+    },
+    "gl_english_maths_curriculum": {
+      "value": "English and maths tests are based mainly around curriculum content reached during the early part of Year 6.",
+      "source": "https://11plus.gl-assessment.co.uk/pages/faqs",
+      "label": "GL Assessment 11+ FAQs",
+      "checked": "2026-11-29",
+      "quote": "English and maths tests are less frequently used and are based mainly around curriculum content reached during the early part of Year 6."
+    },
+    "gl_familiarise": {
+      "value": "GL Assessment recommends children familiarise themselves with the multiple-choice layout, the content and examples of the question types.",
+      "source": "https://11plus.gl-assessment.co.uk/free-materials/",
+      "label": "GL Assessment free familiarisation materials",
+      "checked": "2026-11-29",
+      "quote": "We recommend children familiarise themselves with the multiple-choice layout of the test, content and examples of some types of questions they will face."
+    },
+    "gl_new_question_types": {
+      "value": "GL Assessment says children may not have met verbal and non-verbal reasoning questions before.",
+      "source": "https://11plus.gl-assessment.co.uk/free-materials/",
+      "label": "GL Assessment free familiarisation materials",
+      "checked": "2026-11-29",
+      "quote": "particularly useful for verbal reasoning and non-verbal reasoning tests as children may not have encountered these types of questions before"
+    },
+    "gl_vr_words": {
+      "value": "The verbal reasoning test asks questions involving the manipulation of words, letters and numbers.",
+      "source": "https://www.northyorks.gov.uk/sites/default/files/2023-02/VR_familiarisation_booklet%20-%20accessible.pdf",
+      "label": "GL Assessment verbal reasoning familiarisation booklet (published by North Yorkshire Council)",
+      "checked": "2026-11-29",
+      "quote": "The verbal reasoning test asks you questions involving the manipulation of words, letters and numbers."
+    },
+    "gl_vr_ability": {
+      "value": "The questions are tests of ability, not what children have learned elsewhere in school.",
+      "source": "https://www.northyorks.gov.uk/sites/default/files/2023-02/VR_familiarisation_booklet%20-%20accessible.pdf",
+      "label": "GL Assessment verbal reasoning familiarisation booklet (published by North Yorkshire Council)",
+      "checked": "2026-11-29",
+      "quote": "The questions are tests of ability, not what you have learned elsewhere in school."
+    },
+    "gl_vr_groups": {
+      "value": "GL Assessment's verbal reasoning booklet puts the question types into five groups: cracking codes, using numbers, thinking logically, creating words and finding words.",
+      "source": "https://www.northyorks.gov.uk/sites/default/files/2023-02/VR_familiarisation_booklet%20-%20accessible.pdf",
+      "label": "GL Assessment verbal reasoning familiarisation booklet (published by North Yorkshire Council)",
+      "checked": "2026-11-29",
+      "quote": "• Cracking codes • Using numbers • Thinking logically • Creating words • Finding words"
+    },
+    "gl_nvr_shapes": {
+      "value": "The non-verbal reasoning test asks questions involving the manipulation of shapes and images.",
+      "source": "https://www.northyorks.gov.uk/sites/default/files/2023-02/NVR_familiarisation_booklet%20-%20accessible.pdf",
+      "label": "GL Assessment non-verbal reasoning familiarisation booklet (published by North Yorkshire Council)",
+      "checked": "2026-11-29",
+      "quote": "The non-verbal reasoning test asks you questions involving the manipulation of shapes and images."
+    },
+    "gl_nvr_skills": {
+      "value": "The questions test the ability to recognise detail and differences, separate the relevant from the irrelevant and manipulate this information in your head.",
+      "source": "https://www.northyorks.gov.uk/sites/default/files/2023-02/NVR_familiarisation_booklet%20-%20accessible.pdf",
+      "label": "GL Assessment non-verbal reasoning familiarisation booklet (published by North Yorkshire Council)",
+      "checked": "2026-11-29",
+      "quote": "test your ability to recognise detail and differences, separate the relevant from the irrelevant and to manipulate this information in your head"
+    },
+    "gl_nvr_ability": {
+      "value": "The questions are tests of ability, not what children have learned elsewhere in school.",
+      "source": "https://www.northyorks.gov.uk/sites/default/files/2023-02/NVR_familiarisation_booklet%20-%20accessible.pdf",
+      "label": "GL Assessment non-verbal reasoning familiarisation booklet (published by North Yorkshire Council)",
+      "checked": "2026-11-29",
+      "quote": "The questions are tests of ability, not what you have learned elsewhere in school."
+    },
+    "gl_nvr_groups": {
+      "value": "GL Assessment's non-verbal reasoning booklet puts the question types into three groups: finding similarities and differences, completing diagrams and cracking codes.",
+      "source": "https://www.northyorks.gov.uk/sites/default/files/2023-02/NVR_familiarisation_booklet%20-%20accessible.pdf",
+      "label": "GL Assessment non-verbal reasoning familiarisation booklet (published by North Yorkshire Council)",
+      "checked": "2026-11-29",
+      "quote": "• Finding similarities and differences. • Completing diagrams. • Cracking codes."
+    }
+  }
+}

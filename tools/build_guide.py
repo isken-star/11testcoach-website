@@ -234,10 +234,10 @@ def build(facts, schools, routes):
       <h2>What's in the 11+?</h2>
       <p>Most tests are built from four subjects, though not every test uses all four: SEAG is English and maths only, and Buckinghamshire tests verbal, mathematical and non-verbal skills.</p>
       <div class="g-subjects">
-        <div class="g-subject"><h3>Maths</h3><p>Primary school maths: number, fractions, percentages, measures, shape and data, often set as word problems.</p></div>
-        <div class="g-subject"><h3>English</h3><p>Reading a passage and answering questions on it, plus spelling, punctuation, grammar and vocabulary. Kent adds a writing exercise, which isn't marked but may be looked at by a headteacher panel.</p></div>
-        <div class="g-subject"><h3>Verbal reasoning</h3><p>Puzzles with words, letters and numbers. GL Assessment sorts them into five groups: cracking codes, using numbers, thinking logically, creating words and finding words.</p></div>
-        <div class="g-subject"><h3>Non-verbal reasoning</h3><p>Puzzles with shapes and patterns: what comes next, what's the odd one out, what a shape looks like rotated, reflected or folded.</p></div>
+        <div class="g-subject"><h3><a href="/11-plus-maths/">Maths</a></h3><p>Primary school maths: number, fractions, percentages, measures, shape and data, often set as word problems.</p></div>
+        <div class="g-subject"><h3><a href="/11-plus-english/">English</a></h3><p>Reading a passage and answering questions on it, plus spelling, punctuation, grammar and vocabulary. Kent adds a writing exercise, which isn't marked but may be looked at by a headteacher panel.</p></div>
+        <div class="g-subject"><h3><a href="/11-plus-verbal-reasoning/">Verbal reasoning</a></h3><p>Puzzles with words, letters and numbers. GL Assessment sorts them into five groups: cracking codes, using numbers, thinking logically, creating words and finding words.</p></div>
+        <div class="g-subject"><h3><a href="/11-plus-non-verbal-reasoning/">Non-verbal reasoning</a></h3><p>Puzzles with shapes and patterns: what comes next, what's the odd one out, what a shape looks like rotated, reflected or folded.</p></div>
       </div>
       <p>The two reasoning subjects are the ones to start early: GL Assessment says its practice materials are &ldquo;{esc(facts['gl_new_question_types']['quote'])}&rdquo;.</p>
       <p>The papers are timed. The Kent and West Midlands papers are all multiple choice, answered on a separate answer sheet; SEAG ends each section with a few written answers. GL Assessment notes that &ldquo;{esc(inline(facts['gl_timings_differ']['quote']))}&rdquo;, so check your own test's guide for the exact format. <a href="/subjects/">More on each subject</a>.</p>
