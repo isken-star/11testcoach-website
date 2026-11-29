@@ -2827,7 +2827,7 @@
   {
     "slug": "the-king-john-school-11-plus",
     "app_id": "eng-essex-the-king-john-school",
-    "publish": false,
+    "publish": true,
     "region": "East of England",
     "area": {
       "name": "Essex",
@@ -2895,12 +2895,39 @@
       "source": "https://www.thekjs.essex.sch.uk/docs/2026-2027_Admissions_Policy_-_DETERMINED.pdf",
       "checked": "2026-11-29",
       "quote": "Up to 15 per cent of the published admissions limit may be allocated according to the results of a test of general ability"
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "1097",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000006,East of England,881,E10000012,Essex,Secondary,8815403,z,6,The King John School,346,346,330,9,6,1097,481,229,168,1.4575757575757575,1.3901734104046244,262,48,Academy converter,No religious character,14.7,Non-selective,Urban: Nearer to a major town or city,No,E14001154,Castle Point,136577,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry. It covers every Year 7 place, not only the selective ones."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "481",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000006,East of England,881,E10000012,Essex,Secondary,8815403,z,6,The King John School,346,346,330,9,6,1097,481,229,168,1.4575757575757575,1.3901734104046244,262,48,Academy converter,No religious character,14.7,Non-selective,Urban: Nearer to a major town or city,No,E14001154,Castle Point,136577,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "346",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000006,East of England,881,E10000012,Essex,Secondary,8815403,z,6,The King John School,346,346,330,9,6,1097,481,229,168,1.4575757575757575,1.3901734104046244,262,48,Academy converter,No religious character,14.7,Non-selective,Urban: Nearer to a major town or city,No,E14001154,Castle Point,136577,7"
+      }
+    ]
   },
   {
     "slug": "dame-alice-owens-school-11-plus",
     "app_id": "eng-hertfordshire-dame-alice-owens-school",
-    "publish": false,
+    "publish": true,
     "region": "East of England",
     "area": {
       "name": "Hertfordshire",
@@ -2938,14 +2965,24 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "200",
+      "source": "https://damealiceowens.herts.sch.uk/wp-content/uploads/dlm_uploads/2026/03/DETERMINED-ADMISSIONS-ARRANGEMENTS-FOR-2027-2028.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Published Admission Number is 200 children.",
+      "note": "At least 20 places overall go to children who live in, or are educated in, the London Borough of Islington."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "After looked-after and previously looked-after children, places go to the 22 children living closest to the school, then siblings. Up to 10 places go by musical aptitude test and up to 65 by the Governors' Entrance Examination, both only for children living in the Local Priority Areas or educated in Islington. Then children of staff, then all other children by distance.",
+      "source": "https://damealiceowens.herts.sch.uk/wp-content/uploads/dlm_uploads/2026/03/DETERMINED-ADMISSIONS-ARRANGEMENTS-FOR-2027-2028.pdf",
+      "checked": "2026-11-29",
+      "quote": "The twenty-two children whose permanent home address is closest to the School at the date of application.",
+      "quotes": [
+        "The twenty-two children whose permanent home address is closest to the School at the date of application.",
+        "Children who have a sibling attending the school at the date of application, excluding siblings who first entered the school in the Sixth Form (Y12 and",
+        "Children demonstrating musical aptitude as determined by the Governors' Assessment Procedure (not more than 10 places).",
+        "Up to 65 children selected by academic ability, having taken the two parts of the Governors' Entrance Examination.",
+        "Places will be allocated under oversubscription criteria 4 & 5 only to children who have their permanent home address within one of the Local Priority Areas for the School (see below for a list of these areas) or are educated"
+      ]
     },
     "official_admissions_url": {
       "value": "https://damealiceowens.herts.sch.uk/sixth-form/admissions/secondary-transfer/entrance-exam-information/",
@@ -2965,12 +3002,56 @@
       "source": "https://damealiceowens.herts.sch.uk/sixth-form/admissions/secondary-transfer/entrance-exam-information/",
       "checked": "2026-11-29",
       "quote": "The Governors’ Entrance Examination consists of two stages:  Part I and Part II."
-    }
+    },
+    "open_events": [
+      {
+        "event": "open_day",
+        "label": "School in Action tours",
+        "value": "2026-10-13",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=653",
+        "checked": "2026-11-29",
+        "quote": "School in Action tours: 13–15 Oct 2026. Arrive 9am for short introduction followed by 45 minute tour."
+      }
+    ],
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications",
+        "value": "771",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=653",
+        "checked": "2026-11-29",
+        "quote": "What happened in the last 2 years 2025 2026 Number of places available 200 200 Number of applications made 720 771"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Applications",
+        "value": "720",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=653",
+        "checked": "2026-11-29",
+        "quote": "What happened in the last 2 years 2025 2026 Number of places available 200 200 Number of applications made 720 771"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered",
+        "value": "202",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=653",
+        "checked": "2026-11-29",
+        "quote": "Number of applications made 720 771 Number of places offered 200 202"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered by academic test",
+        "value": "65",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=653",
+        "checked": "2026-11-29",
+        "quote": "Places offered under each rule in 2026 Rules (in rule priority order) 2026 Education, Health And Care (EHC) Plan 16 Children looked after 4 22 closest to school 22 Sibling 71 Music 10 Academic 65"
+      }
+    ]
   },
   {
     "slug": "parmiters-school-11-plus",
     "app_id": "eng-hertfordshire-parmiters-school",
-    "publish": false,
+    "publish": true,
     "region": "East of England",
     "area": {
       "name": "Hertfordshire",
@@ -3055,7 +3136,41 @@
       "source": "https://www.parmiters.herts.sch.uk/attachments/download.asp?file=4002&type=pdf",
       "checked": "2026-11-29",
       "quote": "a verbal reasoning test and a mathematics test must have been taken, the results of which will be used to assess academic ability."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications",
+        "value": "1416",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=760",
+        "checked": "2026-11-29",
+        "quote": "What happened in the last 2 years 2025 2026 Number of places available 216 216 Number of applications made 1482 1416 Number"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Applications",
+        "value": "1482",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=760",
+        "checked": "2026-11-29",
+        "quote": "What happened in the last 2 years 2025 2026 Number of places available 216 216 Number of applications made 1482 1416 Number"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered by academic test",
+        "value": "54",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=760",
+        "checked": "2026-11-29",
+        "quote": "Places offered under each rule in 2026 Rules (in rule priority order) 2026 Multiple Birth 2 Education, Health And Care (EHC) Plan 11 Children looked after 4 Proximity 31 Sibling 83 Children of Staff 9 Medical 1 Academic 54"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered by music aptitude",
+        "value": "21",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=760",
+        "checked": "2026-11-29",
+        "quote": "2026 Multiple Birth 2 Education, Health And Care (EHC) Plan 11 Children looked after 4 Proximity 31 Sibling 83 Children of Staff 9 Medical 1 Academic 54 Music 21"
+      }
+    ]
   },
   {
     "slug": "queens-school-11-plus",
@@ -3462,7 +3577,7 @@
   {
     "slug": "st-clement-danes-school-11-plus",
     "app_id": "eng-hertfordshire-st-clement-danes-school",
-    "publish": false,
+    "publish": true,
     "region": "East of England",
     "area": {
       "name": "Hertfordshire",
@@ -3500,9 +3615,11 @@
       "quote": "St Clement Danes School educates students between the ages of 11 and 18. It is a coeducational, all ability school."
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "240",
+      "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=685",
+      "checked": "2026-11-29",
+      "quote": "Published Admission Number: 240 (how many children this school is admitting)",
+      "note": "The admission number for September 2026 entry; the 2027 figure wasn't published when we checked."
     },
     "eligibility": {
       "value": "This is a co-educational, all-ability school with some selective places. Children with an EHCP naming the school are admitted first. Then come looked after and previously looked after children, siblings, children of staff, places for musical aptitude, places for academic ability, and finally places by distance. Children wanting a staff, music or academic place must also complete the school's Supplementary Information Form.",
@@ -3540,6 +3657,22 @@
         "source": "https://www.swhertsschools.org.uk/wp-content/uploads/2026/03/HISTORICAL-TEST-SCORE-INFORMATION-FOR-CONSORTIUM-SCHOOLS-2026.docx.pdf",
         "checked": "2026-11-29",
         "quote": "Academic 10% of PAN PRIORITY AREA: 215 PRIORITY AREA: 39"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Applications",
+        "value": "1067",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=685",
+        "checked": "2026-11-29",
+        "quote": "What happened in the last 2 years 2025 2026 Number of places available 240 240 Number of applications made 1157 1067 Number"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Applications",
+        "value": "1157",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=685",
+        "checked": "2026-11-29",
+        "quote": "What happened in the last 2 years 2025 2026 Number of places available 240 240 Number of applications made 1157 1067 Number"
       }
     ],
     "qualifying_score": {
@@ -3553,7 +3686,17 @@
       "source": "https://4905753ff3cea231a868-376d75cd2890937de6f542499f88a819.ssl.cf3.rackcdn.com/stclement/uploads/document/Determined-Secondary-Transfer-Admission-Policy-2027-2028.docx-1.pdf?t=1792669686",
       "checked": "2026-11-29",
       "quote": "Academic ability is determined through tests in verbal reasoning and mathematics."
-    }
+    },
+    "open_events": [
+      {
+        "event": "open_day",
+        "label": "Open day",
+        "value": "2026-09-26",
+        "source": "https://www.hertfordshire.gov.uk/services/schools-and-education/schools-directory/school.aspx?schoolcode=685",
+        "checked": "2026-11-29",
+        "quote": "Open events Sat 26 Sept 2026. There is no requirement to book in advance."
+      }
+    ]
   },
   {
     "slug": "watford-grammar-school-for-boys-11-plus",
@@ -3798,7 +3941,7 @@
   {
     "slug": "the-kings-the-cathedral-school-11-plus",
     "app_id": "eng-peterborough-the-kings-the-cathedral-school",
-    "publish": false,
+    "publish": true,
     "region": "East of England",
     "area": {
       "name": "East of England",
@@ -3873,7 +4016,34 @@
       "source": "https://www.kings.peterborough.sch.uk/assets/Documents/Admissions/Admissions-Policy-2027.pdf",
       "checked": "2026-11-29",
       "quote": "Pupils admitted to Category B1 will have taken the Governors’ Entrance Examination and will have been ranked in order of merit."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "701",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000006,East of England,874,E06000031,Peterborough,Secondary,8745404,z,3,The King's (The Cathedral) School,127,127,125,2,0,701,366,216,119,2.928,2.8818897637795278,93,33,Academy converter,Faith,12.9,Non-selective,Urban: Nearer to a major town or city,Yes,E14001425,Peterborough,136398,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry. It covers every Year 7 place, not only the selective ones."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "366",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000006,East of England,874,E06000031,Peterborough,Secondary,8745404,z,3,The King's (The Cathedral) School,127,127,125,2,0,701,366,216,119,2.928,2.8818897637795278,93,33,Academy converter,Faith,12.9,Non-selective,Urban: Nearer to a major town or city,Yes,E14001425,Peterborough,136398,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "127",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000006,East of England,874,E06000031,Peterborough,Secondary,8745404,z,3,The King's (The Cathedral) School,127,127,125,2,0,701,366,216,119,2.928,2.8818897637795278,93,33,Academy converter,Faith,12.9,Non-selective,Urban: Nearer to a major town or city,Yes,E14001425,Peterborough,136398,7"
+      }
+    ]
   },
   {
     "slug": "shoeburyness-high-school-11-plus",
@@ -4795,7 +4965,7 @@
   {
     "slug": "queen-elizabeths-school-11-plus",
     "app_id": "eng-barnet-queen-elizabeth-s-grammar-school-for-boys-barnet",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Barnet",
@@ -4833,14 +5003,23 @@
       "quote": "Boys come to the School on one of these days to sit multiple-choice tests in Maths and English."
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://www.qebarnet.co.uk/admissions-information/secondary-transfer-entrance-test-faqs/",
+      "checked": "2026-11-29",
+      "quote": "How many places are available? The School's Published Admission Number (PAN) is 180."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys sit the school's entrance tests, and a combined score of 225 or higher makes a boy eligible to be considered for a place. Places are then given on entrance test results alone: there is no catchment, and where two boys have the same mark the one living closer to the school ranks higher. There is no priority for siblings, Pupil Premium or music, sport or drama aptitude.",
+      "source": "https://www.qebarnet.co.uk/admissions-information/secondary-transfer-entrance-test-faqs/",
+      "checked": "2026-11-29",
+      "quote": "Those candidates achieving a combined score of 225 or higher will be deemed to have met the standard required by the Governors to be eligible to be considered for admission to",
+      "quotes": [
+        "Those candidates achieving a combined score of 225 or higher will be deemed to have met the standard required by the Governors to be eligible to be considered for admission to",
+        "Queen Elizabeth’s School has no catchment. In the event of two or more applicants scoring the same mark, the rank order for allocation of places will be determined by the distance measured in a straight line between",
+        "Do you give priority to Pupil Premium candidates? No. Admission is based solely on entrance test results.",
+        "Do you have a sibling or multiple birth policy? No. Admission is based solely on entrance test results.",
+        "Do you have music, sport or drama aptitude tests? No. Admission is based solely on entrance test results."
+      ]
     },
     "official_admissions_url": {
       "value": "https://www.qebarnet.co.uk/admissions-information/admissions/",
@@ -4867,6 +5046,31 @@
         "source": "https://www.qebarnet.co.uk/admissions-information/admissions/",
         "checked": "2026-11-29",
         "quote": "The waiting list for entry into Year 7 in September 2026 has reached position 24."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "763",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3025401,z,6,\"Queen Elizabeth's School, Barnet\",192,192,189,3,0,763,432,139,91,2.2857142857142856,2.25,608,175,Academy converter,No religious character,3.7,Selective,Urban: Nearer to a major town or city,No,E14001169,Chipping Barnet,136290,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "432",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3025401,z,6,\"Queen Elizabeth's School, Barnet\",192,192,189,3,0,763,432,139,91,2.2857142857142856,2.25,608,175,Academy converter,No religious character,3.7,Selective,Urban: Nearer to a major town or city,No,E14001169,Chipping Barnet,136290,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "192",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3025401,z,6,\"Queen Elizabeth's School, Barnet\",192,192,189,3,0,763,432,139,91,2.2857142857142856,2.25,608,175,Academy converter,No religious character,3.7,Selective,Urban: Nearer to a major town or city,No,E14001169,Chipping Barnet,136290,7"
       }
     ],
     "test_name": {
@@ -4879,7 +5083,7 @@
   {
     "slug": "st-michaels-catholic-grammar-school-11-plus",
     "app_id": "eng-barnet-st-michael-s-catholic-grammar-school-north-finchley",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Barnet",
@@ -4963,7 +5167,34 @@
       "source": "https://www.st-michaels.barnet.sch.uk/assets/Documents/Attachments/St-Michaels-Admissions-Policy-for-2027-28-v2.pdf",
       "checked": "2026-11-29",
       "quote": "All applicants invited to take the test will be required to take written tests which will involve Verbal Reasoning, Non-Verbal Reasoning, English and Mathematics."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "288",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3025404,z,6,St Michael's Catholic Grammar School,127,127,119,4,2,288,177,39,30,1.4873949579831933,1.3937007874015748,167,79,Voluntary aided school,Faith,10.5,Selective,Urban: Nearer to a major town or city,No,E14001238,Finchley and Golders Green,101361,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "177",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3025404,z,6,St Michael's Catholic Grammar School,127,127,119,4,2,288,177,39,30,1.4873949579831933,1.3937007874015748,167,79,Voluntary aided school,Faith,10.5,Selective,Urban: Nearer to a major town or city,No,E14001238,Finchley and Golders Green,101361,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "127",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3025404,z,6,St Michael's Catholic Grammar School,127,127,119,4,2,288,177,39,30,1.4873949579831933,1.3937007874015748,167,79,Voluntary aided school,Faith,10.5,Selective,Urban: Nearer to a major town or city,No,E14001238,Finchley and Golders Green,101361,7"
+      }
+    ]
   },
   {
     "slug": "the-henrietta-barnett-school-11-plus",
@@ -4977,9 +5208,9 @@
     "exam_route": "henrietta-barnett-two-round-test",
     "name": {
       "value": "The Henrietta Barnett School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+      "checked": "2026-11-29",
+      "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3024752,z,6,The Henrietta Barnett School,120,120,116,4,0,365,220,62,31,1.896551724137931,1.8333333333333333,273,88,Academy converter,No religious character,4.8,Selective,Urban: Nearer to a major town or city,No,E14001238,Finchley and Golders Green,138051,7"
     },
     "town": {
       "value": "Hampstead Garden Suburb",
@@ -5021,12 +5252,39 @@
       "checked": null,
       "seed": "app"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "365",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3024752,z,6,The Henrietta Barnett School,120,120,116,4,0,365,220,62,31,1.896551724137931,1.8333333333333333,273,88,Academy converter,No religious character,4.8,Selective,Urban: Nearer to a major town or city,No,E14001238,Finchley and Golders Green,138051,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "220",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3024752,z,6,The Henrietta Barnett School,120,120,116,4,0,365,220,62,31,1.896551724137931,1.8333333333333333,273,88,Academy converter,No religious character,4.8,Selective,Urban: Nearer to a major town or city,No,E14001238,Finchley and Golders Green,138051,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "120",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,302,E09000003,Barnet,Secondary,3024752,z,6,The Henrietta Barnett School,120,120,116,4,0,365,220,62,31,1.896551724137931,1.8333333333333333,273,88,Academy converter,No religious character,4.8,Selective,Urban: Nearer to a major town or city,No,E14001238,Finchley and Golders Green,138051,7"
+      }
+    ]
   },
   {
     "slug": "beths-grammar-school-11-plus",
     "app_id": "eng-bexley-beths-grammar-school-bexley",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Bexley",
@@ -5101,12 +5359,32 @@
       "source": "https://beths.bexley.sch.uk/wp-content/uploads/2026/02/Admissions-Policy-for-Year-7-12-September-2027-28.pdf",
       "checked": "2026-11-29",
       "quote": "Parents who wish to enter their son for the Bexley 11+ Selection Test, must register on-line directly with Bexley LA by their specified date"
-    }
+    },
+    "open_events": [
+      {
+        "event": "open_day",
+        "label": "Open day",
+        "value": "2026-10-05",
+        "source": "https://www.bexley.gov.uk/services/schools-and-education/secondary-schools/admission-secondary-schools-27-28/secondary-schools-bexley",
+        "checked": "2026-11-29",
+        "quote": "Beths Grammar School Monday 5 October 2026 (pm) Tuesday 6 October 2026 (pm) Wednesday 7 October 2026"
+      }
+    ],
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Preferences (applications)",
+        "value": "1035",
+        "source": "https://www.bexley.gov.uk/services/schools-and-education/secondary-schools/admission-secondary-schools-27-28/secondary-schools-bexley",
+        "checked": "2026-11-29",
+        "quote": "Y7 places available September 2027 - 192 Preferences for 2026 – 1035"
+      }
+    ]
   },
   {
     "slug": "bexley-grammar-school-11-plus",
     "app_id": "eng-bexley-bexley-grammar-school-welling",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Bexley",
@@ -5181,7 +5459,27 @@
       "source": "https://www.bexleygs.co.uk/attachments/download.asp?file=3035&type=pdf",
       "checked": "2026-11-29",
       "quote": "The Bexley Selection Test consists of two papers containing a mixture of questions on verbal reasoning and comprehension, non-verbal reasoning and mathematical reasoning."
-    }
+    },
+    "open_events": [
+      {
+        "event": "open_day",
+        "label": "Open morning",
+        "value": "2026-10-13",
+        "source": "https://www.bexley.gov.uk/services/schools-and-education/secondary-schools/admission-secondary-schools-27-28/secondary-schools-bexley",
+        "checked": "2026-11-29",
+        "quote": "Open morning visits - booking is required. Tuesday 13 October 2026 Wednesday 14 October 2026"
+      }
+    ],
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Preferences (applications)",
+        "value": "1403",
+        "source": "https://www.bexley.gov.uk/services/schools-and-education/secondary-schools/admission-secondary-schools-27-28/secondary-schools-bexley",
+        "checked": "2026-11-29",
+        "quote": "Y7 places available September 2027 - 210 Preferences for 2026 – 1403"
+      }
+    ]
   },
   {
     "slug": "chislehurst-and-sidcup-grammar-school-11-plus",
@@ -5636,7 +5934,7 @@
   {
     "slug": "the-latymer-school-11-plus",
     "app_id": "eng-enfield-the-latymer-school-edmonton",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Greater London",
@@ -5721,7 +6019,25 @@
       "source": "https://www.latymer.co.uk/_site/data/files/documents/5-admissions/399D0278C3C28C2E4E753C53C8FA5AD8.pdf",
       "checked": "2026-11-29",
       "quote": "The Mathematics and Verbal Reasoning test will consist of a Mathematics questions booklet and a Verbal Reasoning questions booklet; both will be multiple-choice format set by GL Assessment."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2025,
+        "label": "Offers went to children ranked up to (first round)",
+        "value": "293",
+        "source": "https://traded.enfield.gov.uk/public-assets/attach/9165/ECSL2052-Your-Guide-to-Secondary-Schools-in-Enfield_Sept26.pdf",
+        "checked": "2026-11-29",
+        "quote": "The Latymer School Voluntary Aided 192 up to number 293 in the first round of offers."
+      },
+      {
+        "entry_year": 2024,
+        "label": "Offers went to children ranked up to (first round)",
+        "value": "306",
+        "source": "https://traded.enfield.gov.uk/public-assets/attach/9165/ECSL2052-Your-Guide-to-Secondary-Schools-in-Enfield_Sept26.pdf",
+        "checked": "2026-11-29",
+        "quote": "The Latymer School Voluntary Aided 192 up to number 306 in the first round of offers."
+      }
+    ]
   },
   {
     "slug": "tiffin-girls-school-11-plus",
@@ -6515,7 +6831,7 @@
   {
     "slug": "nonsuch-high-school-for-girls-11-plus",
     "app_id": "eng-sutton-nonsuch-high-school-for-girls-cheam",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Sutton",
@@ -6600,7 +6916,34 @@
       "source": "https://www.nonsuchschool.org/_site/data/files/about_us/policies/4A715CECA527C5E4627605BB5657113E.pdf",
       "checked": "2026-11-29",
       "quote": "The first stage is the Selective Eligibility Test (hereafter the ‘SET’) and the second stage is the Nonsuch and Wallington Second Stage Entrance Examination"
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "1033",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195401,z,6,Nonsuch High School for Girls,208,208,146,59,2,1033,274,503,114,1.8767123287671232,1.3173076923076923,706,107,Academy converter,No religious character,6.9,Selective,Urban: Nearer to a major town or city,No,E14001227,Epsom and Ewell,136795,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "274",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195401,z,6,Nonsuch High School for Girls,208,208,146,59,2,1033,274,503,114,1.8767123287671232,1.3173076923076923,706,107,Academy converter,No religious character,6.9,Selective,Urban: Nearer to a major town or city,No,E14001227,Epsom and Ewell,136795,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "208",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195401,z,6,Nonsuch High School for Girls,208,208,146,59,2,1033,274,503,114,1.8767123287671232,1.3173076923076923,706,107,Academy converter,No religious character,6.9,Selective,Urban: Nearer to a major town or city,No,E14001227,Epsom and Ewell,136795,7"
+      }
+    ]
   },
   {
     "slug": "sutton-grammar-school-11-plus",
@@ -6695,7 +7038,7 @@
   {
     "slug": "wallington-county-grammar-school-11-plus",
     "app_id": "eng-sutton-wallington-county-grammar-school-wallington",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Sutton",
@@ -6770,7 +7113,34 @@
       "source": "https://www.greenshawlearningtrust.co.uk/attachments/download.asp?file=4374&type=pdf",
       "checked": "2026-11-29",
       "quote": "standard from the Selective Eligibility Test (SET) and the Second Stage Test in order to be eligible"
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "1027",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195407,z,6,Wallington County Grammar School,170,170,71,78,15,1027,165,275,283,2.323943661971831,0.9705882352941176,708,115,Academy converter,No religious character,6.8,Selective,Urban: Nearer to a major town or city,No,E14001153,Carshalton and Wallington,136798,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "165",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195407,z,6,Wallington County Grammar School,170,170,71,78,15,1027,165,275,283,2.323943661971831,0.9705882352941176,708,115,Academy converter,No religious character,6.8,Selective,Urban: Nearer to a major town or city,No,E14001153,Carshalton and Wallington,136798,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "170",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195407,z,6,Wallington County Grammar School,170,170,71,78,15,1027,165,275,283,2.323943661971831,0.9705882352941176,708,115,Academy converter,No religious character,6.8,Selective,Urban: Nearer to a major town or city,No,E14001153,Carshalton and Wallington,136798,7"
+      }
+    ]
   },
   {
     "slug": "wallington-high-school-for-girls-11-plus",
@@ -6865,7 +7235,7 @@
   {
     "slug": "wilsons-school-11-plus",
     "app_id": "eng-sutton-wilson-s-school-wallington",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Sutton",
@@ -6939,7 +7309,34 @@
       "source": "https://www.wilsons.school/admissions-process/",
       "checked": "2026-11-29",
       "quote": "boys must first pass the Selective Eligibility Test (SET) run in conjunction with other local schools with selective places."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "771",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195400,z,6,Wilson's School,215,215,195,20,0,771,413,206,74,2.117948717948718,1.9209302325581394,586,144,Academy converter,Faith,5.6,Selective,Urban: Nearer to a major town or city,No,E14001153,Carshalton and Wallington,136621,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "413",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195400,z,6,Wilson's School,215,215,195,20,0,771,413,206,74,2.117948717948718,1.9209302325581394,586,144,Academy converter,Faith,5.6,Selective,Urban: Nearer to a major town or city,No,E14001153,Carshalton and Wallington,136621,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "215",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E13000002,Outer London,319,E09000029,Sutton,Secondary,3195400,z,6,Wilson's School,215,215,195,20,0,771,413,206,74,2.117948717948718,1.9209302325581394,586,144,Academy converter,Faith,5.6,Selective,Urban: Nearer to a major town or city,No,E14001153,Carshalton and Wallington,136621,7"
+      }
+    ]
   },
   {
     "slug": "burntwood-school-11-plus",
@@ -7840,7 +8237,8 @@
       "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=137&type=pdf",
       "checked": "2026-11-29",
       "quote": "All applicants must sit the Entrance Test at The Blue Coat School Liverpool. The test provider used by the school is CEM."
-    }
+    },
+    "stats": []
   },
   {
     "slug": "altrincham-grammar-school-for-boys-11-plus",
@@ -18110,7 +18508,7 @@
   {
     "slug": "chatham-and-clarendon-grammar-school-11-plus",
     "app_id": "eng-kent-chatham-and-clarendon-grammar-school-ramsgate",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Kent",
@@ -18186,7 +18584,108 @@
       "source": "https://www.ccgrammarschool.co.uk/assets/Documents/Admissions/Admission-Arrangements-for-2027.28-.pdf",
       "checked": "2026-11-29",
       "quote": "they will need to complete the Kent Admission Test (11+) and achieve the required standard for the student to be deemed able to cope"
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Places (admission number)",
+        "value": "180",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not Full | 180 | 503 | 121"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "503",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not Full | 180 | 503 | 121"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "121",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not Full | 180 | 503 | 121"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "School not full",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not Full | 180 | 503 | 121",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Places (admission number)",
+        "value": "180",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not full | 180 | 293 | 107"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Applications (any preference)",
+        "value": "293",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not full | 180 | 293 | 107"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Named it as first preference",
+        "value": "107",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not full | 180 | 293 | 107"
+      },
+      {
+        "entry_year": 2025,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "School not full",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not full | 180 | 293 | 107",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "Places (admission number)",
+        "value": "180",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not Full | 180 | 597 | 200"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Applications (any preference)",
+        "value": "597",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not Full | 180 | 597 | 200"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Named it as first preference",
+        "value": "200",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not Full | 180 | 597 | 200"
+      },
+      {
+        "entry_year": 2024,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "School not full",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Chatham & Clarendon Grammar School | N/A | Not Full | 180 | 597 | 200",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "cranbrook-school-11-plus",
@@ -19034,7 +19533,7 @@
   {
     "slug": "dover-grammar-school-for-girls-11-plus",
     "app_id": "eng-kent-dover-grammar-school-for-girls-dover",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Kent",
@@ -19043,9 +19542,9 @@
     "exam_route": "kent-test",
     "name": {
       "value": "Dover Grammar School for Girls",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.dggs.kent.sch.uk/368/admissions-1",
+      "checked": "2026-11-29",
+      "quote": "Dover Grammar School for Girls comes under Kent County Council School Admissions Code"
     },
     "town": {
       "value": "Dover",
@@ -19072,20 +19571,31 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "140",
+      "source": "https://democracy.kent.gov.uk/documents/s136052/26%2000015%20Appendix%20D%20-%20Proposed%20Secondary%20Arrangements%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "Oversubscription criteria for entry into Year 7 for Dover Grammar School for Girls will be applied in the following priority order: The Published Admission Number is for entry into year 7 is 140.",
+      "note": "From Kent County Council's proposed admission arrangements for 2027-28."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Girls must reach the required standard in either the Kent Test or the school's own Dover Test. Children with an EHC plan naming the school are admitted first. If there are more applicants than places, priority goes to looked after and previously looked after children, then children with a brother or sister at the school, then health and special access reasons, then children eligible for Pupil Premium (Supplementary Information Form required), then by straight-line distance from home to school.",
+      "source": "https://democracy.kent.gov.uk/documents/s136052/26%2000015%20Appendix%20D%20-%20Proposed%20Secondary%20Arrangements%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "Entry to the school is through the Kent Assessment Procedure or Dover Test",
+      "quotes": [
+        "Entry to the school is through the Kent Assessment Procedure or Dover Test",
+        "Applicants must reach the required standard in the Kent Test or Dover Test in order to decide which students should be deemed selective.",
+        "Before the application of oversubscription criteria, children with an Education, Health and Care Plan which names the school will be admitted.",
+        "2. Current Family Association - a brother or sister in the same school at the time of entry.",
+        "4. Children in receipt of Pupil Premium – A child is eligible for Pupil Premium where they have been registered for free school meals (FSM) at any point in the last 6 years.",
+        "5. Nearness of children's homes to school - we use the distance between the child’s permanent home address"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.dggs.kent.sch.uk/368/admissions-1",
+      "source": "https://www.dggs.kent.sch.uk/368/admissions-1",
+      "checked": "2026-11-29",
+      "quote": null
     },
     "notes": "",
     "stats": [
@@ -19881,7 +20391,7 @@
   {
     "slug": "homewood-school-and-sixth-form-centre-11-plus",
     "app_id": "eng-kent-homewood-school-tenterden",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Kent",
@@ -19889,10 +20399,10 @@
     },
     "exam_route": "homewood-test",
     "name": {
-      "value": "Homewood School and Sixth Form Centre",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Homewood School & Sixth Form Centre",
+      "source": "https://homewood-school.co.uk/756/admissions",
+      "checked": "2026-11-29",
+      "quote": "Admissions - Homewood School & Sixth Form Centre"
     },
     "town": {
       "value": "Tenterden",
@@ -19919,22 +20429,132 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "300",
+      "source": "https://homewoodschool.reactfiles.co.uk/uploads/document/Homewood-Open-Morning-Welcome.pdf?t=1792141162?ts=1795951057",
+      "checked": "2026-11-29",
+      "quote": "Homewood Assessment Day Planned admission number: 300",
+      "note": "20% of the Year 7 intake is selected through Homewood's own ability assessment (the Homewood Assessment Day, 5 December 2026). From the school's open morning presentation for September 2027 entry; the school's 2027 admissions policy wasn't published online when we checked."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Homewood is a wide-ability school where 20% of the intake is selected through its own ability assessment. Places are allocated in this order: the 20% selected by ability, looked after and previously looked after children, children with a brother or sister at the school when they start, then all other children by straight-line distance from home to school.",
+      "source": "https://homewoodschool.reactfiles.co.uk/uploads/document/Homewood-Open-Morning-Welcome.pdf?t=1792141162?ts=1795951057",
+      "checked": "2026-11-29",
+      "quote": "20% of the intake selected through Homewood’s ability",
+      "quotes": [
+        "20% of the intake selected through Homewood’s ability",
+        "Children in Local Authority Care / Previously in Care",
+        "Current family association (sibling attending when the",
+        "All other children by straight-line distance from home"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.homewood-school.co.uk/756/admissions",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://homewood-school.co.uk/756/admissions",
+      "source": "https://homewood-school.co.uk/756/admissions",
+      "checked": "2026-11-29",
+      "quote": null
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Places (admission number)",
+        "value": "300",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | 10.704000000000001 | Distance  | 300 | 616 | 270"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "616",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | 10.704000000000001 | Distance  | 300 | 616 | 270"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "270",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | 10.704000000000001 | Distance  | 300 | 616 | 270"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "Distance: 10.70 miles",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | 10.704000000000001 | Distance  | 300 | 616 | 270",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles. It covers every Year 7 place, not only the selective ones."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Places (admission number)",
+        "value": "360",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | N/A | Not full | 360 | 606 | 277"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Applications (any preference)",
+        "value": "606",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | N/A | Not full | 360 | 606 | 277"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Named it as first preference",
+        "value": "277",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | N/A | Not full | 360 | 606 | 277"
+      },
+      {
+        "entry_year": 2025,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "School not full",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | N/A | Not full | 360 | 606 | 277",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles. It covers every Year 7 place, not only the selective ones."
+      },
+      {
+        "entry_year": 2024,
+        "label": "Places (admission number)",
+        "value": "360",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | N/A | Not Full | 360 | 521 | 196"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Applications (any preference)",
+        "value": "521",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | N/A | Not Full | 360 | 521 | 196"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Named it as first preference",
+        "value": "196",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | N/A | Not Full | 360 | 521 | 196"
+      },
+      {
+        "entry_year": 2024,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "School not full",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Homewood School and Sixth Form Centre | N/A | Not Full | 360 | 521 | 196",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles. It covers every Year 7 place, not only the selective ones."
+      }
+    ]
   },
   {
     "slug": "invicta-grammar-school-11-plus",
@@ -20938,7 +21558,7 @@
   {
     "slug": "simon-langton-girls-grammar-school-11-plus",
     "app_id": "eng-kent-simon-langton-grammar-school-for-girls-canterbury",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Kent",
@@ -20946,10 +21566,10 @@
     },
     "exam_route": "kent-test",
     "name": {
-      "value": "Simon Langton Girls' Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Simon Langton Girls’ Grammar School",
+      "source": "https://www.langton.kent.sch.uk/admissions/year-7-admissions-information-september-2027-intake",
+      "checked": "2026-11-29",
+      "quote": "Year 7 Admissions Information - September 2027 Intake - Simon Langton Girls’ Grammar School"
     },
     "town": {
       "value": "Canterbury",
@@ -20976,20 +21596,30 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "165",
+      "source": "https://democracy.kent.gov.uk/documents/s136052/26%2000015%20Appendix%20D%20-%20Proposed%20Secondary%20Arrangements%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "Oversubscription criteria for entry into Year 7 for Simon Langton Girls’ Grammar School will be applied in the following priority order The Published Admission Number is for entry into year 7 is 165.",
+      "note": "From Kent County Council's proposed admission arrangements for 2027-28."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Girls must reach the required standard in the Kent Test. Children with an EHC plan naming the school are admitted first. If there are more applicants than places, priority goes to looked after and previously looked after children, then children with a brother or sister at the school, then health and special access reasons, then children eligible for Pupil Premium (Supplementary Information Form required), then by straight-line distance from home to school.",
+      "source": "https://democracy.kent.gov.uk/documents/s136052/26%2000015%20Appendix%20D%20-%20Proposed%20Secondary%20Arrangements%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "Oversubscription criteria for entry into Year 7 for Simon Langton Girls’ Grammar School will be applied in the following priority order",
+      "quotes": [
+        "Oversubscription criteria for entry into Year 7 for Simon Langton Girls’ Grammar School will be applied in the following priority order",
+        "Applicants must reach the required standard in the Kent Test in order to decide which students should be deemed selective.",
+        "2. Current Family Association - a brother or sister in the same school at the time of entry.",
+        "4. Children in receipt of Pupil Premium – A child is eligible for Pupil Premium where they have been registered for free school meals (FSM) at any point in the last 6 years.",
+        "5. Nearness of children's homes to school - we use the distance between the child’s permanent home address"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.langton.kent.sch.uk/admissions/year-7-admissions-information-september-2027-intake",
+      "source": "https://www.langton.kent.sch.uk/admissions/year-7-admissions-information-september-2027-intake",
+      "checked": "2026-11-29",
+      "quote": null
     },
     "notes": "",
     "stats": [
@@ -21437,9 +22067,9 @@
     "exam_route": "archbishops-school-canterbury-entrance-test",
     "name": {
       "value": "The Archbishop's School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://archbishop.reactfiles.co.uk/uploads/document/Admissions-Policy-2027.pdf?t=1781777788",
+      "checked": "2026-11-29",
+      "quote": "Guided by our original Christian foundation and our distinctive Christian vision, The Archbishop's School community offers a warm welcome to everyone"
     },
     "town": {
       "value": "Canterbury",
@@ -21466,22 +22096,133 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "120",
+      "source": "https://archbishop.reactfiles.co.uk/uploads/document/Admissions-Policy-2027.pdf?t=1781777788",
+      "checked": "2026-11-29",
+      "quote": "The school has an agreed admission number of 120 students for entry in Year 7."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children with an EHC plan naming the school are admitted first, and if the school is not oversubscribed everyone is offered a place. Otherwise priority goes to looked after and previously looked after children, then siblings at the school, then children from Anglican families or churches in Churches Together in England, then health and special access reasons, then children of staff, then distance from home to school. All applicants should also complete the school's Supplementary Information Form.",
+      "source": "https://archbishop.reactfiles.co.uk/uploads/document/Admissions-Policy-2027.pdf?t=1781777788",
+      "checked": "2026-11-29",
+      "quote": "If the school is not oversubscribed, all applicants will be offered a place.",
+      "quotes": [
+        "If the school is not oversubscribed, all applicants will be offered a place.",
+        "Category A: Highest priority will be given to looked after children and all previously looked after children who apply for a place at the school.",
+        "Category B: Current Family Association: Priority will next be given to children with siblings at the school.",
+        "Category C: Children from Anglican families or churches belonging to Churches Together in England:",
+        "Category E: Children of Staff: Priority will next be given to children of a permanent member of staff",
+        "Category F: Nearness of children's homes to school: We use the distance between the child’s"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.archbishops.kent.sch.uk/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.archbishops-school.co.uk/505/admissions",
+      "source": "https://www.archbishops-school.co.uk/505/admissions",
+      "checked": "2026-11-29",
+      "quote": null
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Places (admission number)",
+        "value": "140",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Full on Local Authority Allocations  | 140 | 281 | 64"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "281",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Full on Local Authority Allocations  | 140 | 281 | 64"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "64",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Full on Local Authority Allocations  | 140 | 281 | 64"
+      },
+      {
+        "entry_year": 2026,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "Full on Local Authority Allocations",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Full on Local Authority Allocations  | 140 | 281 | 64",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Places (admission number)",
+        "value": "140",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Full on Local Authority Allocations | 140 | 305 | 70"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Applications (any preference)",
+        "value": "305",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Full on Local Authority Allocations | 140 | 305 | 70"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Named it as first preference",
+        "value": "70",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Full on Local Authority Allocations | 140 | 305 | 70"
+      },
+      {
+        "entry_year": 2025,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "Full on Local Authority Allocations",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Full on Local Authority Allocations | 140 | 305 | 70",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles."
+      },
+      {
+        "entry_year": 2024,
+        "label": "Places (admission number)",
+        "value": "140",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Not Full | 140 | 216 | 51"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Applications (any preference)",
+        "value": "216",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Not Full | 140 | 216 | 51"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Named it as first preference",
+        "value": "51",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Not Full | 140 | 216 | 51"
+      },
+      {
+        "entry_year": 2024,
+        "label": "How the last place was decided (Kent's wording)",
+        "value": "School not full",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Archbishop's School | N/A | Not Full | 140 | 216 | 51",
+        "note": "Kent County Council's admissions data for national offer day. 'School not full' means every applicant who named the school and qualified could be offered a place. Distances are straight-line miles."
+      }
+    ]
   },
   {
     "slug": "the-folkestone-school-for-girls-11-plus",
@@ -22527,7 +23268,7 @@
   {
     "slug": "tunbridge-wells-grammar-school-for-boys-11-plus",
     "app_id": "eng-kent-tunbridge-wells-grammar-school-for-boys-tunbridge-wells",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Kent",
@@ -22536,9 +23277,9 @@
     "exam_route": "kent-test",
     "name": {
       "value": "Tunbridge Wells Grammar School for Boys",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.twgsb.org.uk/join-us/student-admissions/year-7-admissions",
+      "checked": "2026-11-29",
+      "quote": "As a grammar school, Tunbridge Wells Grammar School for Boys can only consider applicants who have been assessed as suitable for selective education"
     },
     "town": {
       "value": "Tunbridge Wells",
@@ -22565,20 +23306,31 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "300",
+      "source": "https://democracy.kent.gov.uk/documents/s136052/26%2000015%20Appendix%20D%20-%20Proposed%20Secondary%20Arrangements%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "Oversubscription criteria for Entry into Year 7 for Tunbridge Wells Grammar School for Boys will be applied in the following priority order: The Published Admission Number is for entry into year 7 is 300.",
+      "note": "The 300 places are split between the two campuses: 210 at Tunbridge Wells and 90 at Sevenoaks, but parents cannot choose a campus on the application form. From Kent County Council's proposed admission arrangements for 2027-28."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys must reach the required standard in the Kent Test. Children with an EHC plan naming the school are admitted first. If oversubscribed, priority goes to looked after and previously looked after children, then brothers of current pupils, then health and special access reasons, then children living within 3 miles of the school, then children living in the named parishes, then all others by distance. Within any oversubscribed criterion, children on Pupil Premium who return the Supplementary Information Form come first, then distance.",
+      "source": "https://democracy.kent.gov.uk/documents/s136052/26%2000015%20Appendix%20D%20-%20Proposed%20Secondary%20Arrangements%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "Applicants must reach the required standard in the Kent Test in order to decide which students should be deemed selective.",
+      "quotes": [
+        "Applicants must reach the required standard in the Kent Test in order to decide which students should be deemed selective.",
+        "priority will be given initially to children in receipt of pupil premium* who have completed and returned the attached Supplementary Information Form and then on the basis of distance",
+        "2. Current family association – a brother or sister attending the school when the child starts.",
+        "4. Children who live within a 3 mile radius of the school",
+        "5. Children who live in the named parishes below",
+        "6. Nearness of all other children's homes to school"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.twgsb.org.uk/join-us/student-admissions/year-7-admissions",
+      "source": "https://www.twgsb.org.uk/join-us/student-admissions/year-7-admissions",
+      "checked": "2026-11-29",
+      "quote": null
     },
     "notes": "",
     "stats": [
@@ -23838,7 +24590,7 @@
   {
     "slug": "kendrick-school-11-plus",
     "app_id": "eng-reading-kendrick-girls-grammar-school-reading",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Reading",
@@ -23910,6 +24662,46 @@
         "source": "https://brighterfuturesforchildren.org/wp-content/uploads/2025/03/Secondary-Places-2025-Table.pdf",
         "checked": "2026-11-29",
         "quote": "Kendrick School Admission Number 128. The school’s oversubscription criteria are on page 56"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Sat the test",
+        "value": "704",
+        "source": "https://www.kendrick.reading.sch.uk/_site/data/files/users/admissions/2026/0380340C3D620D49E62FB160A101B893.pdf",
+        "checked": "2026-11-29",
+        "quote": "Q5 How many candidates sat the entrance test for Kendrick School for entry in September 2026? A 704 candidates."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Reached the qualifying score (99.00), categories 3-5",
+        "value": "347",
+        "source": "https://www.kendrick.reading.sch.uk/_site/data/files/users/admissions/2026/0380340C3D620D49E62FB160A101B893.pdf",
+        "checked": "2026-11-29",
+        "quote": "For 2026 entry, how many candidates who took the test achieved Kendrick School’s qualifying score (99.00) or above from Categories 3-5? A 347 candidates"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Reached the lower qualifying score (94.00), categories 1-2",
+        "value": "17",
+        "source": "https://www.kendrick.reading.sch.uk/_site/data/files/users/admissions/2026/0380340C3D620D49E62FB160A101B893.pdf",
+        "checked": "2026-11-29",
+        "quote": "achieved the lower qualifying score (94.00) or above? A 17 candidates"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Sat the test",
+        "value": "774",
+        "source": "https://kendrick.reading.sch.uk/_site/data/files/users/admissions/2025/results/7695474F75961DA09FB71966322B078D.pdf",
+        "checked": "2026-11-29",
+        "quote": "Q6 How many candidates sat the entrance test for Kendrick School for entry in September 2025? A 774 candidates."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Reached the qualifying score (100.00), categories 3-5",
+        "value": "325",
+        "source": "https://kendrick.reading.sch.uk/_site/data/files/users/admissions/2025/results/7695474F75961DA09FB71966322B078D.pdf",
+        "checked": "2026-11-29",
+        "quote": "For 2025 entry, how many candidates who took the test achieved Kendrick School’s qualifying score (100.00) or above from Categories 3-5? A 325 candidates"
       }
     ],
     "qualifying_score": {
@@ -23928,7 +24720,7 @@
   {
     "slug": "reading-girls-school-11-plus",
     "app_id": "eng-reading-reading-girls-school",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Reading",
@@ -24007,6 +24799,22 @@
         "source": "https://brighterfuturesforchildren.org/wp-content/uploads/2025/03/Secondary-Places-2025-Table.pdf",
         "checked": "2026-11-29",
         "quote": "did not receive more applications than the published admissions number and therefore oversubscription criteria were not applied. Places available on national offer day 3 Reading School"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Not oversubscribed: places left on offer day",
+        "value": "23",
+        "source": "https://brighterfuturesforchildren.org/wp-content/uploads/2024/08/Secondary-Admissions-Guide-2027-28-FINAL-compressed.pdf",
+        "checked": "2026-11-29",
+        "quote": "Reading Girls School - Admission number 180, including 42 selective places The school did not receive more applications than the published admissions number and therefore no over subscription criteria was used Places available on National Offer Day 23"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Not oversubscribed: places left on offer day",
+        "value": "3",
+        "source": "https://brighterfuturesforchildren.org/wp-content/uploads/2024/08/Secondary-Admissions-Guide-2027-28-FINAL-compressed.pdf",
+        "checked": "2026-11-29",
+        "quote": "Reading Girls School - Admission number 180, including 42 selective places The school did not receive more applications than the published admissions number and therefore no over subscription criteria was used Places available on National Offer Day 3"
       }
     ],
     "test_name": {
@@ -24444,9 +25252,10 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "150",
+      "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+      "checked": "2026-11-29",
+      "quote": "Langley Road, Slough, SL3 7AF 01753 527020 Voluntary aided 4700 150 808 1,178 Page 32 Yes"
     },
     "eligibility": {
       "value": null,
@@ -24500,6 +25309,30 @@
         "source": "https://s3-eu-west-1.amazonaws.com/sh22-herschel-slough-sch-uk/media/downloads/112026entry2026statisticssummaryfinal.pdf",
         "checked": "2026-11-29",
         "quote": "Grammar Voluntary 150 1025 704 8, scoring 113 and above, living School aided with a 15.093-mile radius of the school."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Offers made on national offer day",
+        "value": "150",
+        "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+        "checked": "2026-11-29",
+        "quote": "St Bernard's Catholic Grammar School 150 150 68 35 36 6 4 1 - 1,026"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "68",
+        "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+        "checked": "2026-11-29",
+        "quote": "St Bernard's Catholic Grammar School 150 150 68 35 36 6 4 1 - 1,026"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Preferences (any rank)",
+        "value": "1,026",
+        "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+        "checked": "2026-11-29",
+        "quote": "St Bernard's Catholic Grammar School 150 150 68 35 36 6 4 1 - 1,026"
       }
     ],
     "qualifying_score": {
@@ -24527,9 +25360,9 @@
     "exam_route": "slough-consortium-of-grammar-schools",
     "name": {
       "value": "Upton Court Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+      "checked": "2026-11-29",
+      "quote": "Upton Court Grammar School Lascelles Road, Slough, SL3 01753 522892 Academy 5408 165 826 1,155 Page 32 No"
     },
     "town": {
       "value": "Slough",
@@ -24556,9 +25389,10 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "165",
+      "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+      "checked": "2026-11-29",
+      "quote": "Upton Court Grammar School Lascelles Road, Slough, SL3 01753 522892 Academy 5408 165 826 1,155 Page 32 No"
     },
     "eligibility": {
       "value": null,
@@ -24620,6 +25454,30 @@
         "source": "https://s3-eu-west-1.amazonaws.com/sh22-herschel-slough-sch-uk/media/downloads/112026entry2026statisticssummaryfinal.pdf",
         "checked": "2026-11-29",
         "quote": "1–4. On the Rank Score criteria Upton Court down to score of 121, with a Academy 165 1274 992 maximum distance of 8.768 miles. Grammar School On the Distance criteria eligible children living within 1.263 miles."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Offers made on national offer day",
+        "value": "165",
+        "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+        "checked": "2026-11-29",
+        "quote": "Upton Court Grammar School 165 165 84 50 16 9 5 1 - 1,274"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "84",
+        "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+        "checked": "2026-11-29",
+        "quote": "Upton Court Grammar School 165 165 84 50 16 9 5 1 - 1,274"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Preferences (any rank)",
+        "value": "1,274",
+        "source": "https://www.slough.gov.uk/downloads/file/4850/secondary-schools-admissions-booklet-2027-28",
+        "checked": "2026-11-29",
+        "quote": "Upton Court Grammar School 165 165 84 50 16 9 5 1 - 1,274"
       }
     ]
   },
@@ -24731,7 +25589,7 @@
   {
     "slug": "bournemouth-school-11-plus",
     "app_id": "eng-bournemouth-bournemouth-school-bournemouth",
-    "publish": false,
+    "publish": true,
     "region": "South West England",
     "area": {
       "name": "Bournemouth, Christchurch and Poole",
@@ -24740,9 +25598,9 @@
     "exam_route": "dorset-grammar-schools-consortium",
     "name": {
       "value": "Bournemouth School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.bournemouth-school.org/admissions-2/joining-year-7-in-september/",
+      "checked": "2026-11-29",
+      "quote": "Joining Year 7 in September - Bournemouth School"
     },
     "town": {
       "value": "Bournemouth",
@@ -24769,20 +25627,29 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://www.bournemouth-school.org/wp-content/uploads/2026/07/Prospectus-Y7-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Students must pass our entrance tests to join the school. There are 180 places available in Year 7."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys must sit the school's entrance tests and be found 'eligible'; being eligible does not guarantee a place. Eligible applicants are ranked: looked after or previously looked after children by total score, then boys eligible for the Pupil Premium Grant by score, then remaining applicants from the school's priority area by score, then all other applicants by score. The local authority allocates places from this ranking and parental preference.",
+      "source": "https://www.bournemouth-school.org/wp-content/uploads/2026/07/Open-Evening.pdf",
+      "checked": "2026-11-29",
+      "quote": "Being “eligible” does not guarantee that your son will be offered a place as we are usually oversubscribed",
+      "quotes": [
+        "Being “eligible” does not guarantee that your son will be offered a place as we are usually oversubscribed",
+        "Looked after children or previously looked after children in order of total score",
+        "Applicants eligible for the Pupil Premium Grant in order of total score",
+        "Remaining applicants from the School’s “priority area” in order of total score",
+        "Remaining applicants in order of total score"
+      ]
     },
     "official_admissions_url": {
       "value": "https://www.bournemouth-school.org/admissions-2/joining-year-7-in-september/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.bournemouth-school.org/admissions-2/joining-year-7-in-september/",
+      "checked": "2026-11-29",
+      "quote": null
     },
     "notes": "",
     "stats": [
@@ -24841,6 +25708,14 @@
         "source": "https://www.bcpcouncil.gov.uk/Assets/Schools-and-learning/School-admissions/Allocation-summary-sheet-for-BCP-schools-September-2026.pdf",
         "checked": "2026-11-29",
         "quote": "v. Out-of-area 62 3 46 13"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Sat the test",
+        "value": "453",
+        "source": "https://www.bournemouth-school.org/wp-content/uploads/2026/07/Open-Evening.pdf",
+        "checked": "2026-11-29",
+        "quote": "453 boys sat the 11+ test at our school"
       }
     ]
   },
@@ -25480,7 +26355,25 @@
       "source": "https://colytongrammar.reactfiles.co.uk/uploads/key_information/Year-7-Admissions-Policy-2027-28-1.pdf?t=1772807382?ts=1795920584",
       "checked": "2026-11-29",
       "quote": "An online registration form must be completed via Applicaa to enable the child to sit the 11+ selection test."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2025,
+        "label": "Places offered",
+        "value": "160",
+        "source": "https://www.devon.gov.uk/schools/school/colyton-grammar-school/",
+        "checked": "2026-11-29",
+        "quote": "Places offered for admission in September 2025 160 September 2024 160"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Places offered",
+        "value": "160",
+        "source": "https://www.devon.gov.uk/schools/school/colyton-grammar-school/",
+        "checked": "2026-11-29",
+        "quote": "Places offered for admission in September 2025 160 September 2024 160"
+      }
+    ]
   },
   {
     "slug": "denmark-road-high-school-11-plus",
@@ -26325,7 +27218,7 @@
   {
     "slug": "devonport-high-school-for-boys-11-plus",
     "app_id": "eng-plymouth-devonport-high-school-for-boys-plymouth",
-    "publish": false,
+    "publish": true,
     "region": "South West England",
     "area": {
       "name": "Plymouth",
@@ -26409,12 +27302,39 @@
       "source": "https://drive.google.com/file/d/1VR0SiF5w6mdq6gm7SW3EMpMRSuiCdJDr/view",
       "checked": "2026-11-29",
       "quote": "Devonport High School for Boys uses papers designed by an external assessment authority in English and Maths. Candidates will also take an internally set English paper (testing composition skills)."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "261",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000009,South West,879,E06000026,Plymouth,Secondary,8795406,z,3,Devonport High School for Boys,208,208,208,0,0,261,234,20,6,1.125,1.125,81,69,Academy converter,No religious character,7.7,Selective,Urban: Nearer to a major town or city,No,E14001427,Plymouth Sutton and Devonport,136496,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "234",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000009,South West,879,E06000026,Plymouth,Secondary,8795406,z,3,Devonport High School for Boys,208,208,208,0,0,261,234,20,6,1.125,1.125,81,69,Academy converter,No religious character,7.7,Selective,Urban: Nearer to a major town or city,No,E14001427,Plymouth Sutton and Devonport,136496,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "208",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000009,South West,879,E06000026,Plymouth,Secondary,8795406,z,3,Devonport High School for Boys,208,208,208,0,0,261,234,20,6,1.125,1.125,81,69,Academy converter,No religious character,7.7,Selective,Urban: Nearer to a major town or city,No,E14001427,Plymouth Sutton and Devonport,136496,7"
+      }
+    ]
   },
   {
     "slug": "devonport-high-school-for-girls-11-plus",
     "app_id": "eng-plymouth-devonport-high-school-for-girls-plymouth",
-    "publish": false,
+    "publish": true,
     "region": "South West England",
     "area": {
       "name": "Plymouth",
@@ -26488,7 +27408,25 @@
       "source": "https://www.dhsg.co.uk/attachments/download.asp?file=427&type=pdf",
       "checked": "2026-11-29",
       "quote": "The prescribed arrangements involve candidates’ participation in the 11-plus examination."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Places allocated (1st round, 1 March 2026)",
+        "value": "160",
+        "source": "https://www.plymouth.gov.uk/school-admissions-parents-guide",
+        "checked": "2026-11-29",
+        "quote": "4152 Devonport High School for Girls 158 160 3 N/A"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Lowest admission criterion allocated",
+        "value": "Criterion 3",
+        "source": "https://www.plymouth.gov.uk/school-admissions-parents-guide",
+        "checked": "2026-11-29",
+        "quote": "4152 Devonport High School for Girls 158 160 3 N/A"
+      }
+    ]
   },
   {
     "slug": "plymouth-high-school-for-girls-11-plus",
@@ -27097,7 +28035,7 @@
   {
     "slug": "bishop-wordsworths-church-of-england-grammar-school-11-plus",
     "app_id": "eng-wiltshire-bishop-wordsworth-s-school-salisbury",
-    "publish": false,
+    "publish": true,
     "region": "South West England",
     "area": {
       "name": "South West England",
@@ -27171,7 +28109,34 @@
       "source": "https://www.bishopwordsworths.org.uk/attachments/download.asp?file=316&type=pdf",
       "checked": "2026-11-29",
       "quote": "The School uses examination papers set by GL Assessment. The test is a verbal skills paper and a mathematics and non-verbal reasoning paper."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "249",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000009,South West,865,E06000054,Wiltshire,Secondary,8655413,z,3,Bishop Wordsworth's Church of England Grammar School,157,157,157,0,0,249,213,22,12,1.356687898089172,1.356687898089172,108,65,Academy converter,Faith,4.1,Selective,Urban: Further from a major town or city,No,E14001460,Salisbury,136500,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "213",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000009,South West,865,E06000054,Wiltshire,Secondary,8655413,z,3,Bishop Wordsworth's Church of England Grammar School,157,157,157,0,0,249,213,22,12,1.356687898089172,1.356687898089172,108,65,Academy converter,Faith,4.1,Selective,Urban: Further from a major town or city,No,E14001460,Salisbury,136500,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "157",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000009,South West,865,E06000054,Wiltshire,Secondary,8655413,z,3,Bishop Wordsworth's Church of England Grammar School,157,157,157,0,0,249,213,22,12,1.356687898089172,1.356687898089172,108,65,Academy converter,Faith,4.1,Selective,Urban: Further from a major town or city,No,E14001460,Salisbury,136500,7"
+      }
+    ]
   },
   {
     "slug": "south-wilts-grammar-school-11-plus",
@@ -27266,7 +28231,7 @@
   {
     "slug": "bishop-veseys-grammar-school-11-plus",
     "app_id": "eng-birmingham-bishop-vesey-s-grammar-school-sutton-coldfield",
-    "publish": false,
+    "publish": true,
     "region": "West Midlands",
     "area": {
       "name": "Birmingham",
@@ -27275,9 +28240,9 @@
     "exam_route": "west-midlands-grammar-schools-consortium",
     "name": {
       "value": "Bishop Vesey's Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.birmingham.gov.uk/download/downloads/id/31042/bishop_veseys_grammar_school_-_proposed_admissions_arrangements.pdf",
+      "checked": "2026-11-29",
+      "quote": "School name Bishop Vesey's Grammar School School address Lichfield Road, Sutton Coldfield, West Midlands, B74 2NH"
     },
     "town": {
       "value": "Sutton Coldfield",
@@ -27304,20 +28269,31 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "192",
+      "source": "https://www.birmingham.gov.uk/download/downloads/id/31042/bishop_veseys_grammar_school_-_proposed_admissions_arrangements.pdf",
+      "checked": "2026-11-29",
+      "quote": "Tel no: 0121 250 5400 Admission Number 192 Admissions Criteria Bishop Vesey’s Grammar School is an Academy",
+      "note": "Up to 38 places go to boys attracting the Pupil Premium who reach the qualifying score, filled from Zone 1 first, then Zones 2 and 3. From the school's proposed admission arrangements for 2027, published by Birmingham City Council."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys born between 1 September 2015 and 31 August 2016 sit the entrance test and must reach the qualifying score. Places then go to looked-after and previously looked-after children, then up to 38 Pupil Premium boys, then other qualifying boys in Zone 1 (within 12 miles) in score order, then Zone 2 (12 to 20 miles), then Zone 3 (beyond 20 miles).",
+      "source": "https://www.birmingham.gov.uk/download/downloads/id/31042/bishop_veseys_grammar_school_-_proposed_admissions_arrangements.pdf",
+      "checked": "2026-11-29",
+      "quote": "Boys born between 1 September 2015 and 31 August 2016 are eligible to apply for admission in Year 7 in September 2027.",
+      "quotes": [
+        "Boys born between 1 September 2015 and 31 August 2016 are eligible to apply for admission in Year 7 in September 2027.",
+        "Priority for admission is given to pupils meeting the qualifying score, who live within Zone 1. Zone 1 is determined as a straight-line measurement of up to 12 miles",
+        "Looked After Children/Previously Looked After Children/ Internationally Adopted Previously Looked After Children who achieve the qualifying score by rank order of standardised score",
+        "Children, living in Zone 1, attracting the Pupil Premium who achieve the qualifying score by rank order of standardised score but limited to no more than 38 pupils in this category.",
+        "Other children who achieve the qualifying score by rank order of standardised score living in Zone 2, which is determined as a straight-line measurement of between 12 miles and 20 miles",
+        "If we have not allocated all places to pupils resident in Zone 1 or 2, we will offer places to pupils resident in Zone 3"
+      ]
     },
     "official_admissions_url": {
-      "value": "https://westmidlandsgrammarschools.co.uk/the-entrance-test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://bvgs.co.uk/year-7-admissions/",
+      "source": "https://bvgs.co.uk/year-7-admissions/",
+      "checked": "2026-11-29",
+      "quote": null
     },
     "notes": "",
     "stats": [
@@ -28368,7 +29344,7 @@
   {
     "slug": "old-swinford-hospital-11-plus",
     "app_id": "eng-dudley-old-swinford-hospital",
-    "publish": false,
+    "publish": true,
     "region": "West Midlands",
     "area": {
       "name": "West Midlands",
@@ -28443,12 +29419,49 @@
       "source": "https://www.oshsch.com/_site/data/files/files/admissions/Admissions%20Policy%202027%20varied.pdf",
       "checked": "2026-11-29",
       "quote": "Forty-eight flexi-boarder places (twenty-four each for boys/girls) in Year 7 will be awarded on the basis of academic ability as determined by an assessment test taken in the Michaelmas Term"
-    }
+    },
+    "open_events": [
+      {
+        "event": "open_day",
+        "label": "Open morning",
+        "value": "2026-09-19",
+        "source": "https://www.dudley.gov.uk/media/tbrah4x0/open-evenings-for-2027.pdf",
+        "checked": "2026-11-29",
+        "quote": "Old Swinford Hospital Saturday 19 September 9:30 – 12:00 Saturday 19 September"
+      }
+    ],
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "400",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000005,West Midlands,332,E08000027,Dudley,Secondary,3325400,z,6,Old Swinford Hospital,167,167,153,8,4,400,230,78,48,1.5032679738562091,1.377245508982036,188,84,Voluntary aided school,Faith,5.7,Non-selective,Urban: Nearer to a major town or city,No,E14001524,Stourbridge,103870,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "230",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000005,West Midlands,332,E08000027,Dudley,Secondary,3325400,z,6,Old Swinford Hospital,167,167,153,8,4,400,230,78,48,1.5032679738562091,1.377245508982036,188,84,Voluntary aided school,Faith,5.7,Non-selective,Urban: Nearer to a major town or city,No,E14001524,Stourbridge,103870,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "167",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000005,West Midlands,332,E08000027,Dudley,Secondary,3325400,z,6,Old Swinford Hospital,167,167,153,8,4,400,230,78,48,1.5032679738562091,1.377245508982036,188,84,Voluntary aided school,Faith,5.7,Non-selective,Urban: Nearer to a major town or city,No,E14001524,Stourbridge,103870,7"
+      }
+    ]
   },
   {
     "slug": "st-josephs-college-11-plus",
     "app_id": "eng-stoke-on-trent-st-joseph-s-college-stoke-on-trent",
-    "publish": false,
+    "publish": true,
     "region": "West Midlands",
     "area": {
       "name": "West Midlands",
@@ -28522,7 +29535,33 @@
       "source": "https://www.stjosephstrentvale.com/admissions/",
       "checked": "2026-11-29",
       "quote": "The test comprises of 2 papers. Verbal and Non-Verbal reasoning. The test is multiple choice and standardised."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2025,
+        "label": "First preferences",
+        "value": "271",
+        "source": "https://www.stoke.gov.uk/download/downloads/id/2818/secondary_school_allocated_places_september_2025.pdf",
+        "checked": "2026-11-29",
+        "quote": "St Joseph’s Catholic Criterion 4 College 18.473 miles 150 150 271 101 78 145 5 N/A 150"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Total places allocated",
+        "value": "150",
+        "source": "https://www.stoke.gov.uk/download/downloads/id/2818/secondary_school_allocated_places_september_2025.pdf",
+        "checked": "2026-11-29",
+        "quote": "St Joseph’s Catholic Criterion 4 College 18.473 miles 150 150 271 101 78 145 5 N/A 150"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Last place offered",
+        "value": "Catholic criterion 4, 18.473 miles",
+        "source": "https://www.stoke.gov.uk/download/downloads/id/2818/secondary_school_allocated_places_september_2025.pdf",
+        "checked": "2026-11-29",
+        "quote": "St Joseph’s Catholic Criterion 4 College 18.473 miles 150 150 271 101 78 145 5 N/A 150"
+      }
+    ]
   },
   {
     "slug": "haberdashers-adams-11-plus",
@@ -28860,7 +29899,7 @@
   {
     "slug": "queen-marys-grammar-school-11-plus",
     "app_id": "eng-walsall-queen-mary-s-grammar-school-walsall",
-    "publish": false,
+    "publish": true,
     "region": "West Midlands",
     "area": {
       "name": "West Midlands",
@@ -28934,12 +29973,38 @@
       "source": "https://www.qmgs.walsall.sch.uk/docs/admissions/Year_7/2026_feb_QMGS_Admission_Arrangements_27_28.pdf",
       "checked": "2026-11-29",
       "quote": "The School is part of a West Midlands wide consortium of Grammar Schools, which will all hold the Test within a designated testing window"
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Total preferences received (on-time)",
+        "value": "809",
+        "source": "https://go.walsall.gov.uk/sites/default/files/2026-02/Breakdown%20of%20School%20Place%20Offers%20-%20Secondary%20Admissions%202026.pdf",
+        "checked": "2026-11-29",
+        "quote": "Queen Mary's Grammar School 5404 180* 1 n/a 180 809 370 244 90 105 136 35 7 2 n/a"
+      },
+      {
+        "entry_year": 2026,
+        "label": "First preferences (on-time)",
+        "value": "370",
+        "source": "https://go.walsall.gov.uk/sites/default/files/2026-02/Breakdown%20of%20School%20Place%20Offers%20-%20Secondary%20Admissions%202026.pdf",
+        "checked": "2026-11-29",
+        "quote": "Queen Mary's Grammar School 5404 180* 1 n/a 180 809 370 244 90 105 136 35 7 2 n/a"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Offers made (on-time)",
+        "value": "180",
+        "source": "https://go.walsall.gov.uk/sites/default/files/2026-02/Breakdown%20of%20School%20Place%20Offers%20-%20Secondary%20Admissions%202026.pdf",
+        "checked": "2026-11-29",
+        "quote": "Queen Mary's Grammar School 5404 180* 1 n/a 180 809 370 244 90 105 136 35 7 2 n/a"
+      }
+    ]
   },
   {
     "slug": "queen-marys-high-school-11-plus",
     "app_id": "eng-walsall-queen-mary-s-high-school-walsall",
-    "publish": false,
+    "publish": true,
     "region": "West Midlands",
     "area": {
       "name": "West Midlands",
@@ -29013,7 +30078,43 @@
       "source": "https://www.qmhs.org.uk/docs/QMHS__27_28_Revised_for_Consultation.pdf",
       "checked": "2026-11-29",
       "quote": "The School is part of a West Midlands wide consortium of Grammar Schools, which will all hold the Test within a designated testing window"
-    }
+    },
+    "open_events": [
+      {
+        "event": "open_day",
+        "label": "Open evening",
+        "value": "2026-09-22",
+        "source": "https://www.qmhs.org.uk/Open-Events/",
+        "checked": "2026-11-29",
+        "quote": "Revised Open Evening 2026 Come along to our Open Evening on Tuesday 22nd September. See above for details, no booking needed!"
+      }
+    ],
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Total preferences received (on-time)",
+        "value": "854",
+        "source": "https://go.walsall.gov.uk/sites/default/files/2026-02/Breakdown%20of%20School%20Place%20Offers%20-%20Secondary%20Admissions%202026.pdf",
+        "checked": "2026-11-29",
+        "quote": "Queen Mary's High School 5405 150* n/a 150 854 264 264 172 154 96 37 9 8 n/a"
+      },
+      {
+        "entry_year": 2026,
+        "label": "First preferences (on-time)",
+        "value": "264",
+        "source": "https://go.walsall.gov.uk/sites/default/files/2026-02/Breakdown%20of%20School%20Place%20Offers%20-%20Secondary%20Admissions%202026.pdf",
+        "checked": "2026-11-29",
+        "quote": "Queen Mary's High School 5405 150* n/a 150 854 264 264 172 154 96 37 9 8 n/a"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Offers made (on-time)",
+        "value": "150",
+        "source": "https://go.walsall.gov.uk/sites/default/files/2026-02/Breakdown%20of%20School%20Place%20Offers%20-%20Secondary%20Admissions%202026.pdf",
+        "checked": "2026-11-29",
+        "quote": "Queen Mary's High School 5405 150* n/a 150 854 264 264 172 154 96 37 9 8 n/a"
+      }
+    ]
   },
   {
     "slug": "alcester-grammar-school-11-plus",
@@ -29851,12 +30952,57 @@
       "checked": "2026-11-29",
       "quote": null
     },
-    "notes": ""
+    "notes": "",
+    "open_events": [
+      {
+        "event": "open_day",
+        "label": "Open morning",
+        "value": "2026-10-19",
+        "source": "https://www.wghs.org.uk/openevents",
+        "checked": "2026-11-29",
+        "quote": "Open Morning - Monday 19 October 2026, 10.45-12noon"
+      },
+      {
+        "event": "open_day",
+        "label": "Open afternoon",
+        "value": "2026-10-20",
+        "source": "https://www.wghs.org.uk/openevents",
+        "checked": "2026-11-29",
+        "quote": "Open Afternoon - Tuesday 20 October 2026, 2.15-3.30pm"
+      }
+    ],
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "731",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000005,West Midlands,336,E08000031,Wolverhampton,Secondary,3365400,z,5,Wolverhampton Girls' High School,193,193,148,25,12,731,334,172,92,2.2567567567567566,1.7305699481865284,421,107,Academy converter,No religious character,14.6,Selective,Urban: Nearer to a major town or city,No,E14001596,Wolverhampton West,140798,7",
+        "note": "Department for Education school-level applications and offers data for September 2026 entry."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "334",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000005,West Midlands,336,E08000031,Wolverhampton,Secondary,3365400,z,5,Wolverhampton Girls' High School,193,193,148,25,12,731,334,172,92,2.2567567567567566,1.7305699481865284,421,107,Academy converter,No religious character,14.6,Selective,Urban: Nearer to a major town or city,No,E14001596,Wolverhampton West,140798,7"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places offered on national offer day",
+        "value": "193",
+        "source": "https://content.explore-education-statistics.service.gov.uk/api/releases/0bf4f9cf-721d-44e3-8473-266c87e17e00/files/42d0d4e4-9604-413a-8275-00b829ffbdcb",
+        "checked": "2026-11-29",
+        "quote": "202627,Academic year,School,E92000001,England,E12000005,West Midlands,336,E08000031,Wolverhampton,Secondary,3365400,z,5,Wolverhampton Girls' High School,193,193,148,25,12,731,334,172,92,2.2567567567567566,1.7305699481865284,421,107,Academy converter,No religious character,14.6,Selective,Urban: Nearer to a major town or city,No,E14001596,Wolverhampton West,140798,7"
+      }
+    ]
   },
   {
     "slug": "north-halifax-grammar-school-11-plus",
     "app_id": "eng-calderdale-north-halifax-grammar-school-halifax",
-    "publish": false,
+    "publish": true,
     "region": "Yorkshire and the Humber",
     "area": {
       "name": "Yorkshire and the Humber",
@@ -29940,12 +31086,62 @@
       "source": "https://www.nhgs.co.uk/admissions/school-admissions",
       "checked": "2026-11-29",
       "quote": "Students wishing to join the school in Year 7 are required to sit the joint North Halifax Grammar School/ Crossley Heath School admissions tests"
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "First preferences (on-time)",
+        "value": "240",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/127/Secondary%20Preferences-Allocations%20by%20School%202026.csv",
+        "checked": "2026-11-29",
+        "quote": "The Halifax Academy,210,166,48,22,17,11,166,210 The North Halifax Grammar School,180,240,288,108,23,16,151,180"
+      },
+      {
+        "entry_year": 2026,
+        "label": "First-preference offers (on-time)",
+        "value": "151",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/127/Secondary%20Preferences-Allocations%20by%20School%202026.csv",
+        "checked": "2026-11-29",
+        "quote": "The Halifax Academy,210,166,48,22,17,11,166,210 The North Halifax Grammar School,180,240,288,108,23,16,151,180"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places allocated",
+        "value": "180",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/127/Secondary%20Preferences-Allocations%20by%20School%202026.csv",
+        "checked": "2026-11-29",
+        "quote": "The Halifax Academy,210,166,48,22,17,11,166,210 The North Halifax Grammar School,180,240,288,108,23,16,151,180"
+      },
+      {
+        "entry_year": 2025,
+        "label": "First preferences (on-time)",
+        "value": "208",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/rrs/Secondary%20Preferences-Allocations%20by%20School%202025.csv",
+        "checked": "2026-11-29",
+        "quote": "The Halifax Academy,210,238,48,30,13,9,200,210 The North Halifax Grammar School,180,208,287,105,33,20,152,180"
+      },
+      {
+        "entry_year": 2025,
+        "label": "First-preference offers (on-time)",
+        "value": "152",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/rrs/Secondary%20Preferences-Allocations%20by%20School%202025.csv",
+        "checked": "2026-11-29",
+        "quote": "The Halifax Academy,210,238,48,30,13,9,200,210 The North Halifax Grammar School,180,208,287,105,33,20,152,180"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Places allocated",
+        "value": "180",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/rrs/Secondary%20Preferences-Allocations%20by%20School%202025.csv",
+        "checked": "2026-11-29",
+        "quote": "The Halifax Academy,210,238,48,30,13,9,200,210 The North Halifax Grammar School,180,208,287,105,33,20,152,180"
+      }
+    ]
   },
   {
     "slug": "the-crossley-heath-school-11-plus",
     "app_id": "eng-calderdale-the-crossley-heath-school-halifax",
-    "publish": false,
+    "publish": true,
     "region": "Yorkshire and the Humber",
     "area": {
       "name": "Yorkshire and the Humber",
@@ -30018,7 +31214,57 @@
       "source": "https://www.crossleyheath.org.uk/school-information/admissions",
       "checked": "2026-11-29",
       "quote": "we have adopted the Future Stories Community Enterprise Ltd (FSCE) Entrance Test as our Year 7 Entrance Test."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "First preferences (on-time)",
+        "value": "295",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/127/Secondary%20Preferences-Allocations%20by%20School%202026.csv",
+        "checked": "2026-11-29",
+        "quote": "The Calder Learning Trust,262,197,72,40,36,8,197,239 The Crossley Heath School,180,295,275,59,21,13,167,180"
+      },
+      {
+        "entry_year": 2026,
+        "label": "First-preference offers (on-time)",
+        "value": "167",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/127/Secondary%20Preferences-Allocations%20by%20School%202026.csv",
+        "checked": "2026-11-29",
+        "quote": "The Calder Learning Trust,262,197,72,40,36,8,197,239 The Crossley Heath School,180,295,275,59,21,13,167,180"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places allocated",
+        "value": "180",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/127/Secondary%20Preferences-Allocations%20by%20School%202026.csv",
+        "checked": "2026-11-29",
+        "quote": "The Calder Learning Trust,262,197,72,40,36,8,197,239 The Crossley Heath School,180,295,275,59,21,13,167,180"
+      },
+      {
+        "entry_year": 2025,
+        "label": "First preferences (on-time)",
+        "value": "268",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/rrs/Secondary%20Preferences-Allocations%20by%20School%202025.csv",
+        "checked": "2026-11-29",
+        "quote": "The Brooksbank School,270,221,73,62,24,13,221,270 The Crossley Heath School,180,268,219,91,25,14,164,180"
+      },
+      {
+        "entry_year": 2025,
+        "label": "First-preference offers (on-time)",
+        "value": "164",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/rrs/Secondary%20Preferences-Allocations%20by%20School%202025.csv",
+        "checked": "2026-11-29",
+        "quote": "The Brooksbank School,270,221,73,62,24,13,221,270 The Crossley Heath School,180,268,219,91,25,14,164,180"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Places allocated",
+        "value": "180",
+        "source": "https://dataworks.calderdale.gov.uk/download/v8357/rrs/Secondary%20Preferences-Allocations%20by%20School%202025.csv",
+        "checked": "2026-11-29",
+        "quote": "The Brooksbank School,270,221,73,62,24,13,221,270 The Crossley Heath School,180,268,219,91,25,14,164,180"
+      }
+    ]
   },
   {
     "slug": "heckmondwike-grammar-school-11-plus",
@@ -30137,7 +31383,7 @@
   {
     "slug": "ermysteds-grammar-school-11-plus",
     "app_id": "eng-north-yorkshire-ermysted-s-grammar-school-skipton",
-    "publish": false,
+    "publish": true,
     "region": "Yorkshire and the Humber",
     "area": {
       "name": "North Yorkshire",
@@ -30211,12 +31457,54 @@
       "source": "https://ermysteds.uk/admissions/admission-into-year-7/",
       "checked": "2026-11-29",
       "quote": "The FSCE (Future Stories Community Enterprise) entrance test is a set of test papers used by some grammar schools to evaluate candidates for entry into Year 7."
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (all preferences)",
+        "value": "229",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4608,Ermysted’s Grammar School for Boys,Voluntary aided school,836,128,35,229,182,128,Criteria 8 - 9.217 miles,32,16,3,Straight Line"
+      },
+      {
+        "entry_year": 2026,
+        "label": "First preferences",
+        "value": "182",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4608,Ermysted’s Grammar School for Boys,Voluntary aided school,836,128,35,229,182,128,Criteria 8 - 9.217 miles,32,16,3,Straight Line"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places allocated on 2 March 2026",
+        "value": "128",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4608,Ermysted’s Grammar School for Boys,Voluntary aided school,836,128,35,229,182,128,Criteria 8 - 9.217 miles,32,16,3,Straight Line"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Last place offered",
+        "value": "Criteria 8 - 9.217 miles",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4608,Ermysted’s Grammar School for Boys,Voluntary aided school,836,128,35,229,182,128,Criteria 8 - 9.217 miles,32,16,3,Straight Line"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Waiting list at 2 March 2026",
+        "value": "32",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4608,Ermysted’s Grammar School for Boys,Voluntary aided school,836,128,35,229,182,128,Criteria 8 - 9.217 miles,32,16,3,Straight Line"
+      }
+    ]
   },
   {
     "slug": "ripon-grammar-school-11-plus",
     "app_id": "eng-north-yorkshire-ripon-grammar-school-ripon",
-    "publish": false,
+    "publish": true,
     "region": "Yorkshire and the Humber",
     "area": {
       "name": "North Yorkshire",
@@ -30225,9 +31513,9 @@
     "exam_route": "north-yorkshire-ripon-selection-test",
     "name": {
       "value": "Ripon Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.ripongrammar.co.uk/admissions/main-school-admissions/",
+      "checked": "2026-11-29",
+      "quote": "speak to current students and find out more about Ripon Grammar School."
     },
     "town": {
       "value": "Ripon",
@@ -30254,27 +31542,89 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "117",
+      "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+      "checked": "2026-11-29",
+      "quote": "4215,Ripon Grammar School,Community School,957,117 inc 14 boarders,40,288,180,120,Out of Catchment Distance - 10.483 miles (Boarding place 72.20 miles),23,16,3,Shortest Walking Distance",
+      "note": "Of the 117 Year 7 places, 14 are reserved for boarders."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children must sit the entrance test in early September of Year 6. A fixed percentage of the school's catchment area is offered a place, in addition to the places reserved for boarders, and boarders must reach the same standard as day students. Any places left are then offered to children living outside the catchment who have reached the required standard, using strict oversubscription criteria. All offers are made by North Yorkshire Council.",
+      "source": "https://www.ripongrammar.co.uk/admissions/main-school-admissions/",
+      "checked": "2026-11-29",
+      "quote": "Students wishing to join the school in Year 7 are required to sit the entrance test in early September, during Year 6 at primary school.",
+      "quotes": [
+        "Students wishing to join the school in Year 7 are required to sit the entrance test in early September, during Year 6 at primary school.",
+        "A fixed percentage of the school's catchment area are offered a place in addition to those reserved for boarding.",
+        "Boarders must attain the same standard of entry as day students.",
+        "Any unallocated places are then offered to those students who live out of catchment and who have attained the required standard.",
+        "Strict over-subscription criteria apply. All offers are made by North Yorkshire County Council."
+      ]
     },
     "official_admissions_url": {
-      "value": "https://www.northyorks.gov.uk/education-and-learning/school-admissions/selective-schools",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.ripongrammar.co.uk/admissions/main-school-admissions/",
+      "source": "https://www.ripongrammar.co.uk/admissions/main-school-admissions/",
+      "checked": "2026-11-29",
+      "quote": null
     },
-    "notes": ""
+    "notes": "",
+    "open_events": [
+      {
+        "event": "open_day",
+        "label": "Open evening",
+        "value": "2027-06-24",
+        "source": "https://www.ripongrammar.co.uk/admissions/main-school-admissions/",
+        "checked": "2026-11-29",
+        "quote": "we look forward to welcoming you to our in-person Open Evening on Thursday, June 24, 2027, from 5.30pm to 8.30pm."
+      }
+    ],
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (all preferences)",
+        "value": "288",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4215,Ripon Grammar School,Community School,957,117 inc 14 boarders,40,288,180,120,Out of Catchment Distance - 10.483 miles (Boarding place 72.20 miles),23,16,3,Shortest Walking Distance"
+      },
+      {
+        "entry_year": 2026,
+        "label": "First preferences",
+        "value": "180",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4215,Ripon Grammar School,Community School,957,117 inc 14 boarders,40,288,180,120,Out of Catchment Distance - 10.483 miles (Boarding place 72.20 miles),23,16,3,Shortest Walking Distance"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places allocated on 2 March 2026",
+        "value": "120",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4215,Ripon Grammar School,Community School,957,117 inc 14 boarders,40,288,180,120,Out of Catchment Distance - 10.483 miles (Boarding place 72.20 miles),23,16,3,Shortest Walking Distance"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Last place offered",
+        "value": "Out of Catchment Distance - 10.483 miles (Boarding place 72.20 miles)",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4215,Ripon Grammar School,Community School,957,117 inc 14 boarders,40,288,180,120,Out of Catchment Distance - 10.483 miles (Boarding place 72.20 miles),23,16,3,Shortest Walking Distance"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Waiting list at 2 March 2026",
+        "value": "23",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4215,Ripon Grammar School,Community School,957,117 inc 14 boarders,40,288,180,120,Out of Catchment Distance - 10.483 miles (Boarding place 72.20 miles),23,16,3,Shortest Walking Distance"
+      }
+    ]
   },
   {
     "slug": "skipton-girls-high-school-11-plus",
     "app_id": "eng-north-yorkshire-skipton-girls-high-school-skipton",
-    "publish": false,
+    "publish": true,
     "region": "Yorkshire and the Humber",
     "area": {
       "name": "North Yorkshire",
@@ -30347,6 +31697,48 @@
       "source": "https://nst-skiptonhigh.reactfiles.co.uk/uploads/document/SGHS-Admissions-Policy-2027-Entry.pdf?t=1772194637?ts=1795920568",
       "checked": "2026-11-29",
       "quote": "For eligible candidates (see Explanatory Note 1) the School will set selection tests for entrance into Year 7. These will consist of two separate tests in:"
-    }
+    },
+    "stats": [
+      {
+        "entry_year": 2026,
+        "label": "Applications (all preferences)",
+        "value": "247",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4518,Skipton Girls' High School,Academy,862,120,35,247,181,120,Criteria 4 - 10.028 miles,52,20,1,Straight Line"
+      },
+      {
+        "entry_year": 2026,
+        "label": "First preferences",
+        "value": "181",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4518,Skipton Girls' High School,Academy,862,120,35,247,181,120,Criteria 4 - 10.028 miles,52,20,1,Straight Line"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Places allocated on 2 March 2026",
+        "value": "120",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4518,Skipton Girls' High School,Academy,862,120,35,247,181,120,Criteria 4 - 10.028 miles,52,20,1,Straight Line"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Last place offered",
+        "value": "Criteria 4 - 10.028 miles",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4518,Skipton Girls' High School,Academy,862,120,35,247,181,120,Criteria 4 - 10.028 miles,52,20,1,Straight Line"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Waiting list at 2 March 2026",
+        "value": "52",
+        "source": "https://hub.datanorthyorkshire.org/dataset/c363ba21-6e17-4862-8a3b-ab1329852622/resource/552876d5-c76e-446c-b372-9c43dd68a0cf/download/2026-27-secondary-statistics-school-admissions.xlsx",
+        "checked": "2026-11-29",
+        "quote": "4518,Skipton Girls' High School,Academy,862,120,35,247,181,120,Criteria 4 - 10.028 miles,52,20,1,Straight Line"
+      }
+    ]
   }
 ]
