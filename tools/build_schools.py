@@ -1091,6 +1091,9 @@ SEARCH_JS = """<script>
       none.hidden = shown > 0;
     }
     box.addEventListener('input', run);
+    // The homepage search sends ?q=...: start with it filled in.
+    var q = new URLSearchParams(location.search).get('q');
+    if (q) box.value = q.slice(0, 80);
     run();
   })();
 </script>"""
