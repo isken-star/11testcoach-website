@@ -173,30 +173,37 @@
     "schools_list": {
       "value": [
         {
-          "name": "Barton Court Grammar School"
+          "name": "Barton Court Grammar School",
+          "slug": "barton-court-grammar-school-11-plus"
         },
         {
           "name": "Borden Grammar School",
-          "town": "also accepts its own test"
+          "town": "also accepts its own test",
+          "slug": "borden-grammar-school-11-plus"
         },
         {
           "name": "Chatham and Clarendon Grammar School"
         },
         {
-          "name": "Cranbrook School"
+          "name": "Cranbrook School",
+          "slug": "cranbrook-school-11-plus"
         },
         {
-          "name": "Dane Court Grammar School"
+          "name": "Dane Court Grammar School",
+          "slug": "dane-court-grammar-school-11-plus"
         },
         {
-          "name": "Dartford Grammar School"
+          "name": "Dartford Grammar School",
+          "slug": "dartford-grammar-school-11-plus"
         },
         {
-          "name": "Dartford Grammar School for Girls"
+          "name": "Dartford Grammar School for Girls",
+          "slug": "dartford-grammar-school-for-girls-11-plus"
         },
         {
           "name": "Dover Grammar School for Boys",
-          "town": "also accepts its own test"
+          "town": "also accepts its own test",
+          "slug": "dover-grammar-school-for-boys-11-plus"
         },
         {
           "name": "Dover Grammar School for Girls",
@@ -204,78 +211,97 @@
         },
         {
           "name": "Folkestone School for Girls",
-          "town": "also accepts its own test"
+          "town": "also accepts its own test",
+          "slug": "the-folkestone-school-for-girls-11-plus"
         },
         {
-          "name": "Gravesend Grammar School"
+          "name": "Gravesend Grammar School",
+          "slug": "gravesend-grammar-school-11-plus"
         },
         {
           "name": "Harvey Grammar School",
-          "town": "also accepts its own test"
+          "town": "also accepts its own test",
+          "slug": "harvey-grammar-school-11-plus"
         },
         {
           "name": "Highsted Grammar School",
-          "town": "also accepts its own test"
+          "town": "also accepts its own test",
+          "slug": "highsted-grammar-school-11-plus"
         },
         {
-          "name": "Highworth Grammar School for Girls"
+          "name": "Highworth Grammar School for Girls",
+          "slug": "highworth-grammar-school-11-plus"
         },
         {
-          "name": "Invicta Grammar School"
+          "name": "Invicta Grammar School",
+          "slug": "invicta-grammar-school-11-plus"
         },
         {
           "name": "Judd School",
           "slug": "the-judd-school-11-plus"
         },
         {
-          "name": "Maidstone Grammar School"
+          "name": "Maidstone Grammar School",
+          "slug": "maidstone-grammar-school-11-plus"
         },
         {
-          "name": "Maidstone Grammar School for Girls"
+          "name": "Maidstone Grammar School for Girls",
+          "slug": "maidstone-grammar-school-for-girls-11-plus"
         },
         {
           "name": "Mayfield Grammar School, Gravesend",
-          "town": "also accepts its own test"
+          "town": "also accepts its own test",
+          "slug": "mayfield-grammar-school-gravesend-11-plus"
         },
         {
-          "name": "Norton Knatchbull"
+          "name": "Norton Knatchbull",
+          "slug": "the-norton-knatchbull-school-11-plus"
         },
         {
-          "name": "Oakwood Park Grammar School"
+          "name": "Oakwood Park Grammar School",
+          "slug": "oakwood-park-grammar-school-11-plus"
         },
         {
-          "name": "Queen Elizabeth's Grammar School"
+          "name": "Queen Elizabeth's Grammar School",
+          "slug": "queen-elizabeths-grammar-school-faversham-11-plus"
         },
         {
           "name": "Simon Langton Girls' Grammar School"
         },
         {
-          "name": "Simon Langton Grammar School for Boys"
+          "name": "Simon Langton Grammar School for Boys",
+          "slug": "simon-langton-grammar-school-for-boys-11-plus"
         },
         {
-          "name": "Sir Roger Manwood's School"
+          "name": "Sir Roger Manwood's School",
+          "slug": "sir-roger-manwoods-school-11-plus"
         },
         {
-          "name": "Skinners' School"
+          "name": "Skinners' School",
+          "slug": "the-skinners-school-11-plus"
         },
         {
           "name": "Tonbridge Grammar School",
           "slug": "tonbridge-grammar-school-11-plus"
         },
         {
-          "name": "Tunbridge Wells Girls' Grammar School"
+          "name": "Tunbridge Wells Girls' Grammar School",
+          "slug": "tunbridge-wells-girls-grammar-school-11-plus"
         },
         {
           "name": "Tunbridge Wells Grammar School for Boys"
         },
         {
-          "name": "Weald of Kent Grammar School"
+          "name": "Weald of Kent Grammar School",
+          "slug": "weald-of-kent-grammar-school-11-plus"
         },
         {
-          "name": "Wilmington Grammar School for Boys"
+          "name": "Wilmington Grammar School for Boys",
+          "slug": "wilmington-grammar-school-for-boys-11-plus"
         },
         {
-          "name": "Wilmington Grammar School for Girls"
+          "name": "Wilmington Grammar School for Girls",
+          "slug": "wilmington-grammar-school-for-girls-11-plus"
         }
       ],
       "source": "https://democracy.kent.gov.uk/documents/s136050/26%2000015%20Appendix%20B%20-%20Proposed%20Secondary%20Admissions%20Scheme%202027-28.pdf",

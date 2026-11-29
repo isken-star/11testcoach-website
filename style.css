@@ -1515,6 +1515,8 @@ footer {
 .sch-card span { display: block; margin-top: 4px; font-size: 0.85rem; color: var(--text-2); }
 .sch-area + .sch-area { margin-top: 8px; }
 .sch-links a { font-weight: 700; }
+.sch-dl-years > div { grid-template-columns: 4rem 1fr; }
+.sch-dl-years dd { font-size: 0.95rem; }
 .sch-sources ol { padding-left: 1.2rem; font-size: 0.9rem; margin-bottom: 14px; word-break: break-word; }
 .sch-sources li { margin-bottom: 6px; }
 .sch-sources li span { color: var(--text-2); }
@@ -1539,6 +1541,7 @@ footer {
 
 @media (max-width: 640px) {
   .sch-dl > div { grid-template-columns: 1fr; gap: 2px; }
+  .sch-dl-years > div { grid-template-columns: 3.2rem 1fr; gap: 8px; }
   .sch-dates li { grid-template-columns: 1fr; gap: 0; }
   .sch-sec { padding: 20px 0; }
   .sch-midcta { flex-direction: column; align-items: flex-start; }
@@ -1546,5 +1549,7 @@ footer {
   .sch-table th, .sch-table td { padding: 10px 12px; }
   .sch-table tbody th { min-width: 0; width: 42%; font-size: 0.88rem; }
   .sch-table td { white-space: normal; }
-  .sch-table { font-size: 0.9rem; }
+  .sch-table { font-size: 0.88rem; table-layout: fixed; }
+  .sch-table th, .sch-table td { padding: 10px 8px; overflow-wrap: anywhere; }
+  .sch-table thead th:first-child { width: 38%; }
 }

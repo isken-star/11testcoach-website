@@ -580,8 +580,16 @@ def stats_section(stats, src):
     for f in shown:
         src.use("Admissions figures", f)
     years = sorted({f["entry_year"] for f in shown}, reverse=True)[:3]
-    labels = list(OrderedDict.fromkeys(f["label"] for f in shown))
     cell = {(f["label"], f["entry_year"]): f for f in shown}
+    # Measures with long text (e.g. Kent's description of how the last place
+    # went) don't fit a table cell on a phone: list them by year instead.
+    long_labels = list(OrderedDict.fromkeys(f["label"] for f in shown if len(str(f["value"])) > 28))
+    labels = [l for l in OrderedDict.fromkeys(f["label"] for f in shown) if l not in long_labels]
+    long_html = ""
+    for l in long_labels:
+        items = "".join(f'<div><dt>{y}</dt><dd>{esc(cell[(l, y)]["value"])}</dd></div>'
+                        for y in years if (l, y) in cell)
+        long_html += f'\n      <h3>{esc(l)}</h3>\n      <dl class="sch-dl sch-dl-years">{items}</dl>'
     head = "".join(f'<th scope="col">{y}</th>' for y in years)
     body = "\n".join(
         f'          <tr><th scope="row">{esc(l)}</th>'
@@ -599,7 +607,7 @@ def stats_section(stats, src):
 {body}
           </tbody>
         </table>
-      </div>{notes_html}
+      </div>{long_html}{notes_html}
     </section>"""
 
 
