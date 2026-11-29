@@ -11,9 +11,9 @@
     "exam_route": "lincolnshire-consortium-of-grammar-schools",
     "name": {
       "value": "Boston Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.bostongrammarschool.co.uk/admissions/11-plus",
+      "checked": "2026-11-29",
+      "quote": "The Governing Body of Boston Grammar School is the Admissions Authority."
     },
     "town": {
       "value": "Boston",
@@ -45,15 +45,16 @@
       "checked": null
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys must reach the required standard in the Lincolnshire 11+ test (sitting the test is not an application; parents must also name the school on the council form). If more qualifiers apply than there are places, children with an EHCP naming the school are admitted first, then looked-after and previously looked-after children, then (per the council's 2027 listing) children registered for Pupil Premium, then siblings, then those living nearest by straight-line distance, with a lottery as the final tie-break.",
+      "source": "https://www.lincolnshire.gov.uk/directory-record/61283/boston-grammar-school",
+      "checked": "2026-11-29",
+      "quote": "This is a grammar school and applicants must meet the required standard in the admissions exam to be allocated a place."
     },
     "official_admissions_url": {
-      "value": "https://www.lincgrammars.com/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.bostongrammarschool.co.uk/admissions/11-plus",
+      "source": "https://www.bostongrammarschool.co.uk/admissions/11-plus",
+      "checked": "2026-11-29",
+      "quote": "Admission to Boston Grammar School is decided by an 11+ test procedure."
     },
     "notes": "",
     "stats": [
@@ -5199,7 +5200,7 @@
   {
     "slug": "the-henrietta-barnett-school-11-plus",
     "app_id": "eng-barnet-henrietta-barnett-school-hampstead-garden-suburb",
-    "publish": false,
+    "publish": true,
     "region": "Greater London",
     "area": {
       "name": "Barnet",
@@ -5237,20 +5238,23 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "120",
+      "source": "https://www.hbschool.org.uk/admissions/",
+      "checked": "2026-11-29",
+      "quote": "The Published Admission Number (PAN) for September 2027 entry is 120."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Round One (verbal reasoning, non-verbal reasoning and English) is ranked, and the top 300 sit Round Two in English and maths. If more than 120 qualifying girls apply, places go first to looked-after or previously looked-after girls and then to Pupil Premium girls, if they ranked in the top 300 in Round One; then to girls living within 3 miles who sat Round Two; then to everyone else in rank order.",
+      "source": "https://henrietta-barnett.ams3.digitaloceanspaces.com/wp-content/uploads/2026/07/10095733/Admissions-Policy-2027-2028.pdf",
+      "checked": "2026-11-29",
+      "quote": "priority for admission will be given to those candidates who meet the criteria set out below, in the following order",
+      "note_check": "Image-only PDF: read by eye 2026-11-29, pages 3-4."
     },
     "official_admissions_url": {
       "value": "https://www.hbschool.org.uk/admissions/",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.hbschool.org.uk/admissions/",
+      "checked": "2026-11-29",
+      "quote": "Admission to The Henrietta Barnett School for Year 7 is by academic selection,"
     },
     "notes": "",
     "stats": [
@@ -8162,7 +8166,7 @@
   {
     "slug": "the-blue-coat-school-11-plus",
     "app_id": "eng-liverpool-liverpool-blue-coat-school-wavertree",
-    "publish": false,
+    "publish": true,
     "region": "North West England",
     "area": {
       "name": "North West England",
@@ -8238,7 +8242,26 @@
       "checked": "2026-11-29",
       "quote": "All applicants must sit the Entrance Test at The Blue Coat School Liverpool. The test provider used by the school is CEM."
     },
-    "stats": []
+    "stats": [
+      {
+        "value": "1,055",
+        "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=179&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "A total of 1,055 candidates sat the test at The Blue Coat School.",
+        "label": "Candidates who sat the test",
+        "entry_year": 2025
+      }
+    ],
+    "open_events": [
+      {
+        "value": "2027-03-25",
+        "source": "https://www.bluecoatschoolliverpool.org.uk/page/?title=Year+7&pid=58",
+        "checked": "2026-11-29",
+        "quote": "Parents and pupils considering an application for Year 7 entry in September 2028 are warmly invited to attend our Open Day on Thursday 25 March 2027.",
+        "event": "open_day",
+        "label": "Open Day (for September 2028 entry)"
+      }
+    ]
   },
   {
     "slug": "altrincham-grammar-school-for-boys-11-plus",
@@ -25214,7 +25237,7 @@
   {
     "slug": "st-bernards-catholic-grammar-school-11-plus",
     "app_id": "eng-slough-st-bernard-s-catholic-grammar-school-langley",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Slough",
@@ -25258,9 +25281,10 @@
       "quote": "Langley Road, Slough, SL3 7AF 01753 527020 Voluntary aided 4700 150 808 1,178 Page 32 Yes"
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children must score 111 or above (standardised) in the Slough Consortium 11+ test to be eligible. St Bernard's then ranks eligible applicants by its own oversubscription criteria, using the faith information parents give on the school's Supplementary Form.",
+      "source": "https://www.st-bernards.slough.sch.uk/2913/year-7-admissions-2027-entry",
+      "checked": "2026-11-29",
+      "quote": "Children who scored 111 or above in the test, are eligible to be considered for a place at any of the Slough Consortium grammar schools that are named on their Common Application Form."
     },
     "official_admissions_url": {
       "value": "https://www.st-bernards.slough.sch.uk/2913/year-7-admissions-2027-entry",
@@ -25395,9 +25419,10 @@
       "quote": "Upton Court Grammar School Lascelles Road, Slough, SL3 01753 522892 Academy 5408 165 826 1,155 Page 32 No"
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Children must score 111 or above (standardised) in the Slough Consortium 11+ test to be eligible for any of the four Slough consortium grammar schools, including Upton Court. If more eligible children apply than there are places, Upton Court applies its own oversubscription criteria.",
+      "source": "https://www.st-bernards.slough.sch.uk/2913/year-7-admissions-2027-entry",
+      "checked": "2026-11-29",
+      "quote": "Children who scored 111 or above in the test, are eligible to be considered for a place at any of the Slough Consortium grammar schools that are named on their Common Application Form."
     },
     "official_admissions_url": {
       "value": "https://www.herschel.slough.sch.uk/year-7-admissions-2027/",
@@ -30899,7 +30924,7 @@
   {
     "slug": "wolverhampton-girls-high-school-11-plus",
     "app_id": "eng-wolverhampton-wolverhampton-girls-high-school-wolverhampton",
-    "publish": false,
+    "publish": true,
     "region": "West Midlands",
     "area": {
       "name": "West Midlands",
@@ -30937,14 +30962,16 @@
       "quote": "Open Events for Year 5 & 6 Girls We would love to welcome families"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://www.wghs.org.uk/_files/ugd/0411cc_2443b2de35154dc3800d80a599a738df.pdf",
+      "checked": "2026-11-29",
+      "quote": "The number of intended admission for the year commencing 1st September 2027 will be 180."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Girls must reach the required standard in the entrance test. If more than 180 apply, looked-after and previously looked-after girls who reach the qualifying score are offered places first, then the 25 highest-scoring Pupil Premium girls who reach it; all remaining places go in order of test score.",
+      "source": "https://www.wghs.org.uk/_files/ugd/0411cc_2443b2de35154dc3800d80a599a738df.pdf",
+      "checked": "2026-11-29",
+      "quote": "Only girls who attain the required standard in the entrance test will be eligible to be considered for admission to the school."
     },
     "official_admissions_url": {
       "value": "https://www.wghs.org.uk/year7admissions",

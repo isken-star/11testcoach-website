@@ -152,6 +152,8 @@ def build(facts, schools, routes):
     results = [first_iso(events(r, "results", src, n)) for r, n in eng]
     kent_caf = events(kent, "caf_deadline", src, "Kent Test")[0]
 
+    blue_coat_cem = routes["liverpool-blue-coat-two-phase-test"]["provider"]
+    src.add(blue_coat_cem, "The Blue Coat School, Liverpool: test provider")
     crumb_html, crumb_ld = B.crumbs([("Home", "/"), ("What is the 11+?", PATH)])
     out = [f"    {crumb_html}"]
 
@@ -224,7 +226,7 @@ def build(facts, schools, routes):
         <li><b>GL Assessment</b> sets the Buckinghamshire and West Midlands tests and the SEAG papers in Northern Ireland, among others.</li>
         <li><b>Quest Assessments</b> sets the Kent Test for Kent County Council.</li>
         <li><b>FSCE</b> sets the test for some individual grammar schools, such as Chelmsford County High School for Girls. FSCE says &ldquo;{esc(inline(facts['fsce_changes']['quote']))}&rdquo;, and &ldquo;{esc(inline(facts['fsce_no_papers']['quote']))}&rdquo;.</li>
-        <li><b>CEM</b> no longer sets a grammar school 11+. The areas that used it now use GL Assessment, Quest Assessments or their own papers, so older advice about &ldquo;CEM-style&rdquo; tests may be out of date.</li>
+        <li><b>CEM</b> sets the test for a few schools. The Blue Coat School in Liverpool, for example, says &ldquo;{esc(inline(blue_coat_cem['quote']))}&rdquo;, and its test is taken online. Practice labelled &ldquo;CEM-style&rdquo; only helps if your school really uses CEM.</li>
         <li><b>The school's own test.</b> Some schools set their own papers, or test in two stages. Each school guide says which test the school uses.</li>
       </ul>
     </section>""")
@@ -318,7 +320,8 @@ def build(facts, schools, routes):
         ("Does an 11+ score count for any grammar school?",
          "No. A score only counts for the schools that use that test, and each test has its own registration. The Kent Test, for example, is only valid for Kent grammar schools: Medway and Bexley have their own tests."),
         ("Does CEM still set the 11+?",
-         "No. CEM no longer sets a grammar school 11+. The areas that used it now use GL Assessment, Quest Assessments or their own papers."),
+         "For a few schools, yes. The Blue Coat School in Liverpool, for example, says its test provider is CEM. "
+         "The other tests in our guides are set by GL Assessment, Quest Assessments, FSCE or the schools themselves, so check which test your school uses."),
     ]
     out.append(B.faq_section(faq))
 

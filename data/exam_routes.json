@@ -2749,10 +2749,10 @@
       "quote": "An online registration form must be completed via Applicaa to enable the child to sit the 11+ selection test."
     },
     "provider": {
-      "value": "School-specific",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Quest Assessments",
+      "source": "https://colytongrammar.reactfiles.co.uk/uploads/document/Admission-FAQs-2026.pdf?t=1770305763?ts=1795977630",
+      "checked": "2026-11-29",
+      "quote": "We use Quest Assessments for our Year 7 Entrance Test: their papers consist of Maths and English questions which rely solely on knowledge and understanding from the Key Stage 2 National Curriculum."
     },
     "exam_type": {
       "value": null,
@@ -2760,15 +2760,20 @@
       "checked": null
     },
     "format": {
-      "value": "School-specific selective test; an official current component statement was not confirmed in this research pass.",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Quest Assessments papers in English and maths based only on the Key Stage 2 curriculum, plus a piece of extended writing; no verbal or non-verbal reasoning. The test lasts about two and a half hours including breaks, with most answers marked on OMR answer sheets, and scores are standardised for age.",
+      "source": "https://colytongrammar.reactfiles.co.uk/uploads/document/Admission-FAQs-2026.pdf?t=1770305763?ts=1795977630",
+      "checked": "2026-11-29",
+      "quote": "The test is approximately two and a half hours long including breaks."
     },
     "subjects": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": [
+        "English",
+        "Maths",
+        "Extended writing"
+      ],
+      "source": "https://www.colytongrammar.com/95/joining-our-school-3",
+      "checked": "2026-11-29",
+      "quote": "our 11+ entrance test will include English, Maths and extended writing. It will NOT include verbal and non-verbal reasoning."
     },
     "qualifying_score": {
       "value": null,
@@ -2786,8 +2791,58 @@
       "checked": null,
       "seed": "app"
     },
-    "cycles": [],
-    "notes": ""
+    "cycles": [
+      {
+        "entry_year": 2027,
+        "events": [
+          {
+            "value": "April 2026",
+            "source": "https://colytongrammar.reactfiles.co.uk/uploads/key_information/Year-7-Admissions-Policy-2027-28-1.pdf?t=1772807382?ts=1795977630",
+            "checked": "2026-11-29",
+            "quote": "when registration opens in April 2026 until the published closing date",
+            "event": "registration_opens"
+          },
+          {
+            "value": "2026-07-31",
+            "source": "https://colytongrammar.reactfiles.co.uk/uploads/key_information/Year-7-Admissions-Policy-2027-28-1.pdf?t=1772807382?ts=1795977630",
+            "checked": "2026-11-29",
+            "quote": "Deadline for application for testing 31 July 2026",
+            "event": "registration_closes"
+          },
+          {
+            "value": "2026-09-12",
+            "source": "https://colytongrammar.reactfiles.co.uk/uploads/key_information/Year-7-Admissions-Policy-2027-28-1.pdf?t=1772807382?ts=1795977630",
+            "checked": "2026-11-29",
+            "quote": "31 July 2026 Test Day 12 September 2026",
+            "event": "test"
+          },
+          {
+            "value": "October 2026",
+            "source": "https://colytongrammar.reactfiles.co.uk/uploads/key_information/Year-7-Admissions-Policy-2027-28-1.pdf?t=1772807382?ts=1795977630",
+            "checked": "2026-11-29",
+            "quote": "Results Published October 2026 Deadline for Common Application Form to LA 31 October 2026",
+            "event": "results"
+          },
+          {
+            "value": "2026-10-31",
+            "source": "https://colytongrammar.reactfiles.co.uk/uploads/key_information/Year-7-Admissions-Policy-2027-28-1.pdf?t=1772807382?ts=1795977630",
+            "checked": "2026-11-29",
+            "quote": "Deadline for Common Application Form to LA 31 October 2026",
+            "event": "other",
+            "label": "Common Application Form deadline"
+          },
+          {
+            "value": "2027-03-01",
+            "source": "https://colytongrammar.reactfiles.co.uk/uploads/key_information/Year-7-Admissions-Policy-2027-28-1.pdf?t=1772807382?ts=1795977630",
+            "checked": "2026-11-29",
+            "quote": "Parents/Guardians will be informed of their allocation of school by their home local authority on National Offer Date, 1 March 2027.",
+            "event": "other",
+            "label": "National Offer Day"
+          }
+        ]
+      }
+    ],
+    "notes": "Research 2026-11-29: No upcoming open events: the only listed Year 7 open events (22 April, 23 June, 6-7 July) were for 2027/28 entry and took place in 2026; no 2027 dates for 2028 entry published yet. No admissions statistics published as counts; the school posts an anonymised list of 2025 standardised scores (about 541 rows, includes in-year) but gives no stated total, so not recorded. Provider source is the 'Admission FAQs 2026' PDF linked under Year 7 September 2027 Entry. 2028-entry test dates not yet published. Joining page says the 2027 registration portal is now closed."
   },
   {
     "id": "ermysted-s-fsce-entrance-test",
@@ -2984,10 +3039,9 @@
       "seed": "app"
     },
     "provider": {
-      "value": "School-specific",
+      "value": null,
       "source": null,
-      "checked": null,
-      "seed": "app"
+      "checked": null
     },
     "exam_type": {
       "value": null,
@@ -2995,21 +3049,21 @@
       "checked": null
     },
     "format": {
-      "value": "Round 1: Verbal Reasoning, Non-Verbal Reasoning and English. Round 2: English and Mathematics.",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Two rounds, both sat at the school. Round One (verbal reasoning, non-verbal reasoning and English) is standardised and ranked, and the top 300 are invited back for Round Two, an English and maths test on one day in early October.",
+      "source": "https://www.hbschool.org.uk/admissions/",
+      "checked": "2026-11-29",
+      "quote": "Admission to The Henrietta Barnett School for Year 7 is by academic selection, with a First Round Entrance Test in Verbal, Non-Verbal reasoning and English, followed by a Second Round English and Mathematics test."
     },
     "subjects": {
       "value": [
-        "english",
-        "maths",
-        "verbalReasoning",
-        "nonVerbalReasoning"
+        "Verbal reasoning",
+        "Non-verbal reasoning",
+        "English",
+        "Maths"
       ],
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.hbschool.org.uk/admissions/",
+      "checked": "2026-11-29",
+      "quote": "with a First Round Entrance Test in Verbal, Non-Verbal reasoning and English, followed by a Second Round English and Mathematics test."
     },
     "qualifying_score": {
       "value": null,
@@ -3027,8 +3081,39 @@
       "checked": null,
       "seed": "app"
     },
-    "cycles": [],
-    "notes": ""
+    "cycles": [
+      {
+        "entry_year": 2027,
+        "events": [
+          {
+            "value": "2026-07-01",
+            "source": "https://henrietta-barnett.ams3.digitaloceanspaces.com/wp-content/uploads/2026/07/10095733/Admissions-Policy-2027-2028.pdf",
+            "checked": "2026-11-29",
+            "quote": "by 5pm on Wednesday 1 July 2026",
+            "event": "registration_closes",
+            "label": "Entrance Test Entry Form deadline (5pm)",
+            "note_check": "Image-only PDF: read by eye 2026-11-29, page 1."
+          },
+          {
+            "value": "2026-09-02",
+            "source": "https://www.hbschool.org.uk/admissions/",
+            "checked": "2026-11-29",
+            "quote": "Round One took place on the 2nd, 3rd and 4th September. Round Two took place on Tuesday 6th October.",
+            "event": "test",
+            "label": "Round One (2, 3 and 4 September 2026)"
+          },
+          {
+            "value": "2026-10-06",
+            "source": "https://www.hbschool.org.uk/admissions/",
+            "checked": "2026-11-29",
+            "quote": "Round One took place on the 2nd, 3rd and 4th September. Round Two took place on Tuesday 6th October.",
+            "event": "test",
+            "label": "Round Two"
+          }
+        ]
+      }
+    ],
+    "notes": "Research 2026-11-29: The determined Admissions Policy 2027-2028 PDF (https://henrietta-barnett.ams3.digitaloceanspaces.com/wp-content/uploads/2026/07/10095733/Admissions-Policy-2027-2028.pdf) has no extractable text (text drawn as outlines), so no quotes could be taken from it; eligibility and format values were written from reading it visually, quotes come from the admissions web page. From the PDF (not machine-quotable): Entrance Test Entry Form deadline 5pm Wednesday 1 July 2026; Round One invitations by Monday 17 August 2026; Round One morning/afternoon sessions 2/3/4 September 2026; top 300 to Round Two; outcome letters to parents 'in late October'; PAN 120; criteria order LAC/PLAC (top 300) > Pupil Premium (top 300, evidence by 1 July 2026) > within 3 miles and sat Round Two > rank order. Round Two provider not stated (policy only says Round One is 'set by a nationally recognised body'). Page says the test dates are 'September 2026 test for September 2027 entry' and does not give the year beside the dates themselves. Next open day: summer term 2027, date not yet published; no 2028-entry dates published."
   },
   {
     "id": "kendrick-school-entrance-test",
@@ -3129,10 +3214,10 @@
       "quote": "All applicants must sit the Entrance Test at The Blue Coat School Liverpool. The test provider used by the school is CEM."
     },
     "provider": {
-      "value": "CEM",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "CEM (Cambridge)",
+      "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The test provider used by the school is CEM."
     },
     "exam_type": {
       "value": null,
@@ -3140,21 +3225,25 @@
       "checked": null
     },
     "format": {
-      "value": "Phase 1: Reading, Spelling, General Maths, Mental Arithmetic and Developed Ability. Phase 2: Verbal, Numerical and Non-Verbal Ability.",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "A two-phase online test taken at the school on a PC with keyboard and mouse. Phase 1 covers reading, spelling, general maths, mental arithmetic and developed ability, and about 600 applicants go through to Phase 2, which tests verbal, numerical and non-verbal ability. Parents are told the outcome as a group (A, B or C), not scores.",
+      "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "All testing will be conducted online using a PC, keyboard and mouse."
     },
     "subjects": {
       "value": [
-        "english",
-        "maths",
-        "verbalReasoning",
-        "nonVerbalReasoning"
+        "Reading",
+        "Spelling",
+        "General maths",
+        "Mental arithmetic",
+        "Developed ability",
+        "Verbal ability",
+        "Numerical ability",
+        "Non-verbal ability"
       ],
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "All applicants will take the Phase 1 test, which assesses the following skills:"
     },
     "qualifying_score": {
       "value": null,
@@ -3172,8 +3261,76 @@
       "checked": null,
       "seed": "app"
     },
-    "cycles": [],
-    "notes": ""
+    "cycles": [
+      {
+        "entry_year": 2027,
+        "events": [
+          {
+            "value": "2026-03-26",
+            "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "The Blue Coat School Liverpool uses an online admissions platform which can be accessed from the school website from Thursday 26 March 2026 at 3.30 pm.",
+            "event": "registration_opens"
+          },
+          {
+            "value": "2026-04-24",
+            "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "Applications must be received by the school by 4.00pm on Friday 24 April 2026.",
+            "event": "registration_closes"
+          },
+          {
+            "value": "2026-07-02",
+            "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "Thursday 2 July 2026 (9:00am-10:30am, 10:45am-12:15pm,1:15pm-2:45pm)",
+            "event": "test",
+            "label": "Phase 1 (2, 3 or 4 July 2026)"
+          },
+          {
+            "value": "2026-07-15",
+            "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=179&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "Phase 1 test results will be sent on Wednesday 15 July 2026.",
+            "event": "results",
+            "label": "Phase 1 results"
+          },
+          {
+            "value": "2026-09-19",
+            "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "Successful candidates from Phase 1 will have their Phase 2 test on Saturday 19 September 2026.",
+            "event": "test",
+            "label": "Phase 2"
+          },
+          {
+            "value": "2026-10-16",
+            "source": "https://www.bluecoatschoolliverpool.org.uk/page/?title=Year+7&pid=58",
+            "checked": "2026-11-29",
+            "quote": "The Phase 2 Entrance Test for September 2027 entry took place on Saturday 19 September 2026 and parents received the results on Friday 16 October 2026.",
+            "event": "results",
+            "label": "Phase 2 results"
+          },
+          {
+            "value": "2026-10-31",
+            "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "Ensure they have completed and returned the common application form to their home Local Authority by Thursday 31 October 2026.",
+            "event": "other",
+            "label": "Council application (CAF) deadline"
+          },
+          {
+            "value": "2027-03-01",
+            "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=141&type=pdf",
+            "checked": "2026-11-29",
+            "quote": "The Local Authority will notify parents of school placements on 1 March 2027 in accordance with their admission arrangements.",
+            "event": "other",
+            "label": "National Offer Day"
+          }
+        ]
+      }
+    ],
+    "notes": "Research 2026-11-29: Phase 1 ran over three days (2, 3, 4 July 2026); one test record uses 2 July with a label. Phase 1 session lengths conflict: the 2027 guidance PDF gives 90-minute slots (9:00-10:30 etc.), the FAQ gives 75-minute slots (9.00-10.15 etc.). Subjects quote only introduces the Phase 1 skill list (the list itself is bullet points that break a contiguous quote); Phase 2 list (verbal/numerical/non-verbal ability) is in the same PDF. Admits 180 in September 2027 (guidance PDF). Up to 27 places for FSM-eligible applicants reaching the required score. 1,055 figure is for September 2025 entry (FAQ). September 2028 arrangements 'currently being finalised'; only the 25 March 2027 open day is published, tickets to be bookable early 2027."
   },
   {
     "id": "loreto-grammar-school-entrance-examination",
