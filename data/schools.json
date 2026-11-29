@@ -10347,28 +10347,77 @@
     "stats": [
       {
         "entry_year": 2024,
-        "label": "Lowest Kent Test score offered in March: Inner / Outer Area",
-        "value": "383 / 412",
-        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "label": "Lowest score offered on offer day: Inner / Outer Area",
+        "value": "383 / 410",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
         "checked": "2026-11-29",
-        "quote": "Judd Cut-off: March"
+        "quote": "Judd School | Rank on Score | Inside of Priority Area score of 383/ Outside of Area score of 410 | 180 | 817 | 308"
       },
       {
         "entry_year": 2025,
-        "label": "Lowest Kent Test score offered in March: Inner / Outer Area",
+        "label": "Lowest score offered on offer day: Inner / Outer Area",
         "value": "371 / 398",
-        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
         "checked": "2026-11-29",
-        "quote": "Judd Cut-off: March"
+        "quote": "Judd School | Rank on score | Inside of Priority Area score of 371/ Outside of Area score of 398 | 180 | 748 | 293"
       },
       {
         "entry_year": 2026,
-        "label": "Lowest Kent Test score offered in March: Inner / Outer Area",
+        "label": "Lowest score offered on offer day: Inner / Outer Area",
         "value": "389 / 403",
-        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
         "checked": "2026-11-29",
-        "quote": "Judd Cut-off: March",
-        "note": "Out of a highest possible 423. Judd labels its table 'guide only'."
+        "quote": "Judd School | Rank on score | Inside of Priority Area score of 389/ Outside of Area score of 403 | 180 | 995 | 400",
+        "note": "Kent County Council's admissions data. For 2024, Judd's own 'guide only' table gives 412 for the Outer Area. Scores are out of 423."
+      },
+      {
+        "entry_year": 2024,
+        "label": "Applications (any preference)",
+        "value": "817",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Judd School | Rank on Score | Inside of Priority Area score of 383/ Outside of Area score of 410 | 180 | 817 | 308"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Applications (any preference)",
+        "value": "748",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Judd School | Rank on score | Inside of Priority Area score of 371/ Outside of Area score of 398 | 180 | 748 | 293"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "995",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Judd School | Rank on score | Inside of Priority Area score of 389/ Outside of Area score of 403 | 180 | 995 | 400"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Named it as first preference",
+        "value": "308",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Judd School | Rank on Score | Inside of Priority Area score of 383/ Outside of Area score of 410 | 180 | 817 | 308"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Named it as first preference",
+        "value": "293",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Judd School | Rank on score | Inside of Priority Area score of 371/ Outside of Area score of 398 | 180 | 748 | 293"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "400",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Judd School | Rank on score | Inside of Priority Area score of 389/ Outside of Area score of 403 | 180 | 995 | 400",
+        "note": "Applications and first preferences: Kent County Council's admissions data, for national offer day."
       },
       {
         "entry_year": 2024,
@@ -10608,6 +10657,55 @@
       }
     ],
     "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Applications (any preference)",
+        "value": "865",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Tonbridge Grammar School | Rank on Score | Inside of Priority Area score of 375/Outside of Area score of 396 | 180 | 865 | 300"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Applications (any preference)",
+        "value": "786",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Tonbridge Grammar School | Rank on score | Inside of Priority Area score of 368 (7.157) Outside of Area score of 395 (25.564) | 180 | 786 | 301"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Applications (any preference)",
+        "value": "975",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Tonbridge Grammar School | Rank on score | Inside of Priority Area score of 378 (4.712 distance) / Outside of Area score of 400 (14.676 distance) | 180 | 975 | 353"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Named it as first preference",
+        "value": "300",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Tonbridge Grammar School | Rank on Score | Inside of Priority Area score of 375/Outside of Area score of 396 | 180 | 865 | 300"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Named it as first preference",
+        "value": "301",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Tonbridge Grammar School | Rank on score | Inside of Priority Area score of 368 (7.157) Outside of Area score of 395 (25.564) | 180 | 786 | 301"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Named it as first preference",
+        "value": "353",
+        "source": "https://www.kent.gov.uk/__data/assets/excel_doc/0009/243972/School-admissions-data.xlsx",
+        "checked": "2026-11-29",
+        "quote": "Tonbridge Grammar School | Rank on score | Inside of Priority Area score of 378 (4.712 distance) / Outside of Area score of 400 (14.676 distance) | 180 | 975 | 353",
+        "note": "Applications and first preferences: Kent County Council's admissions data, for national offer day."
+      },
       {
         "entry_year": 2024,
         "label": "Cut-off score, first round of offers: Area / Trustee",
