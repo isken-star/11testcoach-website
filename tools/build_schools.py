@@ -634,7 +634,12 @@ def publish_problems(s):
     for key in ("name", "official_admissions_url", "year7_places", "eligibility"):
         if not ok(s.get(key)):
             need.append(key)
-    if not any(ok(f) for f in s.get("stats", [])) and not any(ok(e) for e in s.get("open_events", [])):
+    today = TODAY[0]
+    recent = [e for e in s.get("open_events", []) if ok(e) and (today - event_date(e)).days <= 120]
+    # A bare admission number says nothing about competition: it doesn't count.
+    real = [f for f in s.get("stats", []) if ok(f)
+            and not re.match(r"(places|pan|admission number|published admission)", f.get("label", ""), re.I)]
+    if not real and not recent:
         need.append("at least one admissions statistic or open event")
     return need
 
@@ -651,8 +656,22 @@ def build_school(s, route, ctx, shell, today):
     places = src.use("Year 7 places", s["year7_places"])
     eligibility = src.use("Who can apply", s["eligibility"])
     admissions = src.use("Official admissions page", s["official_admissions_url"])
-    test_name = src.use("Test name", route["name"])
-    qualifying = src.use("Qualifying score", route["qualifying_score"])
+    # The school's own description of its test wins over the shared route name.
+    route_test = src.use("Test name", route["name"]) if not ok(s.get("test_name")) else val(route["name"]) if ok(route["name"]) else None
+    test_name = route_test
+    if ok(s.get("test_name")) and not test_path(route):
+        test_name = re.sub(r"^the\s+", "", src.use("Test name", s["test_name"]), flags=re.I)
+    elif ok(s.get("test_name")):
+        test_name = src.use("Test name", route["name"])
+    # A school's own published pass mark wins. A route-wide one is shown only
+    # where it applies (e.g. West Midlands' 205 is for the Birmingham schools).
+    scope = route.get("qualifying_applies_to")
+    if ok(s.get("qualifying_score")):
+        qualifying = src.use("Qualifying score", s["qualifying_score"])
+    elif not scope or val(s["local_authority"]) in scope:
+        qualifying = src.use("Qualifying score", route["qualifying_score"])
+    else:
+        qualifying = None
     tpath = test_path(route)
     who = possessive(s.get("short_name") or name) + " test"
 
@@ -782,8 +801,10 @@ def build_school(s, route, ctx, shell, today):
     if same_area:
         rel.append(f'      <h3>Other schools in {esc(area["name"])}</h3>\n      <div class="sch-cards">'
                    + "".join(school_card(x) for x in same_area) + "</div>")
+    if route.get("not_shared"):
+        same_route = []
     if same_route:
-        rel.append(f'      <h3>Other schools that use the {esc(test_name)}</h3>\n      <div class="sch-cards">'
+        rel.append(f'      <h3>Other schools that use {"the " + esc(route_test) if route_test else "the same test"}</h3>\n      <div class="sch-cards">'
                    + "".join(school_card(x) for x in same_route) + "</div>")
     links = [f'<a href="/schools/{area["slug"]}/">All 11+ schools in {esc(area["name"])}</a>']
     if tpath:
@@ -1058,7 +1079,11 @@ def sitemap(existing, urls):
 
 # ---------------------------------------------------------------- main
 
+TODAY = [dt.date.today()]
+
+
 def build(today):
+    TODAY[0] = today
     schools, routes = load()
     shell = read_shell()
     live = sorted((s for s in schools if s.get("publish")), key=lambda s: val(s["name"]))

@@ -59,7 +59,15 @@ table), `schools_list` (official list of schools using the test; add `"slug"`
 to link a live page), `next_dates_note`, `faq_extra` (sourced Q&A).
 
 Extra school fields: `stats` (labelled facts with `entry_year`, shown as a
-table by year), `open_events` (dated events), `extra` (labelled facts).
+table by year), `open_events` (dated events), `extra` (labelled facts),
+`qualifying_score` and `test_name` (the school's own wording from its policy).
+
+A school's own `qualifying_score` and `test_name` take priority over the
+route's. Shared tests often have per-school wording ("Girls must...", "205 at
+the Birmingham schools"), so never copy one school's pass mark onto a shared
+route. On routes, `qualifying_applies_to` (list of councils) limits where the
+route-wide pass mark is shown, and `"not_shared": true` stops the "other schools
+that use this test" list for a route that is really one test per school.
 
 **Publish gate:** a school can only be published with name, admissions URL,
 places, who gets a place, and at least one admissions figure or open event.

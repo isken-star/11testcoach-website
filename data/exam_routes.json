@@ -497,15 +497,18 @@
       "maths",
       "nonVerbalReasoning"
     ],
-    "page_slug": "west-midlands-grammar-schools-test"
+    "page_slug": "west-midlands-grammar-schools-test",
+    "qualifying_applies_to": [
+      "Birmingham"
+    ]
   },
   {
     "id": "lincolnshire-consortium-of-grammar-schools",
     "name": {
-      "value": "Lincolnshire Consortium of Grammar Schools",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "11+ test (Lincolnshire Grammar Schools Consortium)",
+      "source": "https://www.the-trust-governor.co.uk/documents/202605211053580.Admissions%2027.28%20.pdf",
+      "checked": "2026-11-29",
+      "quote": "Students who sit the 11+ test and attain the qualification standard recognised by the Lincolnshire Grammar Schools Consortium, will also be considered as eligible"
     },
     "provider": {
       "value": "GL Assessment (consortium pattern; recheck)",
@@ -714,10 +717,10 @@
   {
     "id": "consortium-of-selective-schools-in-essex-csse",
     "name": {
-      "value": "Consortium of Selective Schools in Essex (CSSE)",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Selection test organised by the Consortium of Selective Schools in Essex (CSSE)",
+      "source": "https://www.shoeburyness.secat.co.uk/admission-process",
+      "checked": "2026-11-29",
+      "quote": "Up to 28 students granted preferential admission based on performance in the selection test organised by the Consortium of Selective Schools in Essex"
     },
     "provider": {
       "value": "CSSE bespoke test",
@@ -767,10 +770,10 @@
   {
     "id": "gloucestershire-grammar-schools-common-test",
     "name": {
-      "value": "Gloucestershire Grammar Schools common test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Main Test (the Gloucestershire Grammar Schools admission test)",
+      "source": "https://denmarkroad.reactfiles.co.uk/uploads/key_information/Admissions-Policy-Years-7-11-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "The date of the Main Test, being the test sat each year usually in September, is the same for all Gloucestershire Grammar Schools"
     },
     "provider": {
       "value": "Common grammar-school test",
@@ -822,10 +825,10 @@
   {
     "id": "medway-test",
     "name": {
-      "value": "Medway Test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Medway Test or Kent Test",
+      "source": "https://www.chathamgrammar.org.uk/wp-content/uploads/2026/06/CG-Determined-Admissions-Policy-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Applicants must be assessed as grammar through the Kent and/or Medway Test processes to be considered eligible for a place."
     },
     "provider": {
       "value": "GL Assessment",
@@ -877,10 +880,10 @@
   {
     "id": "trafford-grammar-schools-consortium",
     "name": {
-      "value": "Trafford Grammar Schools Consortium",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Trafford Grammar Schools Consortium entrance exam",
+      "source": "https://www.agsb.co.uk/_site/data/files/admissions/policies/ADCEFDD0ABEA3C266B01531A0B36B7E2.pdf",
+      "checked": "2026-11-29",
+      "quote": "AGSB is part of the Trafford Grammar Schools Consortium. The School will use test papers set and standardised by our service provider."
     },
     "provider": {
       "value": "GL Assessment",
@@ -932,10 +935,10 @@
   {
     "id": "bexley-selection-test",
     "name": {
-      "value": "Bexley Selection Test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Bexley 11+ Selection Test",
+      "source": "https://beths.bexley.sch.uk/wp-content/uploads/2026/02/Admissions-Policy-for-Year-7-12-September-2027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "Parents who wish to enter their son for the Bexley 11+ Selection Test, must register on-line directly with Bexley LA by their specified date"
     },
     "provider": {
       "value": "Quest",
@@ -1090,15 +1093,16 @@
       "seed": "app"
     },
     "cycles": [],
-    "notes": ""
+    "notes": "",
+    "not_shared": true
   },
   {
     "id": "slough-consortium-of-grammar-schools",
     "name": {
-      "value": "Slough Consortium of Grammar Schools",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Slough Consortium 11+ entrance examination (GL Assessment from September 2026)",
+      "source": "https://s3-eu-west-1.amazonaws.com/sh22-herschel-slough-sch-uk/media/downloads/herschelgrammarschooldeterminedadmissionarrangementsforentryinseptember2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "their performance in the 11+ entrance examination set and administered by the Slough Consortium of Grammar Schools."
     },
     "provider": {
       "value": "GL Assessment",
@@ -1150,10 +1154,10 @@
   {
     "id": "wirral-council-grammar-school-assessment",
     "name": {
-      "value": "Wirral Council grammar-school assessment",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Wirral 11+ (two tests run by Wirral Local Authority)",
+      "source": "https://calday.co.uk/admissions/year-7-admissions/",
+      "checked": "2026-11-29",
+      "quote": "Prospective Year 7 students must pass the 11+ exam, administered in Year 6 by Wirral Local Authority."
     },
     "provider": {
       "value": "Quest",
@@ -1204,10 +1208,10 @@
   {
     "id": "sutton-set-boys-shared-second-stage-test",
     "name": {
-      "value": "Sutton SET + boys' shared second-stage test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Selective Eligibility Test (SET), then a second stage test (mathematics and English)",
+      "source": "https://www.suttongrammar.sutton.sch.uk/wp-content/uploads/2026/02/Sutton-Grammar-School-Admissions-Policy-Year-7-entry-2027-Determined-.pdf",
+      "checked": "2026-11-29",
+      "quote": "The second stage test will consist of a mathematics paper and an English paper."
     },
     "provider": {
       "value": "Sutton schools' shared tests",
@@ -1257,10 +1261,10 @@
   {
     "id": "torbay-selective-schools-test",
     "name": {
-      "value": "Torbay selective schools test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "11+ selection test (GL papers in English and mathematics)",
+      "source": "https://www.thespirescollege.com/attachments/download.asp?file=941&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The test papers are designed by an external assessment authority, Granada Learning (GL), in English and mathematics."
     },
     "provider": {
       "value": "GL Assessment",
@@ -1310,10 +1314,10 @@
   {
     "id": "calderdale-grammar-schools-fsce-test",
     "name": {
-      "value": "Calderdale Grammar Schools FSCE test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "The joint North Halifax Grammar School and Crossley Heath School admissions test (two Maths and English papers plus a Creative Writing paper)",
+      "source": "https://www.nhgs.co.uk/admissions/school-admissions",
+      "checked": "2026-11-29",
+      "quote": "Students wishing to join the school in Year 7 are required to sit the joint North Halifax Grammar School/ Crossley Heath School admissions tests"
     },
     "provider": {
       "value": "FSCE",
@@ -1364,10 +1368,10 @@
   {
     "id": "plymouth-grammar-school-test-girls-schools",
     "name": {
-      "value": "Plymouth grammar-school test — girls' schools",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "11-plus examination (Quest Assessment English Comprehension and Mathematics papers)",
+      "source": "https://www.dhsg.co.uk/attachments/download.asp?file=427&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The prescribed arrangements involve candidates’ participation in the 11-plus examination."
     },
     "provider": {
       "value": "Quest",
@@ -1417,10 +1421,10 @@
   {
     "id": "redbridge-11",
     "name": {
-      "value": "Redbridge 11+",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Redbridge 11+ selection test",
+      "source": "https://www.redbridge.gov.uk/media/223ce0bg/determined-admissions-arrangements-for-2027-2028.pdf",
+      "checked": "2026-11-29",
+      "quote": "child for the 11+ selection test. For admission in 2027, the tests will provisionally take place on or about Friday 18 September 2026."
     },
     "provider": {
       "value": "GL Assessment",
@@ -1472,10 +1476,10 @@
   {
     "id": "sutton-set-girls-second-stage-test",
     "name": {
-      "value": "Sutton SET + girls' second-stage test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Two-stage Entrance Test: the Selective Eligibility Test (SET) and the Nonsuch and Wallington Second Stage Entrance Examination (NWSSEE)",
+      "source": "https://www.nonsuchschool.org/_site/data/files/about_us/policies/4A715CECA527C5E4627605BB5657113E.pdf",
+      "checked": "2026-11-29",
+      "quote": "The first stage is the Selective Eligibility Test (hereafter the ‘SET’) and the second stage is the Nonsuch and Wallington Second Stage Entrance Examination"
     },
     "provider": {
       "value": "Sutton schools' shared tests",
@@ -1525,10 +1529,10 @@
   {
     "id": "bishop-wordsworth-s-school-11",
     "name": {
-      "value": "Bishop Wordsworth's School 11+",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "11+ Examination (GL Assessment papers)",
+      "source": "https://www.bishopwordsworths.org.uk/attachments/download.asp?file=316&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The School uses examination papers set by GL Assessment. The test is a verbal skills paper and a mathematics and non-verbal reasoning paper."
     },
     "provider": {
       "value": "School-specific / GL indicated by secondary sources",
@@ -1574,10 +1578,10 @@
   {
     "id": "cchs-fsce-entrance-test",
     "name": {
-      "value": "CCHS FSCE entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Entrance Test (the FSCE test)",
+      "source": "https://www.cchs.co.uk/admissions/admission-to-year-7-september-2027/",
+      "checked": "2026-11-29",
+      "quote": "we have adopted the Future Stories Community Enterprise Ltd (FSCE) Test as our Year 7 Entrance Test."
     },
     "provider": {
       "value": "FSCE",
@@ -1628,10 +1632,10 @@
   {
     "id": "colyton-grammar-school-entrance-test",
     "name": {
-      "value": "Colyton Grammar School entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "11+ selection test",
+      "source": "https://colytongrammar.reactfiles.co.uk/uploads/key_information/Year-7-Admissions-Policy-2027-28-1.pdf?t=1772807382?ts=1795920584",
+      "checked": "2026-11-29",
+      "quote": "An online registration form must be completed via Applicaa to enable the child to sit the 11+ selection test."
     },
     "provider": {
       "value": "School-specific",
@@ -1677,10 +1681,10 @@
   {
     "id": "ermysted-s-fsce-entrance-test",
     "name": {
-      "value": "Ermysted's FSCE entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Entrance Test (FSCE)",
+      "source": "https://ermysteds.uk/admissions/admission-into-year-7/",
+      "checked": "2026-11-29",
+      "quote": "The FSCE (Future Stories Community Enterprise) entrance test is a set of test papers used by some grammar schools to evaluate candidates for entry into Year 7."
     },
     "provider": {
       "value": "FSCE",
@@ -1730,10 +1734,10 @@
   {
     "id": "heckmondwike-grammar-school-fsce-test",
     "name": {
-      "value": "Heckmondwike Grammar School FSCE test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Entrance examination (FSCE Entrance Exam)",
+      "source": "https://www.heckgrammar.co.uk/admissions/entrance-exam/",
+      "checked": "2026-11-29",
+      "quote": "we have adopted the Future Stories Community Enterprise Ltd (FSCE) Entrance Exam as our Year 7 entrance exam."
     },
     "provider": {
       "value": "FSCE",
@@ -1839,10 +1843,10 @@
   {
     "id": "kendrick-school-entrance-test",
     "name": {
-      "value": "Kendrick School entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Kendrick School Admission Test (GL Assessment)",
+      "source": "https://www.kendrick.reading.sch.uk/_site/data/files/users/admissions/2027/3AC2AB115A861CE1D468CC078A4D3627.pdf",
+      "checked": "2026-11-29",
+      "quote": "Kendrick School has its own contract with GL Assessment and there will be no sharing of 11+ scores"
     },
     "provider": {
       "value": "School-specific",
@@ -1894,10 +1898,10 @@
   {
     "id": "liverpool-blue-coat-two-phase-test",
     "name": {
-      "value": "Liverpool Blue Coat two-phase test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Entrance Test (provided by CEM)",
+      "source": "https://www.bluecoatschoolliverpool.org.uk/attachments/download.asp?file=137&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "All applicants must sit the Entrance Test at The Blue Coat School Liverpool. The test provider used by the school is CEM."
     },
     "provider": {
       "value": "CEM",
@@ -1949,10 +1953,10 @@
   {
     "id": "loreto-grammar-school-entrance-examination",
     "name": {
-      "value": "Loreto Grammar School entrance examination",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Governors’ Entrance Examination (GL English and Verbal Reasoning tests, plus the school's own Maths test)",
+      "source": "https://www.loretogrammar.co.uk/docs/Admissions/Admissions_Policy_-_2027_Entry.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Governors’ Entrance Examination is scheduled for the morning of 18th September 2026. It will consist of closed GL tests in English and Verbal Reasoning"
     },
     "provider": {
       "value": "GL Assessment (English and VR identified; mathematics paper listed)",
@@ -2003,10 +2007,10 @@
   {
     "id": "newstead-wood-selection-test",
     "name": {
-      "value": "Newstead Wood selection test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Selection Test (Verbal and Non-Verbal Reasoning)",
+      "source": "https://www.newsteadwood.co.uk/Portals/0/adam/Content/gVILoh3nKEmD5vD8KRHoXg/Link/Admission%20Policy%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Selection Test will consist of papers in Verbal and Non-Verbal reasoning."
     },
     "provider": {
       "value": "School-specific",
@@ -2111,10 +2115,10 @@
   {
     "id": "plymouth-grammar-school-test-dhsb",
     "name": {
-      "value": "Plymouth grammar-school test — DHSB",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Externally designed English and Maths papers plus an internally set DHSB English paper",
+      "source": "https://drive.google.com/file/d/1VR0SiF5w6mdq6gm7SW3EMpMRSuiCdJDr/view",
+      "checked": "2026-11-29",
+      "quote": "Devonport High School for Boys uses papers designed by an external assessment authority in English and Maths. Candidates will also take an internally set English paper (testing composition skills)."
     },
     "provider": {
       "value": "Quest",
@@ -2165,10 +2169,10 @@
   {
     "id": "qegs-penrith-school-entrance-test",
     "name": {
-      "value": "QEGS Penrith school entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Queen Elizabeth Grammar School entrance test",
+      "source": "https://qegspenrith.education/wp-content/uploads/2026/01/Admission-Policy-2027-2028.pdf",
+      "checked": "2026-11-29",
+      "quote": "Admission is based on academic ability and this is determined through the Queen Elizabeth Grammar School entrance test."
     },
     "provider": {
       "value": "FSCE",
@@ -2218,10 +2222,10 @@
   {
     "id": "queen-elizabeth-s-school-barnet-entrance-test",
     "name": {
-      "value": "Queen Elizabeth's School Barnet entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Queen Elizabeth’s School entrance test (multiple-choice Maths and English)",
+      "source": "https://www.qebarnet.co.uk/admissions-information/admissions/",
+      "checked": "2026-11-29",
+      "quote": "Boys come to the School on one of these days to sit multiple-choice tests in Maths and English."
     },
     "provider": {
       "value": "School-specific",
@@ -2440,10 +2444,10 @@
   {
     "id": "skipton-girls-high-school-fsce-test",
     "name": {
-      "value": "Skipton Girls' High School FSCE test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "The school's own selection tests in Mathematics and English",
+      "source": "https://nst-skiptonhigh.reactfiles.co.uk/uploads/document/SGHS-Admissions-Policy-2027-Entry.pdf?t=1772194637?ts=1795920568",
+      "checked": "2026-11-29",
+      "quote": "For eligible candidates (see Explanatory Note 1) the School will set selection tests for entrance into Year 7. These will consist of two separate tests in:"
     },
     "provider": {
       "value": "FSCE",
@@ -2493,10 +2497,10 @@
   {
     "id": "south-wilts-grammar-school-11",
     "name": {
-      "value": "South Wilts Grammar School 11+",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "11+ test (three GL Assessment multiple-choice papers: verbal reasoning, maths and English)",
+      "source": "https://www.swgs.wilts.sch.uk/wp-content/uploads/2026/01/Admissions-Policy-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "The child’s performance in three multiple choice papers in verbal reasoning, mathematics and English, set by GL Assessment"
     },
     "provider": {
       "value": "GL Assessment",
@@ -2547,10 +2551,10 @@
   {
     "id": "st-ambrose-college-entrance-examination",
     "name": {
-      "value": "St Ambrose College entrance examination",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Entrance Examination (Verbal Reasoning, Mathematics and English)",
+      "source": "https://www.st-ambrosecollege.org.uk/attachments/download.asp?file=5051&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "The Entrance Examination will consist of three elements: Verbal Reasoning, Mathematics and English."
     },
     "provider": {
       "value": "GL Assessment for VR; school-produced Maths and English",
@@ -2601,10 +2605,10 @@
   {
     "id": "st-anselm-s-college-entrance-examination",
     "name": {
-      "value": "St Anselm's College entrance examination",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Assessment and testing procedure (3 tests: English, Mathematics and Verbal Reasoning)",
+      "source": "https://st-anselms.com/storage/2026/02/admissions-policy-2027-28-.pdf",
+      "checked": "2026-11-29",
+      "quote": "assessment and testing procedure which consists of 3 tests in English, Mathematics and Verbal Reasoning. Boys who reached the required standard"
     },
     "provider": {
       "value": "School-specific",
@@ -2655,10 +2659,10 @@
   {
     "id": "st-joseph-s-college-entrance-test",
     "name": {
-      "value": "St Joseph's College entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Entrance test (verbal and non-verbal reasoning, multiple choice)",
+      "source": "https://www.stjosephstrentvale.com/admissions/",
+      "checked": "2026-11-29",
+      "quote": "The test comprises of 2 papers. Verbal and Non-Verbal reasoning. The test is multiple choice and standardised."
     },
     "provider": {
       "value": "School-specific",
@@ -2708,10 +2712,10 @@
   {
     "id": "st-michael-s-catholic-grammar-school-entrance-test",
     "name": {
-      "value": "St Michael's Catholic Grammar School entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Entrance test (Verbal Reasoning, Non-Verbal Reasoning, English and Mathematics)",
+      "source": "https://www.st-michaels.barnet.sch.uk/assets/Documents/Attachments/St-Michaels-Admissions-Policy-for-2027-28-v2.pdf",
+      "checked": "2026-11-29",
+      "quote": "All applicants invited to take the test will be required to take written tests which will involve Verbal Reasoning, Non-Verbal Reasoning, English and Mathematics."
     },
     "provider": {
       "value": "School-specific",
@@ -2757,10 +2761,10 @@
   {
     "id": "st-olave-s-two-stage-entrance-test",
     "name": {
-      "value": "St Olave's two-stage entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Selective Eligibility Test (SET), then second stage tests in English and Mathematics",
+      "source": "https://stolaves.reactfiles.co.uk/uploads/key_information/Admissions-Policy-2027-2028-updated-1.pdf",
+      "checked": "2026-11-29",
+      "quote": "must first sit the School’s Selective Eligibility Test (SET), comprising Logic, Mathematics and English questions, designed to determine whether or not candidates are of the School’s required standard"
     },
     "provider": {
       "value": "School-specific",
@@ -2812,10 +2816,10 @@
   {
     "id": "the-latymer-school-entrance-test",
     "name": {
-      "value": "The Latymer School entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "GL Assessment Mathematics and Verbal Reasoning tests, plus an English paper set by the school",
+      "source": "https://www.latymer.co.uk/_site/data/files/documents/5-admissions/399D0278C3C28C2E4E753C53C8FA5AD8.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Mathematics and Verbal Reasoning test will consist of a Mathematics questions booklet and a Verbal Reasoning questions booklet; both will be multiple-choice format set by GL Assessment."
     },
     "provider": {
       "value": "GL Assessment for Maths/VR; school English",
@@ -2866,10 +2870,10 @@
   {
     "id": "tiffin-girls-school-two-stage-test",
     "name": {
-      "value": "Tiffin Girls' School two-stage test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Two-stage test: Stage One (computer-marked English and Maths) and Stage Two (written English and Maths)",
+      "source": "https://fra1.digitaloceanspaces.com/tiffingirls.org/wp-content/uploads/2026/03/11120006/Determined-Admissions-Arrangements-for-entry-September-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Stage One Test will consist of English and Maths questions that are marked by computer."
     },
     "provider": {
       "value": "School-specific",
@@ -2919,10 +2923,10 @@
   {
     "id": "tiffin-school-two-stage-test",
     "name": {
-      "value": "Tiffin School two-stage test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Tiffin School's own two-stage entrance tests in English and Maths (set with Quest)",
+      "source": "https://www.tiffinschool.co.uk/wp-content/uploads/2026/09/Admissions-Policy-2027-28-Adopted-February-2026-1.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Stage One Test will consist of English and Maths questions that are marked by computer."
     },
     "provider": {
       "value": "Quest",
@@ -2972,10 +2976,10 @@
   {
     "id": "upton-hall-school-fcj-entrance-examination",
     "name": {
-      "value": "Upton Hall School FCJ entrance examination",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Entrance Examination (Verbal Reasoning and English papers)",
+      "source": "https://www.uptonhallschool.co.uk/_site/data/files/admissions/A765168B140EA8B4A59E3911C4EDE082.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Examination consists of two papers, one Verbal Reasoning test and one English test"
     },
     "provider": {
       "value": "School-specific",
@@ -3021,10 +3025,10 @@
   {
     "id": "sw-herts-consortium-test",
     "name": {
-      "value": "South West Herts Consortium test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "SW Herts Consortium tests: a verbal reasoning test and a mathematics test (plus separate music aptitude tests)",
+      "source": "https://www.parmiters.herts.sch.uk/attachments/download.asp?file=4002&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "a verbal reasoning test and a mathematics test must have been taken, the results of which will be used to assess academic ability."
     },
     "provider": {
       "value": "South West Herts Schools Consortium (GL Assessment)",
@@ -3074,10 +3078,10 @@
   {
     "id": "dame-alice-owens-entrance-test",
     "name": {
-      "value": "Dame Alice Owen's entrance test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Governors' Entrance Examination",
+      "source": "https://damealiceowens.herts.sch.uk/sixth-form/admissions/secondary-transfer/entrance-exam-information/",
+      "checked": "2026-11-29",
+      "quote": "The Governors’ Entrance Examination consists of two stages:  Part I and Part II."
     },
     "provider": {
       "value": "Dame Alice Owen's School (GL Assessment Part 1)",
@@ -3129,9 +3133,9 @@
     "id": "wandsworth-year-6-test",
     "name": {
       "value": "Wandsworth Year 6 Test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.graveney.org/docs/Admissions_/GRAVENEY_ADMISSIONS_CRITERIA_2027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "All applicants applying to any Wandsworth School will take the Wandsworth Year 6 Test consisting of two papers – Non-Verbal Reasoning and Verbal Reasoning."
     },
     "provider": {
       "value": "Wandsworth Council (GL Assessment)",
@@ -3181,10 +3185,10 @@
   {
     "id": "sutton-set-single-stage",
     "name": {
-      "value": "Sutton SET (single stage)",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Selective Eligibility Test (SET)",
+      "source": "https://www.greenshawlearningtrust.co.uk/attachments/download.asp?file=4338&type=pdf",
+      "checked": "2026-11-29",
+      "quote": "Up to 60 students will be admitted based on the outcome of the Selective Eligibility Test (SET)."
     },
     "provider": {
       "value": "Sutton borough Selective Eligibility Test",
@@ -3234,10 +3238,10 @@
   {
     "id": "reading-girls-select-insight",
     "name": {
-      "value": "Reading Girls' School Cambridge Select Insight",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Selective Stream test (the school's own selection tests)",
+      "source": "https://www.readinggirlsschool.co.uk/page/?title=School+Admissions&pid=200",
+      "checked": "2026-11-29",
+      "quote": "The Selective Stream test takes place end September/early October at the school and you will be informed by the school about the results"
     },
     "provider": {
       "value": "Cambridge CEM (Select Insight)",
@@ -3289,10 +3293,10 @@
   {
     "id": "kings-peterborough-selection-test",
     "name": {
-      "value": "The King's (The Cathedral) School selection test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Governors’ Entrance Examination (English, Mathematics and Verbal Reasoning)",
+      "source": "https://www.kings.peterborough.sch.uk/assets/Documents/Admissions/Admissions-Policy-2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "Pupils admitted to Category B1 will have taken the Governors’ Entrance Examination and will have been ranked in order of merit."
     },
     "provider": {
       "value": "The King's (The Cathedral) School",
@@ -3338,10 +3342,10 @@
   {
     "id": "poole-high-expressly-academic-test",
     "name": {
-      "value": "Poole High School Expressly Academic test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Expressly Academic tests",
+      "source": "https://poolehigh.co.uk/docs/Policies/Admissions_Policy_2027.pdf",
+      "checked": "2026-11-29",
+      "quote": "The testing is classroom based and consists of an English and Maths paper based upon the KS2 national curriculum and a verbal reasoning paper."
     },
     "provider": {
       "value": "Poole High School",
@@ -3392,10 +3396,10 @@
   {
     "id": "winston-churchill-specialist-academic-test",
     "name": {
-      "value": "The Winston Churchill School specialist academic test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Computer-based tests of English and Mathematics (for specialist academic places)",
+      "source": "https://www.wcsc.org.uk/wp-content/uploads/2026/09/WCSC-Determined-Admissions-Criteria-2027-28-final-v2.pdf",
+      "checked": "2026-11-29",
+      "quote": "Up to 23 places based on the marks achieved in tests of English and Mathematics."
     },
     "provider": {
       "value": "The Winston Churchill School",
@@ -3446,10 +3450,10 @@
   {
     "id": "king-john-ability-test",
     "name": {
-      "value": "The King John School ability test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Test of general ability",
+      "source": "https://www.thekjs.essex.sch.uk/docs/2026-2027_Admissions_Policy_-_DETERMINED.pdf",
+      "checked": "2026-11-29",
+      "quote": "Up to 15 per cent of the published admissions limit may be allocated according to the results of a test of general ability"
     },
     "provider": {
       "value": "The King John School",
@@ -3498,10 +3502,10 @@
   {
     "id": "osh-flexi-boarding-select-insight",
     "name": {
-      "value": "Old Swinford Hospital flexi-boarding assessment",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Assessment test (for flexi-boarding places only)",
+      "source": "https://www.oshsch.com/_site/data/files/files/admissions/Admissions%20Policy%202027%20varied.pdf",
+      "checked": "2026-11-29",
+      "quote": "Forty-eight flexi-boarder places (twenty-four each for boys/girls) in Year 7 will be awarded on the basis of academic ability as determined by an assessment test taken in the Michaelmas Term"
     },
     "provider": {
       "value": "Cambridge CEM (Select Insight)",
