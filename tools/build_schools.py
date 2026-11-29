@@ -10,6 +10,7 @@ Writes plain HTML that GitHub Pages serves as-is (the site has no build step):
     /schools/                       index of every published school, by region
     /schools/<area>/                one hub per area (council, or wider region)
     /schools/<slug>/                one page per school with "publish": true
+    /11-plus-tests/<page_slug>/     one page per shared test with a page_slug
 
 The rule that matters: a fact is shown only when it has a value, a source URL
 and a checked date. Anything else stays off the page, and a section with
@@ -89,6 +90,10 @@ PREP_COPY = {
     "own": [
         "The school sets its own test, so its own familiarisation materials are the best guide to "
         "the format. Practise the underlying skills rather than one publisher's paper style.",
+    ],
+    "quest": [
+        "The papers are multiple choice with a separate answer sheet and are marked by computer, with "
+        "each section timed. Practising with an answer sheet and a clock matters as much as knowing the content.",
     ],
     "seag": [
         "The SEAG assessment is English and maths only, with no verbal or non-verbal reasoning. "
@@ -378,6 +383,254 @@ def school_card(s):
             f'<span>{esc(" · ".join(bits))}</span></a>')
 
 
+# ---------------------------------------------------------------- shared blocks
+
+TESTS_DIR = "11-plus-tests"
+
+
+def test_path(route):
+    return f"/{TESTS_DIR}/{route['page_slug']}/" if route.get("page_slug") else None
+
+
+def labelled_rows(facts, src):
+    """Extra labelled facts ({"label", value, source, checked}) as table rows."""
+    rows = []
+    for f in facts or []:
+        v = src.use(f["label"], f)
+        if v:
+            rows.append((esc(f["label"]), esc(v) + (f'<small>{esc(f["note"])}</small>' if f.get("note") else "")))
+    return rows
+
+
+def glance(rows, heading, anchor):
+    if not rows:
+        return None
+    dl = "\n".join(f"        <div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
+    return f"""    <section class="sch-sec" id="{anchor}">
+      <h2>{heading}</h2>
+      <dl class="sch-dl">
+{dl}
+      </dl>
+    </section>"""
+
+
+def next_exact_test(route, today):
+    cycle, _ = cycles_to_show(route)
+    if not cycle:
+        return None
+    future = [e for e in sorted_events(cycle)
+              if e["event"] == "test" and is_iso(e["value"]) and parse_date(e["value"]) >= today]
+    return future[0] if future else None
+
+
+def dates_section(route, src, today, heading_prefix="Key dates"):
+    cycle, previous = cycles_to_show(route)
+    if not cycle:
+        return None
+    events = sorted_events(cycle)
+    for e in events:
+        src.use(event_label(e), e)
+    note = cycle_note(cycle, today)
+    official_next = src.use("Next year's dates", route.get("next_dates_note"))
+    if official_next and note:
+        note = note.split(" We haven't found")[0] + " " + official_next
+    ref = ""
+    if previous:
+        prev_events = sorted_events(previous)
+        for e in prev_events:
+            src.use(event_label(e), e)
+        ref = (f'\n      <details class="sch-prev">\n        <summary>Last year\'s dates (September '
+               f'{previous["entry_year"]} entry), for reference</summary>\n'
+               f'        <ol class="sch-dates">\n{date_list(prev_events, today)}\n        </ol>\n      </details>')
+    return f"""    <section class="sch-sec" id="dates">
+      <h2>{heading_prefix} for September {cycle['entry_year']} entry</h2>
+      {f'<p class="sch-note">{esc(note)}</p>' if note else ''}
+      <ol class="sch-dates">
+{date_list(events, today)}
+      </ol>{ref}
+      <p class="sch-small">Dates can change. Always confirm them on the official page before you plan around them.</p>
+    </section>"""
+
+
+def date_faqs(route, label, today):
+    """FAQ answers about test and registration dates, for a test or a school."""
+    cycle, previous = cycles_to_show(route)
+    faq = []
+    if not cycle:
+        return faq
+
+    def test_answer(cyc):
+        tests = [e for e in sorted_events(cyc) if e["event"] == "test"]
+        if not tests:
+            return None
+        past = all(event_date(e) < today for e in tests)
+        parts = [event_when(e, short=True) + (f" ({event_label(e).lower()})" if len(tests) > 1 else "")
+                 for e in tests]
+        verb = "was" if past else ("is expected in" if not any(is_iso(e["value"]) for e in tests) else "is on")
+        return f"For September {cyc['entry_year']} entry the test {verb} {'; '.join(parts)}."
+    answers = [a for a in (test_answer(cycle), previous and test_answer(previous)) if a]
+    if answers:
+        faq.append((f"When is {label}?", " ".join(answers) + " Check the official page for any change."))
+    regs = [e for e in sorted_events(cycle) if e["event"] in ("registration_opens", "registration_closes")]
+    if regs:
+        faq.append((f"When is registration for {label}?",
+                    f"For September {cycle['entry_year']} entry: "
+                    + " ".join(f"{event_label(e)}: {event_when(e, short=True)}." for e in regs)))
+    return faq
+
+
+def app_box(route, short=False):
+    app_match = [x for x in route.get("app_match", []) if x in APP_SUBJECTS]
+    if not app_match:
+        return ""
+    lines = [APP_SUBJECT_COPY[x] for x in app_match]
+    if short:
+        lines = [subject_list(SUBJECT_LABELS[x] for x in app_match)[:1].upper()
+                 + subject_list(SUBJECT_LABELS[x] for x in app_match)[1:]
+                 + ": short lessons that teach each topic, then exam-style practice"]
+    html_ = ("      <div class=\"sch-app\">\n        <h3>Where 11+ Test Coach helps</h3>\n        <ul>"
+             + "".join(f"<li>{esc(l)}.</li>" for l in lines)
+             + "<li>Timed mock tests, and Taco's hints that point at the method without giving away the answer.</li>"
+             + "</ul>\n")
+    if route.get("not_covered"):
+        html_ += (f"        <p>The app doesn't cover {esc(route['not_covered'])}, so plan "
+                  "separate practice for that part of the test.</p>\n")
+    return html_ + "      </div>"
+
+
+def prepare_section(route, src):
+    exam_type = val(route["exam_type"])
+    familiar = src.use("Familiarisation materials", route["familiarisation_url"])
+    prep = [esc(x) for x in PREP_COPY.get(exam_type, [])]
+    if familiar:
+        prep.append(f'The official familiarisation materials are <a href="{esc(familiar)}" rel="noopener">here</a>. '
+                    "Go through them with your child so the format holds no surprises.")
+    paras = "\n".join(f"      <p>{x}</p>" for x in prep)
+    general = "".join(f"<li>{esc(x)}</li>" for x in PREP_GENERAL)
+    return f"""    <section class="sch-sec" id="prepare">
+      <h2>How to prepare</h2>
+{paras}
+      <ul class="sch-list">{general}</ul>
+{app_box(route)}
+    </section>"""
+
+
+def mid_cta(route, today, who):
+    """A compact download prompt right after the dates, with a live countdown when
+    an exact test date is ahead. The countdown is filled in by the browser, so a
+    static page never shows a stale number."""
+    nxt = next_exact_test(route, today)
+    countdown = (f'<b class="sch-countdown" data-test-date="{nxt["value"]}" hidden></b> ' if nxt else "")
+    return f"""    <aside class="sch-midcta">
+      <p>{countdown}Practise for {esc(who)} with short lessons, exam-style questions and timed mocks. <b>Try it free for 7 days.</b></p>
+      <a class="store-badge" href="{esc(APP_STORE)}"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="135" height="45"></a>
+    </aside>"""
+
+
+COUNTDOWN_JS = """<script>
+  (function () {
+    document.querySelectorAll('[data-test-date]').forEach(function (el) {
+      var days = Math.ceil((new Date(el.dataset.testDate + 'T09:00:00') - new Date()) / 86400000);
+      if (days < 1) return;
+      el.textContent = days < 14 ? days + ' days to test day.' : Math.floor(days / 7) + ' weeks to test day.';
+      el.hidden = false;
+    });
+  })();
+</script>"""
+
+
+def faq_section(faq, heading="Questions parents ask"):
+    if not faq:
+        return None
+    items = "\n".join(f"        <details>\n          <summary>{esc(q)}</summary>\n          <p>{esc(a)}</p>\n        </details>"
+                      for q, a in faq)
+    return f"""    <section class="sch-sec" id="faq">
+      <h2>{heading}</h2>
+      <div class="faq">
+{items}
+      </div>
+    </section>"""
+
+
+def faq_ld(faq):
+    return {"@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q,
+                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+
+
+def sources_section(src, subject_line):
+    srcs = "\n".join(
+        f'        <li><a href="{esc(u)}" rel="noopener nofollow">{esc(short_url(u))}</a>: {esc(", ".join(e["labels"]))}'
+        f' <span>(checked {fmt_short(e["checked"])})</span></li>'
+        for u, e in src.items.items())
+    return f"""    <section class="sch-sec sch-sources">
+      <h2>Sources</h2>
+      <ol>
+{srcs}
+      </ol>
+      <p class="sch-small">11+ Test Coach is an independent practice app. We are not connected to {esc(subject_line)}. We only show facts we have checked against an official source. If something has changed, please tell us at <a href="mailto:help@11testcoach.co.uk">help@11testcoach.co.uk</a>.</p>
+    </section>"""
+
+
+def stats_section(stats, src):
+    """Admissions statistics as a table: one row per measure, one column per entry year."""
+    shown = [f for f in stats or [] if ok(f)]
+    if not shown:
+        return None
+    for f in shown:
+        src.use("Admissions figures", f)
+    years = sorted({f["entry_year"] for f in shown}, reverse=True)[:3]
+    labels = list(OrderedDict.fromkeys(f["label"] for f in shown))
+    cell = {(f["label"], f["entry_year"]): f for f in shown}
+    head = "".join(f'<th scope="col">{y}</th>' for y in years)
+    body = "\n".join(
+        f'          <tr><th scope="row">{esc(l)}</th>'
+        + "".join(f'<td>{esc(cell[(l, y)]["value"]) if (l, y) in cell else "–"}</td>' for y in years)
+        + "</tr>" for l in labels)
+    notes = [f'{f["label"]} ({f["entry_year"]}): {f["note"]}' for f in shown if f.get("note")]
+    notes_html = "".join(f'\n      <p class="sch-small">{esc(n)}</p>' for n in notes)
+    return f"""    <section class="sch-sec" id="stats">
+      <h2>How competitive is it?</h2>
+      <p>Published admissions figures, by year of entry in September.</p>
+      <div class="sch-table-wrap">
+        <table class="sch-table">
+          <thead><tr><th scope="col"><span class="sch-vh">Measure</span></th>{head}</tr></thead>
+          <tbody>
+{body}
+          </tbody>
+        </table>
+      </div>{notes_html}
+    </section>"""
+
+
+def events_section(events, src, today):
+    shown = sorted((e for e in events or [] if ok(e)), key=event_date)
+    # Keep upcoming events and anything in the last four months.
+    shown = [e for e in shown if (today - event_date(e)).days <= 120]
+    if not shown:
+        return None
+    for e in shown:
+        src.use(event_label(e), e)
+    return f"""    <section class="sch-sec" id="open-days">
+      <h2>Open days and events</h2>
+      <ol class="sch-dates">
+{date_list(shown, today)}
+      </ol>
+      <p class="sch-small">Some events need booking. Check the school's website for times and places.</p>
+    </section>"""
+
+
+def publish_problems(s):
+    """What a school still needs before its page is worth publishing."""
+    need = []
+    for key in ("name", "official_admissions_url", "year7_places", "eligibility"):
+        if not ok(s.get(key)):
+            need.append(key)
+    if not any(ok(f) for f in s.get("stats", [])) and not any(ok(e) for e in s.get("open_events", [])):
+        need.append("at least one admissions statistic or open event")
+    return need
+
+
 # ---------------------------------------------------------------- school page
 
 def build_school(s, route, ctx, shell, today):
@@ -390,32 +643,22 @@ def build_school(s, route, ctx, shell, today):
     places = src.use("Year 7 places", s["year7_places"])
     eligibility = src.use("Who can apply", s["eligibility"])
     admissions = src.use("Official admissions page", s["official_admissions_url"])
-
     test_name = src.use("Test name", route["name"])
-    provider = src.use("Test provider", route["provider"])
-    exam_type = val(route["exam_type"])
-    fmt = src.use("Test format", route["format"])
-    subjects = src.use("Subjects tested", route["subjects"]) or []
     qualifying = src.use("Qualifying score", route["qualifying_score"])
-    familiar = src.use("Familiarisation materials", route["familiarisation_url"])
-    # Our judgement of which app subjects fit this test, not a sourced fact.
-    app_match = [x for x in route.get("app_match", []) if x in APP_SUBJECTS]
-    app_names = subject_list(SUBJECT_LABELS[x] for x in app_match)
-    not_covered = route.get("not_covered")
+    tpath = test_path(route)
+    who = possessive(s.get("short_name") or name) + " test"
 
-    cycle, previous = cycles_to_show(route)
     area = s["area"]
     trail = [("Home", "/"), ("Schools", "/schools/"),
              (area["name"], f"/schools/{area['slug']}/"), (name, f"/schools/{s['slug']}/")]
     crumb_html, crumb_ld = crumbs(trail)
-    faq = []
-    out = [f"    {crumb_html}"]
+    faq, out = [], [f"    {crumb_html}"]
 
     # ---- head
     facts_line = " · ".join(b for b in (
         town, GENDER_LABELS.get(gender or ""), TYPE_LABELS.get(stype or "", stype)) if b)
-    intro = [f"{esc(name)} selects pupils with an 11+ test"
-             + (f": the <b>{esc(test_name)}</b>" if test_name else "") + "."]
+    test_ref = (f'<a href="{tpath}"><b>{esc(test_name)}</b></a>' if tpath else f"<b>{esc(test_name)}</b>")
+    intro = [f"{esc(name)} selects pupils with an 11+ test" + (f": the {test_ref}" if test_name else "") + "."]
     if places:
         intro.append(f"Year&nbsp;7 places: {esc(places)}.")
     out.append(f"""    <section class="page-head sch-head">
@@ -423,158 +666,107 @@ def build_school(s, route, ctx, shell, today):
       <h1 class="section-title">{esc(name)} 11+ exam</h1>
       {f'<p class="sch-facts">{esc(facts_line)}</p>' if facts_line else ''}
       <p class="section-sub">{' '.join(intro)}</p>
-      <p class="sch-checked">Last checked {fmt_short(src.latest())} against the official sources listed at the bottom of this page.</p>
+      <p class="sch-checked">Last checked {{LAST_CHECKED}} against the official sources listed at the bottom of this page.</p>
     </section>""")
 
-    # ---- exam overview
+    # ---- the school at a glance
     rows = []
-    if test_name:
-        rows.append(("Test", esc(test_name)))
-    if provider:
-        rows.append(("Written by", esc(provider)))
-    if subjects:
-        rows.append(("Covers", esc(subject_list(subjects))))
-    if fmt:
-        rows.append(("Format", esc(fmt)))
-    if qualifying:
-        rows.append(("Qualifying score", esc(qualifying)))
     if places:
         note = s["year7_places"].get("note")
         rows.append(("Year 7 places", esc(places) + (f'<small>{esc(note)}</small>' if note else "")))
+    if test_name:
+        rows.append(("Entrance test", (f'<a href="{tpath}">{esc(test_name)}</a>' if tpath else esc(test_name))))
+    if qualifying:
+        rows.append(("Test pass standard" if tpath else "Qualifying score", esc(qualifying)))
+    rows += labelled_rows(s.get("extra"), src)
     if council:
         rows.append(("Local authority", esc(council)))
-    if rows:
-        dl = "\n".join(f"        <div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
-        out.append(f"""    <section class="sch-sec" id="exam">
-      <h2>The exam at a glance</h2>
-      <dl class="sch-dl">
-{dl}
-      </dl>
-    </section>""")
+    out.append(glance(rows, "The school at a glance", "school"))
 
-    # ---- key dates
-    if cycle:
-        events = sorted_events(cycle)
-        for e in events:
-            src.use(event_label(e), e)
-        note = cycle_note(cycle, today)
-        ref = ""
-        if previous:
-            prev_events = sorted_events(previous)
-            for e in prev_events:
-                src.use(event_label(e), e)
-            ref = (f'\n      <details class="sch-prev">\n        <summary>Last year\'s dates (September '
-                   f'{previous["entry_year"]} entry), for reference</summary>\n'
-                   f'        <ol class="sch-dates">\n{date_list(prev_events, today)}\n        </ol>\n      </details>')
-        out.append(f"""    <section class="sch-sec" id="dates">
-      <h2>Key dates for September {cycle['entry_year']} entry</h2>
-      {f'<p class="sch-note">{esc(note)}</p>' if note else ''}
-      <ol class="sch-dates">
-{date_list(events, today)}
-      </ol>{ref}
-      <p class="sch-small">Dates can change. Always confirm them on the official admissions page before you plan around them.</p>
-    </section>""")
-
-        def test_answer(cyc):
-            tests = [e for e in sorted_events(cyc) if e["event"] == "test"]
-            if not tests:
-                return None
-            past = all(event_date(e) < today for e in tests)
-            parts = [event_when(e, short=True) + (f" ({event_label(e).lower()})" if len(tests) > 1 else "")
-                     for e in tests]
-            verb = "was" if past else ("is expected in" if not any(is_iso(e["value"]) for e in tests) else "is on")
-            return f"For September {cyc['entry_year']} entry the test {verb} {'; '.join(parts)}."
-        answers = [a for a in (test_answer(cycle), previous and test_answer(previous)) if a]
-        if answers:
-            faq.append((f"When is the 11+ test for {name}?", " ".join(answers)
-                        + " Check the official admissions page for any change."))
-        regs = [e for e in events if e["event"] in ("registration_opens", "registration_closes")]
-        if regs:
-            faq.append((f"When is 11+ registration for {name}?",
-                        f"For September {cycle['entry_year']} entry: "
-                        + " ".join(f"{event_label(e)}: {event_when(e, short=True)}." for e in regs)))
-
-    # ---- what the test covers
-    if subjects:
-        lis = "".join(f"<li>{esc(x)}</li>" for x in subjects)
-        out.append(f"""    <section class="sch-sec" id="covers">
-      <h2>What the test covers</h2>
-      <ul class="sch-chips">{lis}</ul>
-    </section>""")
-        faq.append((f"What is in the 11+ test for {name}?",
-                    f"{subject_list(subjects)}." + (f" {fmt}" if fmt else "")))
-
-    # ---- how to prepare
-    prep = list(PREP_COPY.get(exam_type, []))
-    if familiar:
-        prep.append(f'The official familiarisation materials are <a href="{esc(familiar)}" rel="noopener">here</a>. '
-                    "Go through them with your child so the format holds no surprises.")
-    app_lines = [APP_SUBJECT_COPY[x] for x in app_match]
-    app_html = ""
-    if app_lines:
-        app_html = ("      <div class=\"sch-app\">\n        <h3>Where 11+ Test Coach helps</h3>\n        <ul>"
-                    + "".join(f"<li>{esc(l)}.</li>" for l in app_lines)
-                    + "<li>Timed mock tests, and Taco's hints that point at the method without giving away the answer.</li>"
-                    + "</ul>\n")
-        if not_covered:
-            app_html += (f"        <p>The app doesn't cover {esc(not_covered)}, so plan "
-                         "separate practice for that part of the test.</p>\n")
-        app_html += "      </div>"
-    paras = "\n".join(f"      <p>{p if '<a ' in p else esc(p)}</p>" for p in prep)
-    general = "".join(f"<li>{esc(p)}</li>" for p in PREP_GENERAL)
-    out.append(f"""    <section class="sch-sec" id="prepare">
-      <h2>How to prepare</h2>
-{paras}
-      <ul class="sch-list">{general}</ul>
-{app_html}
-    </section>""")
-
-    # ---- eligibility
+    # ---- competitiveness, open days, who can apply
+    for block in (stats_section(s.get("stats"), src), events_section(s.get("open_events"), src, today)):
+        if block:
+            out.append(block)
     if eligibility:
         out.append(f"""    <section class="sch-sec" id="eligibility">
-      <h2>Who can apply</h2>
+      <h2>Who gets a place</h2>
       <p>{esc(eligibility)}</p>
     </section>""")
-        faq.append((f"Who can apply to {name}?", eligibility))
+
+    if tpath:
+        # The test has its own page: show only the essentials here and link to it,
+        # so dozens of schools sharing a test don't repeat the same long text.
+        cycle, _ = cycles_to_show(route)
+        nxt = sorted_events(cycle) if cycle else []
+        for e in nxt:
+            src.use(event_label(e), e)
+        key = [e for e in nxt if e["event"] in ("registration_opens", "registration_closes", "test", "results")]
+        note = cycle_note(cycle, today) if cycle else None
+        official_next = src.use("Next year's dates", route.get("next_dates_note"))
+        if official_next and note:
+            note = note.split(" We haven't found")[0] + " " + official_next
+        out.append(f"""    <section class="sch-sec" id="test">
+      <h2>The {esc(test_name)}</h2>
+      <p>{esc(name)} doesn't set its own 11+ paper. Children sit the {esc(test_name)}{f", which covers {esc(subject_list(in_sentence(x) for x in val(route['subjects'])))}" if ok(route['subjects']) else ''}.</p>
+      {f'<p class="sch-note">{esc(note)}</p>' if note else ''}
+      {f'<h3>Key dates for September {cycle["entry_year"]} entry</h3>' if key else ''}
+      {f'<ol class="sch-dates">{chr(10)}{date_list(key, today)}{chr(10)}      </ol>' if key else ''}
+      <p><a class="btn ghost" href="{tpath}">Full {esc(test_name)} guide: format, all dates and how to prepare</a></p>
+    </section>""")
+        out.append(mid_cta(route, today, who))
+        out.append(f"""    <section class="sch-sec" id="prepare">
+      <h2>Getting ready</h2>
+      <p>{esc(' '.join(PREP_COPY.get(val(route['exam_type']), [])[:1]))}</p>
+{app_box(route, short=True)}
+    </section>""")
+        faq += [x for x in date_faqs(route, f"the 11+ test for {name}", today) if x[0].startswith("When is the")]
+    else:
+        # The school's own test: the full test guide lives on this page.
+        fmt = src.use("Test format", route["format"])
+        provider = src.use("Test provider", route["provider"])
+        subjects = src.use("Subjects tested", route["subjects"]) or []
+        trows = [(k, esc(v)) for k, v in (("Written by", provider), ("Covers", subject_list(subjects)),
+                                          ("Format", fmt)) if v]
+        trows += labelled_rows(route.get("glance"), src)
+        out.append(glance(trows, "The test at a glance", "exam"))
+        d = dates_section(route, src, today)
+        if d:
+            out.append(d)
+        out.append(mid_cta(route, today, who))
+        out.append(prepare_section(route, src))
+        faq += date_faqs(route, f"the 11+ test for {name}", today)
+        if subjects:
+            faq.append((f"What is in the 11+ test for {name}?",
+                        f"{subject_list(subjects)}." + (f" {fmt}" if fmt else "")))
+
+    # ---- school FAQ
     if places:
         faq.append((f"How many Year 7 places does {name} have?",
                     f"{places[:1].upper() + places[1:]}." + (f" {s['year7_places']['note']}" if s['year7_places'].get('note') else "")))
     if qualifying:
         faq.append((f"What score does my child need for {name}?", qualifying
                     if not qualifying[:1].isdigit() else f"The qualifying score is {qualifying}."))
-    faq.append((f"How can my child prepare for the 11+ for {name}?",
-                " ".join(PREP_COPY.get(exam_type, [])[:1]) + " "
-                + "Short, regular practice works best: find the weak topics early, teach them, then "
-                "practise and finish with timed mock tests. 11+ Test Coach has lessons, practice and mock "
-                "tests for " + (app_names or "maths, English, verbal and non-verbal reasoning")
-                + ", with a 7-day free trial."))
+    if eligibility:
+        faq.append((f"How are places at {name} given out?", eligibility))
+    stats = [f for f in s.get("stats", []) if ok(f)]
+    if stats:
+        latest = max(f["entry_year"] for f in stats)
+        faq.append((f"How hard is it to get into {name}?",
+                    f"For September {latest} entry: " + " ".join(
+                        f"{f['label']}: {f['value']}." for f in stats if f["entry_year"] == latest)))
+    out.append(faq_section(faq))
 
-    # ---- FAQ
-    faq_html = "\n".join(f"        <details>\n          <summary>{esc(q)}</summary>\n          <p>{esc(a)}</p>\n        </details>"
-                         for q, a in faq)
-    out.append(f"""    <section class="sch-sec" id="faq">
-      <h2>Questions parents ask</h2>
-      <div class="faq">
-{faq_html}
-      </div>
-    </section>""")
-
-    # ---- official link
     out.append(f"""    <section class="sch-sec sch-official">
       <h2>Official admissions information</h2>
       <p>The school's own admissions page has the full policy, the forms and any changes to dates.</p>
       <a class="btn ghost" href="{esc(admissions)}" rel="noopener">{esc(name)} admissions ({esc(domain(admissions))})</a>
     </section>""")
-
-    # ---- call to action
-    # short_name is our own wording (e.g. "RGS High Wycombe"), used only where the
-    # full official name reads badly, like a possessive.
-    out.append(cta_block(f"Practise for {possessive(s.get('short_name') or name)} test",
+    app_names = subject_list(SUBJECT_LABELS[x] for x in route.get("app_match", []) if x in APP_SUBJECTS)
+    out.append(cta_block(f"Practise for {who}",
                          "Short lessons that teach each topic, then exam-style practice and timed mocks"
-                         + (f" in {esc(app_names)}" if app_names else "")
-                         + ". <b>7-day free trial.</b>"))
+                         + (f" in {esc(app_names)}" if app_names else "") + ". <b>7-day free trial.</b>"))
 
-    # ---- related schools
+    # ---- related
     same_area = [x for x in ctx["by_area"][area["slug"]] if x["slug"] != s["slug"]]
     same_route = [x for x in ctx["by_route"][s["exam_route"]]
                   if x["slug"] != s["slug"] and x["area"]["slug"] != area["slug"]]
@@ -583,65 +775,189 @@ def build_school(s, route, ctx, shell, today):
         rel.append(f'      <h3>Other schools in {esc(area["name"])}</h3>\n      <div class="sch-cards">'
                    + "".join(school_card(x) for x in same_area) + "</div>")
     if same_route:
-        rel.append(f'      <h3>Other schools that use the {esc(test_name or "same test")}</h3>\n      <div class="sch-cards">'
+        rel.append(f'      <h3>Other schools that use the {esc(test_name)}</h3>\n      <div class="sch-cards">'
                    + "".join(school_card(x) for x in same_route) + "</div>")
-    rel.append(f'      <p class="sch-small"><a href="/schools/{area["slug"]}/">All 11+ schools in {esc(area["name"])}</a> · '
-               '<a href="/schools/">All schools</a></p>')
-    out.append('    <section class="sch-sec" id="related">\n      <h2>Related schools</h2>\n'
-               + "\n".join(rel) + "\n    </section>")
+    links = [f'<a href="/schools/{area["slug"]}/">All 11+ schools in {esc(area["name"])}</a>']
+    if tpath:
+        links.append(f'<a href="{tpath}">{esc(test_name)} guide</a>')
+    links.append('<a href="/schools/">All schools</a>')
+    rel.append(f'      <p class="sch-small">{" · ".join(links)}</p>')
+    out.append('    <section class="sch-sec" id="related">\n      <h2>Related</h2>\n' + "\n".join(rel) + "\n    </section>")
 
-    # ---- sources + disclaimer
-    srcs = "\n".join(
-        f'        <li><a href="{esc(u)}" rel="noopener nofollow">{esc(short_url(u))}</a>: {esc(", ".join(e["labels"]))}'
-        f' <span>(checked {fmt_short(e["checked"])})</span></li>'
-        for u, e in src.items.items())
-    out.append(f"""    <section class="sch-sec sch-sources">
-      <h2>Sources</h2>
-      <ol>
-{srcs}
-      </ol>
-      <p class="sch-small">11+ Test Coach is an independent practice app. We are not connected to {esc(name)}, the test provider or the local council. We only show facts we have checked against an official source. If something has changed, please tell us at <a href="mailto:help@11testcoach.co.uk">help@11testcoach.co.uk</a>.</p>
-    </section>""")
+    out.append(sources_section(src, f"{name}, the test provider or the local council"))
 
     # ---- meta
-    # Search results cut titles at roughly 60 characters: take the fullest that fits.
-    title = next(c for c in (f"{name} 11+ exam: test dates, subjects and places | 11+ Test Coach",
-                             f"{name} 11+ exam: test dates and subjects | 11+ Test Coach",
-                             f"{name} 11+ exam: test dates and subjects",
+    title = next(c for c in (f"{name} 11+ exam: places, dates and entry scores | 11+ Test Coach",
+                             f"{name} 11+ exam: places and test dates | 11+ Test Coach",
+                             f"{name} 11+ exam: places and test dates",
                              f"{name} 11+ exam guide", f"{name} 11+")
                  if len(c) <= 65 or c == f"{name} 11+")
-    desc_bits = [f"{name} 11+ guide"]
-    if test_name:
-        desc_bits.append(f"the {test_name}")
-    if subjects:
-        desc_bits.append("what it covers")
-    if cycle:
-        desc_bits.append(f"key dates for {cycle['entry_year']} entry")
+    bits = [f"{name} 11+ guide"]
     if places and places.isdigit():
-        desc_bits.append(f"{places} Year 7 places")
-    description = desc_bits[0] + ": " + ", ".join(desc_bits[1:]) + ", and how to prepare."
-    while len(description) > 158 and len(desc_bits) > 2:
-        desc_bits.pop()
-        description = desc_bits[0] + ": " + ", ".join(desc_bits[1:]) + ", and how to prepare."
+        bits.append(f"{places} Year 7 places")
+    if stats:
+        bits.append("recent admissions figures")
+    if test_name:
+        bits.append(f"the {test_name} and its dates")
+    bits.append("who gets a place")
+    description = bits[0] + ": " + ", ".join(bits[1:]) + ", and how to prepare."
+    while len(description) > 158 and len(bits) > 2:
+        bits.pop(1)
+        description = bits[0] + ": " + ", ".join(bits[1:]) + ", and how to prepare."
 
-    school_ld = {"@type": "School", "name": name,
-                 "url": admissions,
+    school_ld = {"@type": "School", "name": name, "url": admissions,
                  "address": {"@type": "PostalAddress", "addressCountry": "GB",
                              **({"addressLocality": town} if town else {}),
                              **({"addressRegion": council} if council else {})}}
+    body = "\n\n".join(x for x in out if x).replace("{LAST_CHECKED}", fmt_short(src.latest()))
     jsonld = [
-        {"@context": "https://schema.org", "@type": "WebPage",
-         "name": title, "url": f"{SITE}/schools/{s['slug']}/", "description": description,
+        {"@context": "https://schema.org", "@type": "WebPage", "name": title,
+         "url": f"{SITE}/schools/{s['slug']}/", "description": description,
          "dateModified": src.latest(), "inLanguage": "en-GB",
          "isPartOf": {"@type": "WebSite", "name": "11+ Test Coach", "url": SITE + "/"},
          "about": school_ld},
-        crumb_ld,
-        {"@context": "https://schema.org", "@type": "FAQPage",
-         "mainEntity": [{"@type": "Question", "name": q,
-                         "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
-    ]
+        crumb_ld, faq_ld(faq)]
     return page(shell, title=title, description=description, path=f"/schools/{s['slug']}/",
-                body="\n\n".join(out), jsonld=jsonld), src.latest()
+                body=body + "\n" + COUNTDOWN_JS, jsonld=jsonld), src.latest()
+
+
+# ---------------------------------------------------------------- test page
+
+def build_test(route, schools_live, all_schools, shell, today):
+    src = Sources()
+    name = src.use("Test name", route["name"])
+    provider = src.use("Test provider", route["provider"])
+    fmt = src.use("Test format", route["format"])
+    subjects = src.use("Subjects tested", route["subjects"]) or []
+    qualifying = src.use("Pass standard", route["qualifying_score"])
+    official = src.use("Official test page", route["official_url"])
+    path = test_path(route)
+    trail = [("Home", "/"), ("11+ tests", f"/{TESTS_DIR}/"), (name, path)]
+    crumb_html, crumb_ld = crumbs(trail)
+    out = [f"    {crumb_html}"]
+
+    cycle, _ = cycles_to_show(route)
+    nxt = next_exact_test(route, today)
+    count_list = src.use("Schools that use the test", route.get("schools_list"))
+    intro = [f"Everything parents need about the {esc(name)}: what's in it, the key dates, the pass standard and how to prepare."]
+    if count_list:
+        intro.append(f"It is used by {len(count_list)} schools.")
+    out.append(f"""    <section class="page-head sch-head">
+      <div class="kicker">11+ test guide</div>
+      <h1 class="section-title">The {esc(name)}: dates, format and pass mark</h1>
+      <p class="section-sub">{' '.join(intro)}</p>
+      <p class="sch-checked">Last checked {{LAST_CHECKED}} against the official sources listed at the bottom of this page.</p>
+    </section>""")
+
+    rows = [(k, esc(v)) for k, v in (("Run by", provider), ("Covers", subject_list(subjects)),
+                                     ("Format", fmt), ("Pass standard", qualifying)) if v]
+    rows += labelled_rows(route.get("glance"), src)
+    out.append(glance(rows, "The test at a glance", "exam"))
+    d = dates_section(route, src, today)
+    if d:
+        out.append(d)
+    out.append(mid_cta(route, today, f"the {name}"))
+
+    if subjects:
+        lis = "".join(f"<li>{esc(x)}</li>" for x in subjects)
+        out.append(f"""    <section class="sch-sec" id="covers">
+      <h2>What the test covers</h2>
+      <ul class="sch-chips">{lis}</ul>
+    </section>""")
+
+    # Pass standard and results over the years.
+    history = [f for f in route.get("pass_history", []) if ok(f)]
+    numbers = [f for f in route.get("numbers", []) if ok(f)]
+    if history or numbers:
+        tbl = stats_section(history + numbers, src)
+        out.append(tbl.replace("How competitive is it?", "Pass standard and results by year")
+                      .replace("Published admissions figures, by year of entry in September.",
+                               "Published figures, by year of entry in September."))
+
+    out.append(prepare_section(route, src))
+
+    # Schools.
+    live_by_name = {val(s["name"]): s for s in schools_live}
+    if count_list:
+        items = []
+        for sc in count_list:
+            s = (next((x for x in schools_live if x["slug"] == sc.get("slug")), None)
+                 or live_by_name.get(sc["name"]))
+            label = esc(sc["name"]) + (f' <span>{esc(sc["town"])}</span>' if sc.get("town") else "")
+            items.append(f'<li><a href="/schools/{s["slug"]}/">{label}</a></li>' if s else f"<li>{label}</li>")
+        out.append(f"""    <section class="sch-sec" id="schools">
+      <h2>Schools that use the {esc(name)}</h2>
+      <p>Schools with a link have a full guide: places, admissions figures and who gets a place.</p>
+      <ul class="sch-schools">{''.join(items)}</ul>
+    </section>""")
+    elif schools_live:
+        out.append(f'    <section class="sch-sec" id="schools">\n      <h2>Schools that use the {esc(name)}</h2>\n      <div class="sch-cards">'
+                   + "".join(school_card(s) for s in schools_live) + "</div>\n    </section>")
+
+    faq = date_faqs(route, f"the {name}", today)
+    if subjects:
+        faq.append((f"What is in the {name}?", f"{subject_list(subjects)}." + (f" {fmt}" if fmt else "")))
+    if qualifying:
+        faq.append((f"What is the pass mark for the {name}?", qualifying))
+    for f in route.get("faq_extra", []):
+        if ok(f):
+            src.use(f["question"], f)
+            faq.append((f["question"], f["value"]))
+    faq.append((f"How can my child prepare for the {name}?",
+                " ".join(PREP_COPY.get(val(route["exam_type"]), [])[:1])
+                + " Short, regular practice works best: find the weak topics early, teach them, then practise "
+                "and finish with timed mock tests. 11+ Test Coach has lessons, practice and mock tests, "
+                "with a 7-day free trial."))
+    out.append(faq_section(faq))
+    if official:
+        out.append(f"""    <section class="sch-sec sch-official">
+      <h2>Official information</h2>
+      <p>The official page has registration, the familiarisation materials and any change to dates.</p>
+      <a class="btn ghost" href="{esc(official)}" rel="noopener">{esc(name)} ({esc(domain(official))})</a>
+    </section>""")
+    out.append(cta_block(f"Practise for the {name}",
+                         "Short lessons that teach each topic, then exam-style practice and timed mocks. "
+                         "<b>7-day free trial.</b>"))
+    out.append(sources_section(src, f"the {name}, its schools or the local council"))
+
+    year = ""
+    title = next(c for c in (f"{name}{year}: dates, format and pass mark | 11+ Test Coach",
+                             f"{name}{year}: dates, format and pass mark", f"{name}{year} guide")
+                 if len(c) <= 65 or c.endswith(" guide"))
+    description = (f"The {name}{year}: registration and test dates, what the papers cover, the pass standard "
+                   "and how to prepare, checked against official sources.")
+    body = "\n\n".join(x for x in out if x).replace("{LAST_CHECKED}", fmt_short(src.latest()))
+    jsonld = [
+        {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": SITE + path,
+         "description": description, "dateModified": src.latest(), "inLanguage": "en-GB",
+         "isPartOf": {"@type": "WebSite", "name": "11+ Test Coach", "url": SITE + "/"},
+         "about": {"@type": "Thing", "name": name, **({"url": official} if official else {})}},
+        crumb_ld, faq_ld(faq)]
+    return page(shell, title=title, description=description, path=path,
+                body=body + "\n" + COUNTDOWN_JS, jsonld=jsonld), src.latest()
+
+
+def build_tests_index(test_routes, shell):
+    crumb_html, crumb_ld = crumbs([("Home", "/"), ("11+ tests", f"/{TESTS_DIR}/")])
+    cards = "".join(f'<a class="sch-card" href="{test_path(r)}"><b>{esc(val(r["name"]))}</b>'
+                    f'<span>{esc(subject_list(val(r["subjects"]) or []))}</span></a>' for r in test_routes)
+    out = [f"    {crumb_html}",
+           """    <section class="page-head sch-head">
+      <div class="kicker">11+ test guides</div>
+      <h1 class="section-title">11+ tests explained</h1>
+      <p class="section-sub">Many grammar schools share one 11+ test. Each guide covers the format, the dates, the pass standard and how to prepare, checked against official sources.</p>
+    </section>""",
+           f'    <section class="sch-sec">\n      <div class="sch-cards">{cards}</div>\n'
+           '      <p class="sch-small"><a href="/schools/">Find your school</a></p>\n    </section>',
+           cta_block("Practise for the 11+ with Taco",
+                     "Short lessons that teach each topic, then exam-style practice and timed mocks in "
+                     "maths, English, verbal and non-verbal reasoning. <b>7-day free trial.</b>")]
+    title = "11+ tests explained: dates, format and pass marks | 11+ Test Coach"
+    description = "Guides to the 11+ tests shared by grammar schools: format, registration and test dates, pass standard and how to prepare."
+    jsonld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
+               "url": f"{SITE}/{TESTS_DIR}/", "description": description, "inLanguage": "en-GB"}, crumb_ld]
+    return page(shell, title=title, description=description, path=f"/{TESTS_DIR}/",
+                body="\n\n".join(out), jsonld=jsonld)
 
 
 # ---------------------------------------------------------------- hubs
@@ -650,27 +966,20 @@ def build_area(area, schools, region, siblings, routes, shell, today):
     trail = [("Home", "/"), ("Schools", "/schools/"), (area["name"], f"/schools/{area['slug']}/")]
     crumb_html, crumb_ld = crumbs(trail)
     route_ids = {s["exam_route"] for s in schools}
-    shared = routes[next(iter(route_ids))] if len(route_ids) == 1 else None
     out = [f"    {crumb_html}",
            f"""    <section class="page-head sch-head">
       <div class="kicker">11+ schools</div>
       <h1 class="section-title">11+ schools in {esc(area['name'])}</h1>
-      <p class="section-sub">Exam guides for the grammar and selective schools in {esc(area['name'])}: which test each one uses, what it covers, the key dates and how to prepare.</p>
+      <p class="section-sub">Guides to the grammar and selective schools in {esc(area['name'])}: places, admissions figures, who gets a place, and the test each one uses.</p>
     </section>"""]
-    if shared and ok(shared["name"]):
-        cycle, _ = cycles_to_show(shared)
-        dates = ""
-        if cycle:
-            note = cycle_note(cycle, today)
-            dates = ((f'<p class="sch-note">{esc(note)}</p>\n' if note else "")
-                     + f'      <ol class="sch-dates">\n{date_list(sorted_events(cycle), today)}\n      </ol>')
-        out.append(f"""    <section class="sch-sec">
-      <h2>The {esc(val(shared['name']))}</h2>
-      <p>{'Every school below uses' if len(schools) > 1 else 'The school below uses'} this test{f", which covers {esc(subject_list(in_sentence(x) for x in val(shared['subjects'])))}" if ok(shared['subjects']) else ''}. The school {'pages have' if len(schools) > 1 else 'page has'} the details{f'. The dates below are for September {cycle["entry_year"]} entry' if cycle else ''}.</p>
-      {dates}
-    </section>""")
     out.append('    <section class="sch-sec">\n      <h2>Schools</h2>\n      <div class="sch-cards">'
                + "".join(school_card(s) for s in schools) + "</div>\n    </section>")
+    tests = [routes[r] for r in sorted(route_ids) if test_path(routes[r])]
+    if tests:
+        out.append('    <section class="sch-sec">\n      <h2>The tests</h2>\n      <div class="sch-cards">'
+                   + "".join(f'<a class="sch-card" href="{test_path(r)}"><b>{esc(val(r["name"]))}</b>'
+                             '<span>Format, dates, pass standard and how to prepare</span></a>' for r in tests)
+                   + "</div>\n    </section>")
     if siblings:
         out.append(f'    <section class="sch-sec">\n      <h2>Also in {esc(region)}</h2>\n      <p class="sch-links">'
                    + " · ".join(f'<a href="/schools/{a["slug"]}/">{esc(a["name"])}</a>' for a in siblings)
@@ -678,29 +987,33 @@ def build_area(area, schools, region, siblings, routes, shell, today):
     out.append(cta_block("Practise for the 11+ with Taco",
                          "Short lessons that teach each topic, then exam-style practice and timed mocks in "
                          "maths, English, verbal and non-verbal reasoning. <b>7-day free trial.</b>"))
-    title = f"11+ schools in {area['name']}: tests, dates and places | 11+ Test Coach"
+    title = f"11+ schools in {area['name']}: places, dates and tests | 11+ Test Coach"
     description = (f"11+ guides for grammar and selective schools in {area['name']}: "
                    + ", ".join(val(s["name"]) for s in schools[:4])
-                   + (" and more" if len(schools) > 4 else "") + ". Test dates, subjects and how to prepare.")
+                   + (" and more" if len(schools) > 4 else "") + ". Places, admissions figures and test dates.")
     jsonld = [
         {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
          "url": f"{SITE}/schools/{area['slug']}/", "description": description, "inLanguage": "en-GB",
          "hasPart": [{"@type": "WebPage", "name": val(s["name"]), "url": f"{SITE}/schools/{s['slug']}/"}
                      for s in schools]},
-        crumb_ld,
-    ]
+        crumb_ld]
     return page(shell, title=title, description=description, path=f"/schools/{area['slug']}/",
                 body="\n\n".join(out), jsonld=jsonld)
 
 
-def build_index(by_region, shell):
+def build_index(by_region, test_routes, shell):
     crumb_html, crumb_ld = crumbs([("Home", "/"), ("Schools", "/schools/")])
     out = [f"    {crumb_html}",
            """    <section class="page-head sch-head">
       <div class="kicker">11+ school guides</div>
       <h1 class="section-title">11+ guides by school</h1>
-      <p class="section-sub">For each school: the test it uses, what the test covers, the key dates and how to prepare. Every fact is checked against the school's or council's own pages, and we leave a fact out rather than guess. More schools are being added.</p>
+      <p class="section-sub">For each school: Year 7 places, recent admissions figures, who gets a place, and the test it uses. Every fact is checked against the school's or council's own pages, and we leave a fact out rather than guess. More schools are being added.</p>
     </section>"""]
+    if test_routes:
+        out.append('    <section class="sch-sec">\n      <h2>By test</h2>\n      <div class="sch-cards">'
+                   + "".join(f'<a class="sch-card" href="{test_path(r)}"><b>{esc(val(r["name"]))}</b>'
+                             '<span>Format, dates and pass standard</span></a>' for r in test_routes)
+                   + "</div>\n    </section>")
     for region, areas in by_region.items():
         blocks = []
         for area, schools in areas:
@@ -710,9 +1023,9 @@ def build_index(by_region, shell):
     out.append(cta_block("Practise for the 11+ with Taco",
                          "Short lessons that teach each topic, then exam-style practice and timed mocks in "
                          "maths, English, verbal and non-verbal reasoning. <b>7-day free trial.</b>"))
-    title = "11+ school guides: test dates, subjects and places | 11+ Test Coach"
-    description = ("11+ exam guides for grammar and selective schools: the test each school uses, "
-                   "what it covers, key dates, Year 7 places and how to prepare.")
+    title = "11+ school guides: places, dates and entry scores | 11+ Test Coach"
+    description = ("11+ guides for grammar and selective schools: Year 7 places, admissions figures, "
+                   "who gets a place, the test each school uses and its dates.")
     jsonld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
                "url": f"{SITE}/schools/", "description": description, "inLanguage": "en-GB"}, crumb_ld]
     return page(shell, title=title, description=description, path="/schools/",
@@ -721,12 +1034,15 @@ def build_index(by_region, shell):
 
 # ---------------------------------------------------------------- sitemap
 
-def sitemap(existing, school_urls):
-    """Keep every non-/schools/ entry as it is; replace the /schools/ ones."""
+GENERATED = ("/schools/", f"/{TESTS_DIR}/")
+
+
+def sitemap(existing, urls):
+    """Keep every entry this script doesn't own; replace the ones it does."""
     keep = [m.group(0) for m in re.finditer(r"  <url>.*?</url>", existing, re.S)
-            if "/schools/" not in m.group(0)]
+            if not any(g in m.group(0) for g in GENERATED)]
     new = [f"  <url>\n    <loc>{SITE}{path}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>"
-           for path, lastmod in school_urls]
+           for path, lastmod in urls]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "\n".join(keep + new) + "\n</urlset>\n")
@@ -737,8 +1053,11 @@ def sitemap(existing, school_urls):
 def build(today):
     schools, routes = load()
     shell = read_shell()
-    live = [s for s in schools if s.get("publish")]
-    live.sort(key=lambda s: val(s["name"]))
+    live = sorted((s for s in schools if s.get("publish")), key=lambda s: val(s["name"]))
+    for s in live:
+        problems = publish_problems(s)
+        if problems:
+            sys.exit(f"{s['slug']} is set to publish but still needs: {', '.join(problems)}")
 
     by_area, by_route = defaultdict(list), defaultdict(list)
     for s in live:
@@ -747,9 +1066,21 @@ def build(today):
     ctx = {"by_area": by_area, "by_route": by_route}
 
     files, urls = {}, []
+    test_routes = sorted((r for r in routes.values() if r.get("page_slug") and ok(r["name"])),
+                         key=lambda r: val(r["name"]))
+    for r in test_routes:
+        text, lastmod = build_test(r, by_route.get(r["id"], []), schools, shell, today)
+        files[f"{TESTS_DIR}/{r['page_slug']}/index.html"] = text
+        urls.append((test_path(r), lastmod))
+    if test_routes:
+        files[f"{TESTS_DIR}/index.html"] = build_tests_index(test_routes, shell)
+        urls.insert(0, (f"/{TESTS_DIR}/", max(l for _, l in urls)))
+
+    school_lastmod = {}
     for s in live:
         text, lastmod = build_school(s, routes[s["exam_route"]], ctx, shell, today)
-        files[f"{s['slug']}/index.html"] = text
+        files[f"schools/{s['slug']}/index.html"] = text
+        school_lastmod[s["slug"]] = lastmod
         urls.append((f"/schools/{s['slug']}/", lastmod))
 
     areas = {s["area"]["slug"]: s["area"] for s in live}
@@ -759,15 +1090,13 @@ def build(today):
         by_region[region_of[slug]].append((area, by_area[slug]))
     for slug, area in areas.items():
         siblings = [a for a, _ in by_region[region_of[slug]] if a["slug"] != slug]
-        files[f"{slug}/index.html"] = build_area(area, by_area[slug], region_of[slug], siblings,
-                                                 routes, shell, today)
-        urls.append((f"/schools/{slug}/", max(l for p, l in urls if any(
-            p == f"/schools/{x['slug']}/" for x in by_area[slug]))))
-    files["index.html"] = build_index(OrderedDict(sorted(by_region.items())), shell)
+        files[f"schools/{slug}/index.html"] = build_area(area, by_area[slug], region_of[slug], siblings,
+                                                         routes, shell, today)
+        urls.append((f"/schools/{slug}/", max(school_lastmod[x["slug"]] for x in by_area[slug])))
+    files["schools/index.html"] = build_index(OrderedDict(sorted(by_region.items())), test_routes, shell)
     urls.insert(0, ("/schools/", max((l for _, l in urls), default=today.isoformat())))
 
-    site_map = sitemap((ROOT / "sitemap.xml").read_text(), urls)
-    return files, site_map
+    return files, sitemap((ROOT / "sitemap.xml").read_text(), urls)
 
 
 def main():
@@ -777,9 +1106,10 @@ def main():
         today = parse_date(sys.argv[sys.argv.index("--today") + 1])
     files, site_map = build(today)
 
-    expected = {OUT / k: v for k, v in files.items()}
+    expected = {ROOT / k: v for k, v in files.items()}
     expected[ROOT / "sitemap.xml"] = site_map
-    stale_files = [p for p in OUT.rglob("index.html") if p not in expected] if OUT.exists() else []
+    stale_files = [p for d in ("schools", TESTS_DIR) if (ROOT / d).exists()
+                   for p in (ROOT / d).rglob("index.html") if p not in expected]
 
     if check:
         diff = [p for p, v in expected.items() if not p.exists() or p.read_text() != v] + stale_files
@@ -788,7 +1118,7 @@ def main():
             for p in diff:
                 print("  " + str(p.relative_to(ROOT)))
             sys.exit(1)
-        print("School pages are up to date.")
+        print("School and test pages are up to date.")
         return
 
     for p in stale_files:
@@ -798,7 +1128,7 @@ def main():
     for p, v in expected.items():
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(v)
-    print(f"Built {len(files)} pages in schools/ and refreshed sitemap.xml.")
+    print(f"Built {len(files)} pages and refreshed sitemap.xml.")
 
 
 if __name__ == "__main__":

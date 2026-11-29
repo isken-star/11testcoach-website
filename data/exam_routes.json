@@ -3,56 +3,315 @@
     "id": "kent-test",
     "name": {
       "value": "Kent Test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test",
+      "checked": "2026-11-29",
+      "quote": "The Kent Test is designed to assess whether grammar school is a suitable option for your child."
     },
     "provider": {
-      "value": "Kent Test / official area assessment",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Quest Assessments, for Kent County Council",
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
+      "checked": "2026-11-29",
+      "quote": "Our test provider is Quest Assessments."
     },
     "exam_type": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "quest",
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
+      "checked": "2026-11-29",
+      "quote": "The Kent Test papers are multiple-choice questions with a separate answer sheet. They are marked by a computer."
     },
     "format": {
-      "value": "English and Mathematics paper; Reasoning paper covering Verbal, Non-Verbal and Spatial Reasoning; unmarked writing exercise may support a headteacher review.",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "Two multiple-choice papers with a separate answer sheet, marked by computer, plus a writing exercise. The English and maths paper takes 1 hour: each section is a 5-minute practice exercise followed by a 25-minute test. The reasoning paper takes about 1 hour including practice, with verbal and non-verbal reasoning sections of roughly the same length; the non-verbal sections are timed one by one. The 40-minute writing exercise (10 minutes of planning) is not marked, but a headteacher panel may use it.",
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
+      "checked": "2026-11-29",
+      "quote": "The first test will be an English and maths paper and will take 1 hour."
     },
     "subjects": {
       "value": [
-        "english",
-        "maths",
-        "verbalReasoning",
-        "nonVerbalReasoning"
+        "English (comprehension and literacy)",
+        "Maths",
+        "Verbal reasoning",
+        "Non-verbal reasoning",
+        "A writing exercise (not marked)"
       ],
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
+      "checked": "2026-11-29",
+      "quote": "It will contain a verbal reasoning section and a non-verbal reasoning section of roughly the same length."
     },
     "qualifying_score": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "For September 2027 entry: a total of 345 or more, with no single score below 111. Each of the three scores (English, maths, reasoning) runs from 69 to 141, so the highest total is 423.",
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/kent-test-results",
+      "checked": "2026-11-29",
+      "quote": "children needed a total score of 345 or more, with no single score lower than 111."
     },
     "familiarisation_url": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "https://www.questassessments.com/parent-guidance-consortium/the-kent-test",
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
+      "checked": "2026-11-29",
+      "quote": "View the Quest Assessments familiarisation materials."
     },
     "official_url": {
-      "value": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test",
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test",
+      "checked": "2026-11-29"
     },
-    "cycles": [],
-    "notes": ""
+    "cycles": [
+      {
+        "entry_year": 2027,
+        "events": [
+          {
+            "event": "registration_opens",
+            "value": "2026-06-01",
+            "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+            "checked": "2026-11-29",
+            "quote": "Kent Test registration opened Monday 1 June 2026"
+          },
+          {
+            "event": "registration_closes",
+            "value": "2026-07-01",
+            "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+            "checked": "2026-11-29",
+            "quote": "Kent Test registration closed Wednesday 1 July 2026"
+          },
+          {
+            "event": "other",
+            "value": "2026-09-01",
+            "source": "https://democracy.kent.gov.uk/documents/s136050/26%2000015%20Appendix%20B%20-%20Proposed%20Secondary%20Admissions%20Scheme%202027-28.pdf",
+            "checked": "2026-11-29",
+            "quote": "Application for Secondary Transfer opens Tuesday 1 September 2026",
+            "label": "Secondary school applications open"
+          },
+          {
+            "event": "test",
+            "value": "2026-09-10",
+            "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+            "checked": "2026-11-29",
+            "quote": "Kent Test - for pupils who attend a Kent Primary School Thursday 10 September 2026",
+            "label": "Test for children at Kent primary schools"
+          },
+          {
+            "event": "test",
+            "value": "Weekend of 12 and 13 September 2026",
+            "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+            "checked": "2026-11-29",
+            "quote": "Kent Test - for pupils who do not attend a Kent primary school Weekend of 12 and 13 September 2026",
+            "label": "Test for children at schools outside Kent",
+            "sort_date": "2026-09-12"
+          },
+          {
+            "event": "results",
+            "value": "2026-10-15",
+            "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/kent-test-results",
+            "checked": "2026-11-29",
+            "quote": "your Kent Test result was emailed to you on Thursday 15 October 2026",
+            "label": "Results emailed to parents"
+          },
+          {
+            "event": "caf_deadline",
+            "value": "2026-11-02",
+            "source": "https://democracy.kent.gov.uk/documents/s136050/26%2000015%20Appendix%20B%20-%20Proposed%20Secondary%20Admissions%20Scheme%202027-28.pdf",
+            "checked": "2026-11-29",
+            "quote": "Completed applications must be submitted by Monday 2 November 2026.",
+            "label": "Deadline for secondary school applications"
+          },
+          {
+            "event": "offer_day",
+            "value": "2027-03-01",
+            "source": "https://democracy.kent.gov.uk/documents/s136050/26%2000015%20Appendix%20B%20-%20Proposed%20Secondary%20Admissions%20Scheme%202027-28.pdf",
+            "checked": "2026-11-29",
+            "quote": "National Offer Day: e-mails sent after 4pm Monday 1 March 2027"
+          },
+          {
+            "event": "other",
+            "value": "2027-04-13",
+            "source": "https://democracy.kent.gov.uk/documents/s136050/26%2000015%20Appendix%20B%20-%20Proposed%20Secondary%20Admissions%20Scheme%202027-28.pdf",
+            "checked": "2026-11-29",
+            "quote": "Deadline for lodging appeals Tuesday 13 April 2027",
+            "label": "Deadline to lodge an appeal"
+          }
+        ]
+      }
+    ],
+    "notes": "kent.gov.uk blocks automated fetches; read in Chrome 2026-11-29. Pass standard for 2026 entry (2025 test) not on an official page we could read (Judd's 'guide only' table says 332/108). Results figures exist only as XLSX downloads.",
+    "page_slug": "kent-test",
+    "app_match": [
+      "english",
+      "maths",
+      "verbalReasoning",
+      "nonVerbalReasoning"
+    ],
+    "not_covered": "the writing exercise (it isn't marked, but a headteacher panel may read it)",
+    "glance": [
+      {
+        "label": "Who can sit it",
+        "value": "Year 5 children living in England (for the 2026 test, born 1 September 2015 to 31 August 2016). Children of UK service personnel posted to the UK can register too.",
+        "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+        "checked": "2026-11-29",
+        "quote": "Children currently in Year 5 who were born between 1 September 2015 and 31 August 2016 can take the Kent Test in 2026."
+      },
+      {
+        "label": "Where it's valid",
+        "value": "Kent grammar schools only. Medway and Bexley have their own tests.",
+        "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+        "checked": "2026-11-29",
+        "quote": "The test is only valid for Kent grammar schools."
+      },
+      {
+        "label": "A pass isn't a place",
+        "value": "Being assessed suitable doesn't guarantee a place. Each school then applies its own rules, and some give priority to the highest scores.",
+        "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+        "checked": "2026-11-29",
+        "quote": "Being grammar assessed in the Kent Test does not guarantee your child a place in a Kent grammar school."
+      },
+      {
+        "label": "How hard is it?",
+        "value": "Kent County Council says its grammar schools provide for about the top 25% of the ability range.",
+        "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+        "checked": "2026-11-29",
+        "quote": "Grammar schools in Kent provide for children in about the top 25% of the ability range."
+      }
+    ],
+    "schools_list": {
+      "value": [
+        {
+          "name": "Barton Court Grammar School"
+        },
+        {
+          "name": "Borden Grammar School",
+          "town": "also accepts its own test"
+        },
+        {
+          "name": "Chatham and Clarendon Grammar School"
+        },
+        {
+          "name": "Cranbrook School"
+        },
+        {
+          "name": "Dane Court Grammar School"
+        },
+        {
+          "name": "Dartford Grammar School"
+        },
+        {
+          "name": "Dartford Grammar School for Girls"
+        },
+        {
+          "name": "Dover Grammar School for Boys",
+          "town": "also accepts its own test"
+        },
+        {
+          "name": "Dover Grammar School for Girls",
+          "town": "also accepts its own test"
+        },
+        {
+          "name": "Folkestone School for Girls",
+          "town": "also accepts its own test"
+        },
+        {
+          "name": "Gravesend Grammar School"
+        },
+        {
+          "name": "Harvey Grammar School",
+          "town": "also accepts its own test"
+        },
+        {
+          "name": "Highsted Grammar School",
+          "town": "also accepts its own test"
+        },
+        {
+          "name": "Highworth Grammar School for Girls"
+        },
+        {
+          "name": "Invicta Grammar School"
+        },
+        {
+          "name": "Judd School",
+          "slug": "the-judd-school-11-plus"
+        },
+        {
+          "name": "Maidstone Grammar School"
+        },
+        {
+          "name": "Maidstone Grammar School for Girls"
+        },
+        {
+          "name": "Mayfield Grammar School, Gravesend",
+          "town": "also accepts its own test"
+        },
+        {
+          "name": "Norton Knatchbull"
+        },
+        {
+          "name": "Oakwood Park Grammar School"
+        },
+        {
+          "name": "Queen Elizabeth's Grammar School"
+        },
+        {
+          "name": "Simon Langton Girls' Grammar School"
+        },
+        {
+          "name": "Simon Langton Grammar School for Boys"
+        },
+        {
+          "name": "Sir Roger Manwood's School"
+        },
+        {
+          "name": "Skinners' School"
+        },
+        {
+          "name": "Tonbridge Grammar School",
+          "slug": "tonbridge-grammar-school-11-plus"
+        },
+        {
+          "name": "Tunbridge Wells Girls' Grammar School"
+        },
+        {
+          "name": "Tunbridge Wells Grammar School for Boys"
+        },
+        {
+          "name": "Weald of Kent Grammar School"
+        },
+        {
+          "name": "Wilmington Grammar School for Boys"
+        },
+        {
+          "name": "Wilmington Grammar School for Girls"
+        }
+      ],
+      "source": "https://democracy.kent.gov.uk/documents/s136050/26%2000015%20Appendix%20B%20-%20Proposed%20Secondary%20Admissions%20Scheme%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Kent schools that require children to sit the Kent Grammar school assessment are listed below.",
+      "note": "From Kent County Council's proposed admissions scheme for 2027-28. Schools marked as also accepting their own test take pupils who reach the standard in either."
+    },
+    "next_dates_note": {
+      "value": "The next test, in September 2027 for September 2028 entry, hasn't got a date yet: Kent County Council says it will announce it in March 2027.",
+      "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
+      "checked": "2026-11-29",
+      "quote": "we will announce the date of the September 2027 Kent Test date in March."
+    },
+    "faq_extra": [
+      {
+        "question": "Can children from outside Kent sit the Kent Test?",
+        "value": "Yes. Registration is open to children living anywhere in England, but Kent County Council asks parents to register only if they intend to apply to a Kent grammar school. Children at schools outside Kent sit the test on a separate weekend date.",
+        "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+        "checked": "2026-11-29",
+        "quote": "Register your child for testing, but only do so if you intend to apply for a place at a Kent grammar school."
+      },
+      {
+        "question": "Does passing the Kent Test guarantee a grammar school place?",
+        "value": "No. A grammar school assessment means your child can be considered, but each school applies its own oversubscription rules, and some rank applicants by score.",
+        "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/register-for-the-kent-test",
+        "checked": "2026-11-29",
+        "quote": "Being grammar assessed in the Kent Test does not guarantee your child a place in a Kent grammar school."
+      },
+      {
+        "question": "What if my child isn't assessed as suitable?",
+        "value": "You can still name a Kent grammar school on your application, but it will be refused on offer day. You can then appeal for a place. There is no appeal against the assessment decision itself.",
+        "source": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/kent-test-results",
+        "checked": "2026-11-29",
+        "quote": "You can still apply for a Kent grammar school but your application to that school will be refused when school places are offered"
+      }
+    ]
   },
   {
     "id": "west-midlands-grammar-schools-consortium",
@@ -211,7 +470,8 @@
       "verbalReasoning",
       "maths",
       "nonVerbalReasoning"
-    ]
+    ],
+    "page_slug": "west-midlands-grammar-schools-test"
   },
   {
     "id": "lincolnshire-consortium-of-grammar-schools",
@@ -422,7 +682,8 @@
       "verbalReasoning",
       "maths",
       "nonVerbalReasoning"
-    ]
+    ],
+    "page_slug": "buckinghamshire-secondary-transfer-test"
   },
   {
     "id": "consortium-of-selective-schools-in-essex-csse",

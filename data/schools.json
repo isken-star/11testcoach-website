@@ -8580,7 +8580,27 @@
       "quote": "Buckinghamshire Council manages the entire 11+ Transfer Testing process and allocates all Year 7 day places."
     },
     "notes": "",
-    "short_name": "RGS High Wycombe"
+    "short_name": "RGS High Wycombe",
+    "stats": [],
+    "open_events": [
+      {
+        "event": "open_day",
+        "value": "2027-06-30",
+        "source": "https://www.rgshw.com/page/?title=Year+7+Admissions+and+Open+Events&pid=205",
+        "checked": "2026-11-29",
+        "quote": "Our next Open Evening will take place on 30 June 2027, featuring student-led tours",
+        "label": "Open evening"
+      },
+      {
+        "event": "open_day",
+        "value": "October 2027",
+        "source": "https://www.rgshw.com/page/?title=Year+7+Admissions+and+Open+Events&pid=205",
+        "checked": "2026-11-29",
+        "quote": "We will also be hosting Open Mornings in October 2027",
+        "label": "Open mornings (dates to follow)",
+        "sort_date": "2027-10-01"
+      }
+    ]
   },
   {
     "slug": "royal-latin-school-11-plus",
@@ -10267,7 +10287,7 @@
   {
     "slug": "the-judd-school-11-plus",
     "app_id": "eng-kent-the-judd-school-tonbridge",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Kent",
@@ -10276,9 +10296,9 @@
     "exam_route": "kent-test",
     "name": {
       "value": "The Judd School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.judd.online/page/?title=At+Year+7&pid=50",
+      "checked": "2026-11-29",
+      "quote": "2027 Year 7 Admission Information"
     },
     "town": {
       "value": "Tonbridge",
@@ -10288,9 +10308,9 @@
     },
     "local_authority": {
       "value": "Kent",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://democracy.kent.gov.uk/documents/s136050/26%2000015%20Appendix%20B%20-%20Proposed%20Secondary%20Admissions%20Scheme%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Kent schools that require children to sit the Kent Grammar school assessment are listed below."
     },
     "school_type": {
       "value": "grammar",
@@ -10305,22 +10325,102 @@
       "seed": "app"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://www.judd.online/page/?title=At+Year+7&pid=50",
+      "checked": "2026-11-29",
+      "quote": "The number of places available for the inner area is 157; the outer area is 23.",
+      "note": "157 for the Inner Area and 23 for the Outer Area. Five Inner Area places are for Pupil Premium boys."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Boys must be assessed suitable for grammar school in the Kent Test. Places are split between the Inner Area (157) and the Outer Area (23), and Judd publishes a cut-off score for each area every year (see the table above). Pupil Premium boys living in the Inner Area can apply for one of five places set aside for them using a Supplementary Information Form. The school's admissions policy defines the two areas.",
+      "source": "https://www.judd.online/page/?title=At+Year+7&pid=50",
+      "checked": "2026-11-29",
+      "quote": "one of the five Pupil Premium places available to those living in the Inner Area category"
     },
     "official_admissions_url": {
-      "value": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.judd.online/page/?title=At+Year+7&pid=50",
+      "source": "https://www.judd.online/page/?title=At+Year+7&pid=50",
+      "checked": "2026-11-29"
     },
-    "notes": ""
+    "notes": "",
+    "short_name": "Judd",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Lowest Kent Test score offered in March: Inner / Outer Area",
+        "value": "383 / 412",
+        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Judd Cut-off: March"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Lowest Kent Test score offered in March: Inner / Outer Area",
+        "value": "371 / 398",
+        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Judd Cut-off: March"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Lowest Kent Test score offered in March: Inner / Outer Area",
+        "value": "389 / 403",
+        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Judd Cut-off: March",
+        "note": "Out of a highest possible 423. Judd labels its table 'guide only'."
+      },
+      {
+        "entry_year": 2024,
+        "label": "After the April reallocation: Inner / Outer Area",
+        "value": "380 / 408",
+        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Judd Cut-off: April Reallocation"
+      },
+      {
+        "entry_year": 2025,
+        "label": "After the April reallocation: Inner / Outer Area",
+        "value": "367 / 398",
+        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Judd Cut-off: April Reallocation"
+      },
+      {
+        "entry_year": 2026,
+        "label": "After the April reallocation: Inner / Outer Area",
+        "value": "386 / 403",
+        "source": "https://www.judd.online/attachments/download.asp?file=1991&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Judd Cut-off: April Reallocation"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Offers made on national offer day",
+        "value": "180",
+        "source": "https://www.judd.online/page/?title=At+Year+7&pid=50",
+        "checked": "2026-11-29",
+        "quote": "On 02 March 2026 - 180 offers were made."
+      }
+    ],
+    "open_events": [
+      {
+        "event": "open_day",
+        "value": "2027-06-22",
+        "source": "https://www.judd.online/y7-joiners/open-events-and-school-visits",
+        "checked": "2026-11-29",
+        "quote": "The next Open Evening is scheduled for Tuesday, 22 June 2027.",
+        "label": "Open evening, 5pm to 8pm (no booking needed)"
+      },
+      {
+        "event": "other",
+        "value": "2027-10-14",
+        "source": "https://www.judd.online/y7-joiners/open-events-and-school-visits",
+        "checked": "2026-11-29",
+        "quote": "Please check our website on Thursday 14 October 2027 when bookings will open.",
+        "label": "Booking opens for the October open mornings"
+      }
+    ]
   },
   {
     "slug": "the-norton-knatchbull-school-11-plus",
@@ -10441,7 +10541,7 @@
   {
     "slug": "tonbridge-grammar-school-11-plus",
     "app_id": "eng-kent-tonbridge-grammar-school-tonbridge",
-    "publish": false,
+    "publish": true,
     "region": "South East England",
     "area": {
       "name": "Kent",
@@ -10450,51 +10550,124 @@
     "exam_route": "kent-test",
     "name": {
       "value": "Tonbridge Grammar School",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/9AC163C8A544212FF1FDDEEB9C97E61E.pdf",
+      "checked": "2026-11-29",
+      "quote": "TONBRIDGE GRAMMAR SCHOOL ADMISSION ARRANGEMENTS Admission to Year 7 September 2027"
     },
     "town": {
       "value": "Tonbridge",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/9AC163C8A544212FF1FDDEEB9C97E61E.pdf",
+      "checked": "2026-11-29",
+      "quote": "Grammar School, Deakin Leas, Tonbridge, Kent TN9 2JR"
     },
     "local_authority": {
       "value": "Kent",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://democracy.kent.gov.uk/documents/s136050/26%2000015%20Appendix%20B%20-%20Proposed%20Secondary%20Admissions%20Scheme%202027-28.pdf",
+      "checked": "2026-11-29",
+      "quote": "The Kent schools that require children to sit the Kent Grammar school assessment are listed below."
     },
     "school_type": {
       "value": "grammar",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/9AC163C8A544212FF1FDDEEB9C97E61E.pdf",
+      "checked": "2026-11-29",
+      "quote": "Tonbridge Grammar School is a selective school"
     },
     "gender": {
       "value": "girls",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/9AC163C8A544212FF1FDDEEB9C97E61E.pdf",
+      "checked": "2026-11-29",
+      "quote": "places will be offered only where a girl has been"
     },
     "year7_places": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "180",
+      "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/0F76F5268B1C8627A77D34ACA1E7FA72.pdf",
+      "checked": "2026-11-29",
+      "quote": "Our Published Admission Number (PAN) for September 2027 is 180.",
+      "note": "Up to 135 Area places, 30 Trustee places and 15 Pupil Premium places (2027 entry policy)."
     },
     "eligibility": {
-      "value": null,
-      "source": null,
-      "checked": null
+      "value": "Girls must have a grammar school assessment through the Kent Test. Up to 135 Area places go to girls living in Tonbridge & Malling, Tunbridge Wells or Sevenoaks, and 30 Trustee places to girls living elsewhere. Both lists are ranked by combined Kent Test score, with distance and then drawing lots as tie-breaks; spare places on one list pass to the other. 15 places go to Pupil Premium girls who scored below the Area cut-off, nearest first.",
+      "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/9AC163C8A544212FF1FDDEEB9C97E61E.pdf",
+      "checked": "2026-11-29",
+      "quote": "a girl’s ability as indicated by her combined score in the age-eleven assessment"
     },
     "official_admissions_url": {
-      "value": "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test",
-      "source": null,
-      "checked": null,
-      "seed": "app"
+      "value": "https://www.tgs.kent.sch.uk/join-us-in-year-7",
+      "source": "https://www.tgs.kent.sch.uk/join-us-in-year-7",
+      "checked": "2026-11-29"
     },
-    "notes": ""
+    "notes": "",
+    "short_name": "Tonbridge Grammar",
+    "extra": [
+      {
+        "label": "Own test",
+        "value": "None. Places depend on the Kent Test.",
+        "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/9AC163C8A544212FF1FDDEEB9C97E61E.pdf",
+        "checked": "2026-11-29",
+        "quote": "Tonbridge Grammar School sets no tests of its own for applicants at this stage of entry."
+      }
+    ],
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Cut-off score, first round of offers: Area / Trustee",
+        "value": "375 / 396",
+        "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/0F76F5268B1C8627A77D34ACA1E7FA72.pdf",
+        "checked": "2026-11-29",
+        "quote": "Historical scores are below for information."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Cut-off score, first round of offers: Area / Trustee",
+        "value": "368 / 395",
+        "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/0F76F5268B1C8627A77D34ACA1E7FA72.pdf",
+        "checked": "2026-11-29",
+        "quote": "Historical scores are below for information."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Cut-off score, first round of offers: Area / Trustee",
+        "value": "378 / 400",
+        "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/0F76F5268B1C8627A77D34ACA1E7FA72.pdf",
+        "checked": "2026-11-29",
+        "quote": "Historical scores are below for information.",
+        "note": "The cut-off is the score of the last girl offered a place on each list, not a fixed pass mark."
+      },
+      {
+        "entry_year": 2024,
+        "label": "Cut-off from the waiting list: Area / Trustee",
+        "value": "373 / 396",
+        "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/0F76F5268B1C8627A77D34ACA1E7FA72.pdf",
+        "checked": "2026-11-29",
+        "quote": "From the waiting list"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Cut-off from the waiting list: Area / Trustee",
+        "value": "365 / 388",
+        "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/0F76F5268B1C8627A77D34ACA1E7FA72.pdf",
+        "checked": "2026-11-29",
+        "quote": "From the waiting list"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Cut-off from the waiting list: Area / Trustee",
+        "value": "376 / 397",
+        "source": "https://www.tgs.kent.sch.uk/_site/data/files/admissions/entry-2027/0F76F5268B1C8627A77D34ACA1E7FA72.pdf",
+        "checked": "2026-11-29",
+        "quote": "From the waiting list"
+      }
+    ],
+    "open_events": [
+      {
+        "event": "open_day",
+        "value": "2027-06-24",
+        "source": "https://www.tgs.kent.sch.uk/join-us-in-year-7",
+        "checked": "2026-11-29",
+        "quote": "Our Summer Open Morning and Open Evening Events for the families of Year 5 students are set for Thursday 24 June 2027.",
+        "label": "Summer open morning and open evening for Year 5 families"
+      }
+    ]
   },
   {
     "slug": "tunbridge-wells-girls-grammar-school-11-plus",
@@ -11308,7 +11481,92 @@
       "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
       "checked": "2026-11-29"
     },
-    "notes": ""
+    "notes": "",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Boys registered for the test",
+        "value": "1,126",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Registrants 913 966 1126 1077 987 1298 (2022 to 2027)"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Boys registered for the test",
+        "value": "1,077",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Registrants 913 966 1126 1077 987 1298 (2022 to 2027)"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Boys registered for the test",
+        "value": "987",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Registrants 913 966 1126 1077 987 1298 (2022 to 2027)"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Reached the eligible score",
+        "value": "395",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Eligible 350 336 395 354 470 (2022 to 2026)"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Reached the eligible score",
+        "value": "354",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Eligible 350 336 395 354 470 (2022 to 2026)"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Reached the eligible score",
+        "value": "470",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Eligible 350 336 395 354 470 (2022 to 2026)"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Joined in Year 7",
+        "value": "150",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Joiners 150 150 150 151 150 (2022 to 2026)"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Joined in Year 7",
+        "value": "151",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Joiners 150 150 150 151 150 (2022 to 2026)"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Joined in Year 7",
+        "value": "150",
+        "source": "https://www.reading-school.co.uk/attachments/download.asp?file=1574&type=pdf",
+        "checked": "2026-11-29",
+        "quote": "Total Joiners 150 150 150 151 150 (2022 to 2026)",
+        "note": "From the school's annual admissions data release (summer 2026). Years are as the school labels them."
+      }
+    ],
+    "open_events": [
+      {
+        "event": "open_day",
+        "value": "2027-03-17",
+        "source": "https://www.reading-school.co.uk/admissions/year-7-entry",
+        "checked": "2026-11-29",
+        "quote": "The open day for 2028 entry will take place on 17th March 2027.",
+        "label": "Open day for September 2028 entry"
+      }
+    ]
   },
   {
     "slug": "herschel-grammar-school-11-plus",
@@ -13040,10 +13298,10 @@
       "note": "Admission number in the policies for September 2027 and 2028 entry."
     },
     "eligibility": {
-      "value": "Boys must reach the qualifying score (205 for 2027 entry). If more boys qualify than there are places, priority goes to looked-after and previously looked-after children; then Pupil Premium boys, in the catchment first, for up to 25% of places (30% for 2028 entry); then boys in the catchment who reach the priority score (224 for 2027 entry); then everyone else who qualifies, ranked by test score. The catchment is a fixed list of 18 electoral wards in south and east Birmingham, set out in the admissions policy.",
+      "value": "Boys must reach the qualifying score. If more qualify than there are places, priority goes to looked-after and previously looked-after children; then Pupil Premium boys living in the catchment; then, if they make up less than a quarter of places, Pupil Premium boys outside the catchment, by score; then boys in the catchment who reach the priority score, nearest first; then everyone else who qualifies, ranked by test score. The catchment is 18 electoral wards in south and east Birmingham, listed in the admissions policy. For 2028 entry the Pupil Premium share rises to 30%.",
       "source": "https://kingedwardvifoundation.co.uk/wp-content/uploads/2023/06/King-Edward-VI-Camp-Hill-School-for-Boys-2027-admissions-policy.pdf",
       "checked": "2026-11-29",
-      "quote": "Applicants who achieve the priority score and live within the school catchment area"
+      "quote": "Applicants who achieve the priority score and live within the school catchment area*."
     },
     "official_admissions_url": {
       "value": "https://www.camphillboys.bham.sch.uk/admissions",
@@ -13051,7 +13309,92 @@
       "checked": "2026-11-29"
     },
     "notes": "",
-    "short_name": "Camp Hill Boys"
+    "short_name": "Camp Hill Boys",
+    "stats": [
+      {
+        "entry_year": 2024,
+        "label": "Lowest score offered, all other qualified boys",
+        "value": "260 (250)",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "Category 5 ... 260 (250)",
+        "note": "Figures in brackets are the lowest score offered by September, after waiting-list offers."
+      },
+      {
+        "entry_year": 2025,
+        "label": "Lowest score offered, all other qualified boys",
+        "value": "No offers made",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "No offers made from this category in March or by September",
+        "note": "the school couldn't offer every in-catchment boy who reached the priority score a place, so no offers went to this group."
+      },
+      {
+        "entry_year": 2026,
+        "label": "Lowest score offered, all other qualified boys",
+        "value": "254 (242)",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "Category 5 ... 254 (242)"
+      },
+      {
+        "entry_year": 2024,
+        "label": "Pupil Premium boys outside the catchment: lowest score offered",
+        "value": "239 (236)",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "Category 3 ... 239 (236)"
+      },
+      {
+        "entry_year": 2025,
+        "label": "Pupil Premium boys outside the catchment: lowest score offered",
+        "value": "No offers made",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "No offers made from this category in March or by September"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Pupil Premium boys outside the catchment: lowest score offered",
+        "value": "No offers made",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "No offers made from this category in March or by September"
+      },
+      {
+        "entry_year": 2024,
+        "label": "In-catchment boys at the priority score",
+        "value": "All offered",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "All offered"
+      },
+      {
+        "entry_year": 2025,
+        "label": "In-catchment boys at the priority score",
+        "value": "Furthest offered 5,698 m (6,186 m)",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "5698 metres (6186 metres)*"
+      },
+      {
+        "entry_year": 2026,
+        "label": "In-catchment boys at the priority score",
+        "value": "All offered",
+        "source": "https://kingedwardvifoundation.co.uk/results-and-offers/",
+        "checked": "2026-11-29",
+        "quote": "All offered"
+      },
+      {
+        "entry_year": 2026,
+        "label": "Priority score",
+        "value": "224",
+        "source": "https://www.camphillboys.bham.sch.uk/admissions",
+        "checked": "2026-11-29",
+        "quote": "224 for 2021, 2022, 2023, 2024, 2025 & 2026 entry."
+      }
+    ],
+    "open_events": []
   },
   {
     "slug": "king-edward-vi-camp-hill-school-for-girls-11-plus",

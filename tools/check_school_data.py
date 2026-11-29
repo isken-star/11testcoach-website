@@ -88,6 +88,17 @@ def main():
     print("SCHOOLS")
     for s in sorted(schools, key=lambda s: (s["area"]["name"], s["slug"])):
         gaps = [(f, st) for f in SCHOOL_FIELDS if (st := status(s.get(f), today))]
+        # A page also needs something specific to the school beyond the basics.
+        has_stats = any(status(f, today) is None for f in s.get("stats", []))
+        has_events = any(status(e, today) is None for e in s.get("open_events", []))
+        if not has_stats:
+            gaps.append(("admissions figures", "missing"))
+        if not has_events:
+            gaps.append(("open events", "missing"))
+        for f in s.get("stats", []) + s.get("open_events", []):
+            st = status(f, today)
+            if st and st.startswith("stale"):
+                gaps.append((f.get("label", "fact"), st))
         live = "LIVE " if s.get("publish") else ""
         if not gaps:
             complete += 1

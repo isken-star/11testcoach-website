@@ -49,6 +49,30 @@ only gives a month or "early September", write that wording as `value` and
 add a `sort_date`. The sort date is used for ordering only and never shown.
 The page shows the latest entry year, plus the year before it as a reference.
 
+## Test pages and school-only content
+
+A route with `"page_slug"` gets its own page at `/11-plus-tests/<page_slug>/`
+with the full test guide. Its schools' pages then carry only school facts and
+link to it. A school whose test is its own (e.g. Reading) keeps the test guide
+on the school page. Extra route fields: `glance` (labelled facts for the
+table), `schools_list` (official list of schools using the test; add `"slug"`
+to link a live page), `next_dates_note`, `faq_extra` (sourced Q&A).
+
+Extra school fields: `stats` (labelled facts with `entry_year`, shown as a
+table by year), `open_events` (dated events), `extra` (labelled facts).
+
+**Publish gate:** a school can only be published with name, admissions URL,
+places, who gets a place, and at least one admissions figure or open event.
+The build stops otherwise.
+
+## Verifying facts
+
+Read the source yourself before marking a fact checked. During the pilot, a
+research agent reported admissions figures citing PDFs that turned out to be a
+newsletter and a revision guide. Every published figure was then re-read from
+the document text (`pdftotext`) or the live page. Several sites (kent.gov.uk,
+some council PDFs) block automated fetching, so open those in a browser.
+
 ## Our own fields (not facts)
 
 `area` (which hub page the school sits on), `region`, `short_name` (used where
