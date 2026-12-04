@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: rebuild-school-pages
@@ -43,3 +44,8 @@ jobs:
           git add -A
           git commit -m "School pages: daily date refresh ($(TZ=Europe/London date +%F))"
           git push
+          # A push made by this job's own token may not start a Pages build by itself,
+          # so ask for one explicitly.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent || echo "Pages build request failed; the push may still trigger one."
+        env:
+          GH_TOKEN: ${{ github.token }}
