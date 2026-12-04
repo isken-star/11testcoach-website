@@ -1732,3 +1732,71 @@ footer {
 .sj-others a { font-weight: 700; }
 .sj-tests td:nth-child(2) { min-width: 6rem; }
 .subj-more-link { font-weight: 800; margin-top: 10px; }
+
+/* ---------- Guides menu in the header ----------
+   Opens on hover, and on focus (tap on a tablet, Tab on a keyboard) via
+   :focus-within, so it needs no script. On phones (burger menu) the panel
+   is just part of the list, always shown. */
+.nav-menu { position: relative; display: flex; align-items: center; }
+.nav-menu-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  font: inherit; font-weight: 600; font-size: 0.875rem; color: var(--text-2);
+  background: none; border: 0; padding: 6px 0; cursor: pointer; white-space: nowrap;
+}
+.nav-menu-btn svg { transition: transform 0.15s ease; }
+.nav-menu:hover .nav-menu-btn, .nav-menu:focus-within .nav-menu-btn { color: var(--royal); }
+.nav-menu:hover .nav-menu-btn svg, .nav-menu:focus-within .nav-menu-btn svg { transform: rotate(180deg); }
+.nav-menu-panel {
+  display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+  width: 320px; padding: 10px; margin-top: 6px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow);
+}
+.nav-menu-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }
+.nav-menu:hover .nav-menu-panel, .nav-menu:focus-within .nav-menu-panel { display: block; }
+.nav-menu-head {
+  margin: 6px 10px 4px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--royal);
+}
+.nav-menu-head + a { margin-top: 0; }
+.nav-menu-panel a { display: block; padding: 9px 10px; border-radius: 12px; text-decoration: none; }
+.nav-menu-panel a:hover, .nav-menu-panel a:focus { background: var(--bg); }
+.nav-menu-panel b { display: block; color: var(--navy); font-size: 0.95rem; }
+.nav-menu-panel span { display: block; color: var(--text-2); font-size: 0.82rem; margin-top: 2px; }
+@media (max-width: 899px) {
+  .nav-menu { display: block; }
+  .nav-menu-btn { display: none; }
+  .nav-menu-panel {
+    display: block; position: static; transform: none; width: auto; margin: 0; padding: 4px 0 8px;
+    border: 0; border-bottom: 1px solid var(--border); border-radius: 0; box-shadow: none; background: none;
+  }
+  .nav-menu-panel::before { display: none; }
+  .nav-menu-head { margin: 12px 4px 2px; }
+  .nav-menu-panel a { padding: 8px 4px; }
+}
+
+/* ---------- Guides cards (homepage + "more guides" strip) ---------- */
+.hm-guides { padding: 26px 0; }
+.guide-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 14px; margin-top: 18px; }
+.guide-card {
+  display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 20px; overflow: hidden; text-decoration: none; box-shadow: var(--shadow);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.guide-card:hover { transform: translateY(-3px); border-color: var(--royal); }
+.guide-card-art { height: 176px; background: linear-gradient(160deg, #EAF2FF, #F7FAFF); display: flex; align-items: flex-start; justify-content: center; overflow: hidden; padding-top: 20px; box-sizing: border-box; }
+.guide-card-art img.phone { width: 86%; height: 136px; object-fit: cover; object-position: 50% var(--pos, 20%); border-radius: 16px; box-shadow: 0 6px 18px rgba(13, 41, 107, 0.16); }
+.guide-card-art img.mascot { height: 140px; width: auto; }
+.guide-card-body { padding: 14px 16px 16px; }
+.guide-card-body .kicker { margin-bottom: 4px; font-size: 0.7rem; }
+.guide-card-body b { display: block; color: var(--navy); font-size: 1.08rem; line-height: 1.25; }
+.guide-card-body span { display: block; margin-top: 6px; font-size: 0.88rem; color: var(--text-2); }
+.guide-card-body em { display: block; margin-top: 10px; font-style: normal; font-weight: 800; color: var(--royal); font-size: 0.9rem; }
+@media (max-width: 520px) {
+  .guide-cards { grid-template-columns: 1fr; }
+  .guide-card { flex-direction: row; }
+  .guide-card-art { width: 110px; height: auto; flex: none; }
+  .guide-card-art img.phone { width: 90%; height: 96px; }
+  .guide-card-art { padding-top: 0; align-items: center; }
+  .guide-card-art img.mascot { height: 90px; }
+}
+.more-guides { padding: 30px 0 10px; border-top: 1px solid var(--border); margin-top: 30px; }
