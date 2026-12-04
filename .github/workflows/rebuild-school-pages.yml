@@ -1,0 +1,45 @@
+# School pages are built for a given day: whether a date shows as "next" or "past", the
+# test-cycle notes, the next-test call to action and some FAQ answers all depend on today's
+# date. This rebuilds them every morning and publishes only if something changed, so a page
+# never shows an open day or test that has already happened as upcoming.
+name: Rebuild school pages
+
+on:
+  schedule:
+    - cron: "30 4 * * *"      # 04:30 UTC daily (04:30 or 05:30 UK time)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-school-pages
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild school pages for today
+        env:
+          TZ: Europe/London
+        run: python3 tools/build_schools.py
+
+      - name: Publish if anything changed
+        run: |
+          if git diff --quiet; then
+            echo "School pages already up to date."
+            exit 0
+          fi
+          git status --short
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "School pages: daily date refresh ($(TZ=Europe/London date +%F))"
+          git push
