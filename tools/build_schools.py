@@ -411,7 +411,7 @@ def cta_block(heading, line):
         <h2>{esc(heading)}</h2>
         <p>{line}</p>
         <a class="store-badge" href="{esc(APP_STORE)}"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="156" height="52"></a>
-        <p class="sch-cta-small">Monthly plan: 7 days free, then £16.99 a month. Cancel any time in the App&nbsp;Store.</p>
+        <p class="sch-cta-small">Monthly plan: 7 days free, then £9.99 a month. Cancel any time in the App&nbsp;Store.</p>
       </div>
     </section>"""
 
